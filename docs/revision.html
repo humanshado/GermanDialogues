@@ -591,6 +591,8 @@ body:not(.no-gc) .ft-m .ftc{color:var(--m)} body:not(.no-gc) .ft-f .ftc{color:va
 @media (prefers-color-scheme:dark){.sk .pos.v,.sk .pos.v2{background:#3a1d22}}
 .skrow{position:relative;padding-bottom:18px}
 .skrow .brk{position:absolute;bottom:2px;height:12px;border:3px solid #d0263d;border-top:0;border-radius:0 0 8px 8px}
+/* long German number words wrap inside their tile */
+.numtiles .numt .nw{overflow-wrap:anywhere;word-break:break-word;hyphens:auto;font-size:12px;line-height:1.25}
 </style></head>
 <body><script>window.LESSONS=[];window.COURSE_HOME="index.html";window.UCOL=["#0f7b6c", "#e8a317", "#e2b01f", "#ef8b1a", "#9bb52a", "#5aa84a", "#2f9c8a", "#3a6fd8", "#7b4fb5", "#a3407e", "#d0263d", "#e2402e", "#ef6a1a", "#e8a317", "#e2b01f", "#ef8b1a", "#9bb52a", "#5aa84a", "#2f9c8a", "#3a6fd8", "#7b4fb5", "#a3407e", "#d0263d", "#e2402e", "#ef6a1a"];</script><script>// Lektion 1 · Hallo! Wie geht's? (Menschen A1, Modul 1, book pp. 11–14: Begrüßung, Befinden)
 // Topic: greeting and saying goodbye · asking how someone is · introducing yourself and others · countries · the alphabet
@@ -1998,6 +2000,1255 @@ LESSONS.push({
     ["Ich spreche deutsch.", "Ich spreche Deutsch.", "languages: capital letter"],
     ["Du habst Geschwister?", "Hast du Geschwister?", "haben: du hast"],
     ["Meine Eltern ist in Izmir.", "Meine Eltern sind in Izmir.", "plural → sind"]
+  ]
+});
+</script><script>// Lektion 4 · Was kostet der Stuhl? (Menschen A1, Modul 2, book pp. 27–30: Einkaufen, Möbel)
+// Topic: shopping for furniture · asking for and saying prices · giving an opinion · offering help
+// Grammar: definite article der, die, das · personal pronouns er, es, sie · numbers 100 – 1.000.000 · adjectives after sein
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l04", rubrique: 2, num: 4,
+  title: "How much is the chair?",
+  titleFr: "Was kostet der Stuhl?",
+  pages: "Book pp. 27–30 · Einkaufen, Möbel",
+  opener: { fr: "Der Tisch ist schön! Aber er ist zu teuer.", en: "The table is nice! But it's too expensive." },
+  hero: { scene: "marche", staff: "Herr Pohl", people: { "Herr Pohl": "m4", "Amaka": "f4", "Jonas": "m5" } },
+  situations: [
+    ["🪑", "Möbel", "furniture with der, die, das: [[der Tisch]], [[die Lampe]], [[das Sofa]]"],
+    ["💶", "Was kostet …?", "prices: [[Was kostet das Regal?]] — [[Neunundvierzig Euro.]]"],
+    ["👍", "Wie findest du …?", "opinions: [[Ich finde den Schrank praktisch.]] · [[Er ist zu groß.]]"],
+    ["🙋", "Kann ich helfen?", "offer help in a shop: [[Kann ich Ihnen helfen?]] · [[Ich suche einen Stuhl.]]"],
+    ["🏠", "Die erste Wohnung", "buy furniture for a new flat, compare prices online and at the flea market"]
+  ],
+  goals: [
+    "Name furniture with the right article: [[m:der Stuhl]], [[f:die Lampe]], [[n:das Bett]]",
+    "Replace a noun with [[er]], [[es]] or [[sie]]: [[Der Tisch? Er kostet 80 Euro.]]",
+    "Ask for and say prices: [[Was kostet …?]] · [[Wie viel kostet …?]] · [[Das kostet 129 Euro.]]",
+    "Count from 100 to 1.000.000: [[hundertneunundzwanzig]], [[tausend]], [[eine Million]]",
+    "Give your opinion: [[Wie findest du das Sofa?]] — [[Es ist bequem / zu teuer / super!]]",
+    "Offer and ask for help in a shop: [[Kann ich Ihnen helfen?]] · [[Ich suche…]] · [[Nein, danke, ich schaue nur.]]"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "prices · opinions · offering help · shopping for furniture"],
+    ["🧩", "Grammatik", "der, die, das · er, es, sie · numbers to 1.000.000"],
+    ["🗂️", "Wortschatz", "furniture · rooms · adjectives (schön, teuer, bequem…)"],
+    ["🔊", "Aussprache", "long and short vowels: Stuhl ↔ Bett"],
+    ["⭐", "The phrase to learn first", "[[Was kostet der Stuhl? — Er kostet zwanzig Euro.]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "At the flea market", titleFr: "Auf dem Flohmarkt · Was kostet der Stuhl?",
+      note: "Amaka and Jonas look for furniture for Amaka's new flat. Listen to how [[der Stuhl]] becomes [[er]], [[die Lampe]] becomes [[sie]].",
+      scene: "marche", staff: "Herr Pohl", people: { "Herr Pohl": "m4", "Amaka": "f4", "Jonas": "m5" },
+      lines: [
+        ["Amaka", "Schau mal, Jonas, der Stuhl hier! Wie findest du ihn?", "Look, Jonas, this chair here! What do you think of it?"],
+        ["Jonas", "Er ist schön. Und er ist alt, vielleicht 50 Jahre!", "It's nice. And it's old, maybe 50 years!"],
+        ["Amaka", "Entschuldigung, was kostet der Stuhl?", "Excuse me, how much is the chair?"],
+        ["Herr Pohl", "Der Stuhl? Er kostet fünfundzwanzig Euro.", "The chair? It's twenty-five euros."],
+        ["Amaka", "Und die Lampe hier?", "And this lamp here?"],
+        ["Herr Pohl", "Sie kostet nur zwölf Euro. Sie ist praktisch und sie funktioniert sehr gut.", "It's only twelve euros. It's practical and it works very well."],
+        ["Jonas", "Zusammen dreißig Euro?", "Thirty euros for both?"],
+        ["Herr Pohl", "Na gut, dreißig Euro. Weil Sie so nett sind!", "Oh, alright, thirty euros. Because you're so nice!"]
+      ],
+      glossary: [["der Flohmarkt", "the flea market"], ["Was kostet …?", "How much is …?"], ["Wie findest du ihn?", "What do you think of it? (der word)"], ["Na gut.", "Oh, alright."]]
+    },
+    {
+      id: "d2", n: 2, title: "In the furniture store", titleFr: "Im Möbelhaus · Kann ich Ihnen helfen?",
+      note: "Amaka is in a big furniture store. Listen to the shop assistant offering help, and to big numbers.",
+      scene: "grandmagasin", staff: "Die Verkäuferin", people: { "Die Verkäuferin": "f5", "Amaka": "f4" },
+      lines: [
+        ["Die Verkäuferin", "Guten Tag! Kann ich Ihnen helfen?", "Hello! Can I help you?"],
+        ["Amaka", "Ja, gern. Ich suche ein Bett und einen Schrank.", "Yes, please. I'm looking for a bed and a wardrobe."],
+        ["Die Verkäuferin", "Das Bett hier ist neu im Angebot. Es ist sehr bequem.", "This bed is new in our range. It's very comfortable."],
+        ["Amaka", "Und was kostet es?", "And how much is it?"],
+        ["Die Verkäuferin", "Dreihundertneunundvierzig Euro.", "Three hundred and forty-nine euros."],
+        ["Amaka", "Oh, das ist zu teuer für mich. Haben Sie auch ein Bett für hundertfünfzig?", "Oh, that's too expensive for me. Have you also got a bed for a hundred and fifty?"],
+        ["Die Verkäuferin", "Hier, das Bett ‘Lund’: hundertneunundfünfzig Euro. Es ist klein, aber modern.", "Here, the ‘Lund’ bed: a hundred and fifty-nine euros. It's small, but modern."],
+        ["Amaka", "Hm, das ist gut. Danke!", "Hm, that's good. Thanks!"]
+      ],
+      glossary: [["Kann ich Ihnen helfen?", "Can I help you?"], ["Ich suche …", "I'm looking for …"], ["bequem", "comfortable"], ["zu teuer", "too expensive"]]
+    },
+    {
+      id: "d3", n: 3, title: "What do you think?", titleFr: "Bei Amaka · Wie findest du das Sofa?",
+      note: "Yuki visits Amaka's new flat. Listen to opinions with [[finden]] and to the adjectives.",
+      scene: "appartement", people: { "Yuki": "f2", "Amaka": "f4" },
+      lines: [
+        ["Yuki", "Wow, die Wohnung ist toll! Und hell!", "Wow, the flat is great! And bright!"],
+        ["Amaka", "Danke! Wie findest du das Sofa? Es ist von meiner Nachbarin.", "Thanks! What do you think of the sofa? It's from my neighbour."],
+        ["Yuki", "Ich finde es ein bisschen alt. Aber es ist bequem!", "I think it's a bit old. But it's comfortable!"],
+        ["Amaka", "Und der Teppich? Er ist vom Flohmarkt.", "And the rug? It's from the flea market."],
+        ["Yuki", "Super! Er ist sehr bunt. Was kostet er?", "Great! It's very colourful. How much was it?"],
+        ["Amaka", "Nur fünfzehn Euro!", "Only fifteen euros!"],
+        ["Yuki", "Wirklich? Das ist billig! Und die Lampe ist auch schön.", "Really? That's cheap! And the lamp is nice too."]
+      ],
+      glossary: [["Wie findest du …?", "What do you think of …?"], ["Ich finde es …", "I think it's …"], ["billig", "cheap"], ["bunt", "colourful"]]
+    },
+    {
+      id: "d4", n: 4, title: "A flat in the paper", titleFr: "Am Telefon · Die Küche kostet 1.200 Euro",
+      note: "Tomás phones his sister in Valencia about the kitchen in his new flat. Listen to the big numbers.",
+      scene: "appartement", people: { "Tomás": "m1", "Lucía": "f8" }, phone: ["Tomás", "Lucía"],
+      lines: [
+        ["Lucía", "Und, Tomás? Wie ist die neue Wohnung?", "So, Tomás? How's the new flat?"],
+        ["Tomás", "Sie ist groß, aber leider ohne Küche. In Deutschland ist das oft so!", "It's big, but unfortunately without a kitchen. That's often the case in Germany!"],
+        ["Lucía", "Ohne Küche? Wirklich? Und eine Küche kostet viel, oder?", "Without a kitchen? Really? And a kitchen costs a lot, doesn't it?"],
+        ["Tomás", "Ja. Eine neue Küche kostet zweitausend bis fünftausend Euro.", "Yes. A new kitchen costs two to five thousand euros."],
+        ["Lucía", "Das ist ja teuer!", "That's really expensive!"],
+        ["Tomás", "Aber mein Vormieter verkauft seine Küche. Sie kostet nur tausendzweihundert Euro.", "But my previous tenant is selling his kitchen. It's only one thousand two hundred euros."],
+        ["Lucía", "Tausendzweihundert? Das geht!", "One thousand two hundred? That's OK!"]
+      ],
+      glossary: [["ohne Küche", "without a kitchen"], ["der Vormieter", "the previous tenant"], ["verkaufen", "to sell"], ["Das geht!", "That's OK!"]]
+    },
+    {
+      id: "d5", n: 5, title: "Just looking", titleFr: "Im Geschäft · Ich schaue nur",
+      note: "Emre is just looking around. Listen to how he politely refuses help.",
+      scene: "grandmagasin", staff: "Der Verkäufer", people: { "Der Verkäufer": "m6", "Emre": "m3" },
+      lines: [
+        ["Der Verkäufer", "Hallo! Suchen Sie etwas Bestimmtes?", "Hello! Are you looking for something in particular?"],
+        ["Emre", "Nein, danke. Ich schaue nur.", "No, thanks. I'm just looking."],
+        ["Der Verkäufer", "Kein Problem. Die Regale sind heute im Angebot.", "No problem. The shelves are on offer today."],
+        ["Emre", "Ach so? Was kostet das Regal hier?", "Oh really? How much is this shelf here?"],
+        ["Der Verkäufer", "Neunundsiebzig Euro neunzig.", "Seventy-nine euros ninety."],
+        ["Emre", "Hm, es ist schön, aber zu groß für mein Zimmer.", "Hm, it's nice, but too big for my room."]
+      ],
+      glossary: [["Ich schaue nur.", "I'm just looking."], ["im Angebot", "on offer"], ["das Regal", "the shelf"], ["zu groß", "too big"]]
+    }
+  ],
+
+  vocab: [
+    { t: "der Tisch", pl: "die Tische", g: "m", en: "the table", pic: "🪵", cat: "Möbel" },
+    { t: "der Stuhl", pl: "die Stühle", g: "m", en: "the chair", pic: "🪑", cat: "Möbel" },
+    { t: "der Schrank", pl: "die Schränke", g: "m", en: "the cupboard, wardrobe", pic: "🚪", cat: "Möbel" },
+    { t: "der Sessel", pl: "die Sessel", g: "m", en: "the armchair", pic: "💺", cat: "Möbel" },
+    { t: "der Teppich", pl: "die Teppiche", g: "m", en: "the rug, carpet", pic: "🟫", cat: "Möbel" },
+    { t: "der Spiegel", pl: "die Spiegel", g: "m", en: "the mirror", pic: "🪞", cat: "Möbel" },
+    { t: "die Lampe", pl: "die Lampen", g: "f", en: "the lamp", pic: "💡", cat: "Möbel" },
+    { t: "die Kommode", pl: "die Kommoden", g: "f", en: "the chest of drawers", pic: "🗄️", cat: "Möbel" },
+    { t: "die Küche", pl: "die Küchen", g: "f", en: "the kitchen", pic: "🍳", cat: "Möbel" },
+    { t: "die Waschmaschine", pl: "die Waschmaschinen", g: "f", en: "the washing machine", pic: "🫧", cat: "Möbel" },
+    { t: "das Bett", pl: "die Betten", g: "n", en: "the bed", pic: "🛏️", cat: "Möbel" },
+    { t: "das Sofa", pl: "die Sofas", g: "n", en: "the sofa", pic: "🛋️", cat: "Möbel" },
+    { t: "das Regal", pl: "die Regale", g: "n", en: "the shelf, bookcase", pic: "📚", cat: "Möbel" },
+    { t: "das Bild", pl: "die Bilder", g: "n", en: "the picture", pic: "🖼️", cat: "Möbel" },
+    { t: "die Möbel", g: "pl", en: "the furniture", pic: "🏠", cat: "Möbel" },
+    { t: "die Wohnung", pl: "die Wohnungen", g: "f", en: "the flat, apartment", pic: "🏢", cat: "Einkaufen" },
+    { t: "das Zimmer", pl: "die Zimmer", g: "n", en: "the room", pic: "🚪", cat: "Einkaufen" },
+    { t: "der Flohmarkt", pl: "die Flohmärkte", g: "m", en: "the flea market", pic: "🧺", cat: "Einkaufen" },
+    { t: "das Möbelhaus", pl: "die Möbelhäuser", g: "n", en: "the furniture store", pic: "🏬", cat: "Einkaufen" },
+    { t: "der Preis", pl: "die Preise", g: "m", en: "the price", pic: "🏷️", cat: "Einkaufen" },
+    { t: "der Euro", pl: "die Euro", g: "m", en: "the euro", pic: "💶", cat: "Einkaufen", note: "[[zehn Euro]] (no plural -s)" },
+    { t: "der Cent", pl: "die Cent", g: "m", en: "the cent", pic: "🪙", cat: "Einkaufen" },
+    { t: "das Angebot", pl: "die Angebote", g: "n", en: "the offer", pic: "🔖", cat: "Einkaufen" },
+    { t: "kosten", en: "to cost", pic: "💰", cat: "Einkaufen" },
+    { t: "suchen", en: "to look for", pic: "🔎", cat: "Einkaufen" },
+    { t: "finden", en: "to find; to think of", pic: "💭", cat: "Einkaufen", note: "[[Ich finde den Tisch schön.]] · du find<b>e</b>st" },
+    { t: "brauchen", en: "to need", pic: "🛒", cat: "Einkaufen" },
+    { t: "schön", en: "beautiful, nice", pic: "😍", cat: "Adjektive" },
+    { t: "hässlich", en: "ugly", pic: "🙈", cat: "Adjektive" },
+    { t: "teuer", en: "expensive", pic: "💸", cat: "Adjektive" },
+    { t: "billig", en: "cheap", pic: "🪙", cat: "Adjektive", note: "also [[günstig]] (good value)" },
+    { t: "groß", en: "big, tall", pic: "🐘", cat: "Adjektive" },
+    { t: "klein", en: "small", pic: "🐭", cat: "Adjektive" },
+    { t: "neu", en: "new", pic: "✨", cat: "Adjektive" },
+    { t: "alt", en: "old", pic: "🏺", cat: "Adjektive" },
+    { t: "bequem", en: "comfortable", pic: "😌", cat: "Adjektive" },
+    { t: "unbequem", en: "uncomfortable", pic: "😣", cat: "Adjektive" },
+    { t: "praktisch", en: "practical", pic: "🧰", cat: "Adjektive" },
+    { t: "modern", en: "modern", pic: "🆕", cat: "Adjektive" },
+    { t: "hell", en: "bright, light", pic: "☀️", cat: "Adjektive" },
+    { t: "dunkel", en: "dark", pic: "🌑", cat: "Adjektive" },
+    { t: "toll", en: "great", pic: "🤩", cat: "Adjektive" },
+    { t: "zu", en: "too (zu teuer)", pic: "⚠️", cat: "Adjektive" },
+    { t: "hundert", en: "a hundred", pic: "💯", cat: "Zahlen" },
+    { t: "tausend", en: "a thousand", pic: "🔢", cat: "Zahlen" },
+    { t: "eine Million", en: "a million", pic: "💰", cat: "Zahlen" }
+  ],
+
+  grammar: [
+    {
+      id: "g-artikel",
+      title: "Every noun has a gender: [[m:der]], [[f:die]], [[n:das]] · plural always [[pl:die]]",
+      body: [
+        "German has three genders: <b>maskulin</b> → [[m:der Tisch]], <b>feminin</b> → [[f:die Lampe]], <b>neutral</b> → [[n:das Bett]]. In the plural, every noun takes [[pl:die]]: [[pl:die Tische]], [[pl:die Lampen]], [[pl:die Betten]].",
+        "Gender is mostly not logical (a table is masculine, a lamp feminine), so <b>always learn the noun with its article and plural</b>: der Tisch, die Tische.",
+        "Some helpful hints: <b>-e</b> words are often feminine ([[die Lampe]], [[die Küche]]), all <b>-ung</b> words are feminine ([[die Wohnung]]), <b>-chen</b> words are neuter ([[das Mädchen]]). Nouns are always written with a capital letter."
+      ],
+      info: [
+        { type: "gender", title: "🪑 Furniture in three genders · tap a word", cols: [
+          { g: "m", badge: "der", head: "maskulin", items: [["der Tisch", "table"], ["der Stuhl", "chair"], ["der Schrank", "wardrobe"], ["der Sessel", "armchair"], ["der Teppich", "rug"]] },
+          { g: "f", badge: "die", head: "feminin", items: [["die Lampe", "lamp"], ["die Kommode", "chest of drawers"], ["die Küche", "kitchen"], ["die Wohnung", "flat"]], note: "tip: -e, -ung → often die" },
+          { g: "n", badge: "das", head: "neutral", items: [["das Bett", "bed"], ["das Sofa", "sofa"], ["das Regal", "shelf"], ["das Bild", "picture"]] },
+          { g: "pl", badge: "die", head: "Plural", items: [["die Stühle", "chairs"], ["die Lampen", "lamps"], ["die Betten", "beds"], ["die Möbel", "furniture"]] }
+        ] },
+        { type: "floorplan", title: "🏠 Amaka's flat · tap the furniture, then play", plan: {
+          rooms: [{ x: 10, y: 10, w: 200, h: 140, name: "Wohnzimmer", m2: 24, c: "#fff8ee" }, { x: 210, y: 10, w: 180, h: 140, name: "Schlafzimmer", m2: 16, c: "#eef6ff" }, { x: 10, y: 150, w: 200, h: 100, name: "Küche", m2: 10, c: "#f4fbe9" }, { x: 210, y: 150, w: 180, h: 100, name: "Bad", m2: 6, c: "#f0f0f6" }],
+          doors: [[200, 60, 20, 30], [90, 140, 34, 20], [270, 140, 34, 20]], windows: [[40, 6, 60, 8], [260, 6, 60, 8], [40, 246, 60, 8]],
+          items: [{ id: "sofa", x: 60, y: 60, pic: "🛋️", name: "das Sofa" }, { id: "lampe", x: 160, y: 40, pic: "💡", name: "die Lampe" }, { id: "teppich", x: 110, y: 100, pic: "🟫", name: "der Teppich" }, { id: "regal", x: 180, y: 115, pic: "📚", name: "das Regal" },
+            { id: "bett", x: 300, y: 70, pic: "🛏️", name: "das Bett" }, { id: "schrank", x: 360, y: 120, pic: "🚪", name: "der Schrank" }, { id: "tisch", x: 70, y: 200, pic: "🪵", name: "der Tisch" }, { id: "stuhl", x: 120, y: 210, pic: "🪑", name: "der Stuhl" },
+            { id: "spiegel", x: 300, y: 200, pic: "🪞", name: "der Spiegel" }, { id: "wasch", x: 340, y: 220, pic: "🫧", name: "die Waschmaschine" }] },
+          quiz: [{ say: "Wo ist das Bett?", answer: "bett", en: "Where's the bed?" }, { say: "Er ist bunt und liegt auf dem Boden. Was ist das?", answer: "teppich", en: "It's colourful and lies on the floor." }, { say: "Sie ist hell. Was ist das?", answer: "lampe", en: "It's bright (die)." }, { say: "Es ist bequem. Man sitzt darauf. Was ist das?", answer: "sofa", en: "It's comfortable; you sit on it (das)." }, { say: "Er ist im Bad. Was ist das?", answer: "spiegel", en: "It's in the bathroom (der)." }, { say: "Wo ist der Stuhl?", answer: "stuhl" }],
+          note: "The quiz uses <b>er</b>, <b>sie</b>, <b>es</b> as clues: <b>er</b> = a der-word, <b>sie</b> = a die-word, <b>es</b> = a das-word." }
+      ],
+      widget: {
+        type: "sort", label: "der, die or das? Sort the furniture",
+        cols: [{ k: "m", label: "der", color: "#2f6db5" }, { k: "f", label: "die", color: "#d0263d" }, { k: "n", label: "das", color: "#1f8a4c" }],
+        items: [{ t: "Stuhl", k: "m", pic: "🪑" }, { t: "Lampe", k: "f", pic: "💡" }, { t: "Bett", k: "n", pic: "🛏️" }, { t: "Schrank", k: "m", pic: "🚪" }, { t: "Sofa", k: "n", pic: "🛋️" }, { t: "Küche", k: "f", pic: "🍳" }, { t: "Regal", k: "n", pic: "📚" }, { t: "Teppich", k: "m", pic: "🟫" }, { t: "Wohnung", k: "f", pic: "🏢" }]
+      }
+    },
+    {
+      id: "g-pronomen",
+      title: "[[er]], [[es]], [[sie]] replace a noun: der → er, das → es, die → sie",
+      body: [
+        "For things, German uses the pronoun of the <b>grammatical gender</b>: [[Der Tisch ist schön. Er ist neu.]] · [[Das Bett ist bequem. Es kostet 159 Euro.]] · [[Die Lampe ist praktisch. Sie kostet 12 Euro.]]",
+        "Plural: [[sie]]: [[Die Stühle sind alt. Sie kosten 20 Euro.]]",
+        "So English ‘it’ can be [[er]], [[es]] or [[sie]]! The last letter helps: de<b>r</b> → e<b>r</b>, da<b>s</b> → e<b>s</b>, di<b>e</b> → si<b>e</b>."
+      ],
+      info: { type: "merge", title: "🔁 Article → pronoun", rows: [
+        { a: "Der Stuhl", b: "?", r: "Er kostet 25 Euro.", g: "m", ex: "Der Stuhl? Er kostet fünfundzwanzig Euro.", en: "The chair? It costs €25." },
+        { a: "Das Sofa", b: "?", r: "Es ist bequem.", g: "n", ex: "Das Sofa? Es ist bequem.", en: "The sofa? It's comfortable." },
+        { a: "Die Lampe", b: "?", r: "Sie ist hell.", g: "f", ex: "Die Lampe? Sie ist hell.", en: "The lamp? It's bright." },
+        { a: "Die Stühle", b: "?", r: "Sie sind alt.", g: "pl", ex: "Die Stühle? Sie sind alt.", en: "The chairs? They're old." }
+      ], note: "de<b>r</b> → e<b>r</b> · da<b>s</b> → e<b>s</b> · di<b>e</b> → si<b>e</b>" },
+      widget: {
+        type: "combo", label: "Answer with er, es or sie · pick a thing and a comment",
+        rows: [{ k: "tisch", label: "🪵 der Tisch" }, { k: "sofa", label: "🛋️ das Sofa" }, { k: "lampe", label: "💡 die Lampe" }, { k: "stuehle", label: "🪑 die Stühle" }],
+        cols: [{ k: "preis", label: "💶 price" }, { k: "schoen", label: "😍 nice" }, { k: "teuer", label: "💸 too expensive" }],
+        out: {
+          "tisch|preis": ["Er kostet achtzig Euro.", "It costs €80.", "der → er"], "tisch|schoen": ["Er ist schön.", "It's nice."], "tisch|teuer": ["Er ist zu teuer.", "It's too expensive."],
+          "sofa|preis": ["Es kostet dreihundert Euro.", "It costs €300.", "das → es"], "sofa|schoen": ["Es ist schön.", "It's nice."], "sofa|teuer": ["Es ist zu teuer.", "It's too expensive."],
+          "lampe|preis": ["Sie kostet zwölf Euro.", "It costs €12.", "die → sie"], "lampe|schoen": ["Sie ist schön.", "It's nice."], "lampe|teuer": ["Sie ist zu teuer.", "It's too expensive."],
+          "stuehle|preis": ["Sie kosten zwanzig Euro.", "They cost €20.", "plural → sie + -en"], "stuehle|schoen": ["Sie sind schön.", "They're nice.", "plural: sind"], "stuehle|teuer": ["Sie sind zu teuer.", "They're too expensive."]
+        }
+      }
+    },
+    {
+      id: "g-zahlen",
+      title: "Big numbers: [[hundert]], [[tausend]], [[eine Million]] · and prices",
+      body: [
+        "Hundreds: [[(ein)hundert]], [[zweihundert]], [[dreihundertneunundvierzig]] (349). Thousands: [[(ein)tausend]], [[zweitausend]]. The whole number is one long word up to 999.999: [[tausendzweihundert]] (1.200).",
+        "Written numbers: Germans use a <b>dot</b> for thousands and a <b>comma</b> for decimals: 1.200 = one thousand two hundred · 79,90 € = seventy-nine euros ninety.",
+        "Prices: [[79,90 €]] → [[neunundsiebzig Euro neunzig]]. [[Euro]] and [[Cent]] have no plural ending: [[zehn Euro]]. Ask: [[Was kostet …?]] or [[Wie viel kostet …?]]"
+      ],
+      info: { type: "numbers", title: "🔢 Big numbers · tap", list: [100, 101, 120, 199, 349, 500, 999, 1000, 1200, 2026, 10000, 15500, 100000, 1000000], hl: [101, 1200, 2026], math: { 349: "3·100 + 9 + 40", 1200: "1000 + 200", 2026: "2000 + 6 + 20" } },
+      widget: { type: "prices", label: "Preise · hear it, read it, write it", prices: [0.99, 1.5, 4.95, 12, 25, 29.9, 49, 79.9, 129, 159, 349, 1200] }
+    },
+    {
+      id: "g-finden",
+      title: "Opinions: [[Wie findest du …?]] · adjectives after [[sein]] · [[zu]]",
+      body: [
+        "Ask: [[Wie findest du den Tisch / die Lampe / das Sofa?]] (careful: [[der Tisch]] → [[den Tisch]] after finden, Akkusativ, Lektion 6).",
+        "Answer: [[Ich finde ihn / sie / es schön.]] or simply [[Er / Sie / Es ist schön.]] After [[sein]], the adjective has <b>no ending</b>: [[Das Sofa ist bequem.]]",
+        "Make it stronger or weaker: [[sehr schön]] · [[ziemlich teuer]] · [[ein bisschen alt]] · [[zu groß]] (= more than you want, a problem!). [[finden]] has an extra e: [[du findest]], [[er findet]]."
+      ],
+      info: [
+        { type: "compare", title: "👍👎 Opposites", cols: [
+          { head: "👍", color: "#1f8a4c", lines: [["schön", "nice"], ["billig", "cheap"], ["bequem", "comfortable"], ["neu", "new"], ["hell", "bright"], ["groß", "big"]] },
+          { head: "👎", color: "#d0263d", lines: [["hässlich", "ugly"], ["teuer", "expensive"], ["unbequem", "uncomfortable"], ["alt", "old"], ["dunkel", "dark"], ["klein", "small"]] }
+        ], note: "<b>un-</b> makes an opposite: bequem → [[unbequem]], praktisch → [[unpraktisch]]." },
+        { type: "scale", title: "💶 How expensive?", colors: ["#1f8a4c", "#d0263d"], items: [
+          { v: 6, fr: "sehr billig", en: "very cheap", pic: "🪙" }, { v: 30, fr: "günstig", en: "good value", pic: "👌" }, { v: 55, fr: "ein bisschen teuer", en: "a bit expensive", pic: "🤔" }, { v: 78, fr: "teuer", en: "expensive", pic: "💸" }, { v: 96, fr: "zu teuer!", en: "too expensive!", pic: "😱" }
+        ], ends: ["€", "€€€€"] }
+      ],
+      widget: {
+        type: "combo", label: "Give your opinion · pick a thing and an opinion",
+        rows: [{ k: "stuhl", label: "🪑 der Stuhl (25 €)" }, { k: "bett", label: "🛏️ das Bett (349 €)" }, { k: "lampe", label: "💡 die Lampe (12 €)" }],
+        cols: [{ k: "pos", label: "👍 positive" }, { k: "neg", label: "👎 negative" }, { k: "zu", label: "⚠️ too …" }],
+        out: {
+          "stuhl|pos": ["Ich finde den Stuhl schön. Er ist sehr bequem.", "I think the chair is nice. It's very comfortable.", "der → den after finden"], "stuhl|neg": ["Ich finde ihn hässlich.", "I think it's ugly.", "ihn = it (der word, after finden)"], "stuhl|zu": ["Er ist zu alt.", "It's too old."],
+          "bett|pos": ["Ich finde das Bett toll. Es ist modern.", "I think the bed is great. It's modern."], "bett|neg": ["Ich finde es unbequem.", "I think it's uncomfortable."], "bett|zu": ["Es ist zu teuer.", "It's too expensive."],
+          "lampe|pos": ["Ich finde die Lampe praktisch.", "I think the lamp is practical."], "lampe|neg": ["Ich finde sie ein bisschen dunkel.", "I think it's a bit dark."], "lampe|zu": ["Sie ist zu klein.", "It's too small."]
+        }
+      }
+    }
+  ],
+
+  expressions: [
+    { fn: "Nach dem Preis fragen", fnEn: "prices", icon: "💶", items: [
+      ["Was kostet der Stuhl?", "How much is the chair?", "std", true],
+      ["Wie viel kosten die Stühle?", "How much are the chairs?", "std", true],
+      ["Er kostet fünfundzwanzig Euro.", "It costs €25.", "std", true],
+      ["Das ist (zu) teuer. · Das ist billig / günstig.", "That's (too) expensive. · That's cheap / good value.", "std", true],
+      ["Zusammen dreißig Euro?", "Thirty euros for both?", "ugs"]
+    ] },
+    { fn: "Etwas bewerten", fnEn: "opinions", icon: "👍", items: [
+      ["Wie findest du das Sofa?", "What do you think of the sofa?", "du", true],
+      ["Wie finden Sie den Tisch?", "What do you think of the table?", "sie"],
+      ["Ich finde es schön / praktisch / bequem.", "I think it's nice / practical / comfortable.", "std", true],
+      ["Er ist zu groß / zu alt.", "It's too big / too old.", "std"],
+      ["Super! · Toll! · Na ja …", "Great! · Brilliant! · Well …", "ugs"]
+    ] },
+    { fn: "Hilfe anbieten und annehmen", fnEn: "in a shop", icon: "🙋", items: [
+      ["Kann ich Ihnen helfen?", "Can I help you?", "sie", true],
+      ["Suchen Sie etwas Bestimmtes?", "Are you looking for something in particular?", "sie"],
+      ["Ja, gern. Ich suche einen Schrank.", "Yes, please. I'm looking for a wardrobe.", "std", true],
+      ["Nein, danke. Ich schaue nur.", "No, thanks. I'm just looking.", "std", true]
+    ] }
+  ],
+  flow: { type: "flow", title: "🗺️ Conversation map · at the flea market", lanes: ["Kundin", "Verkäufer"], av: ["f4", "m4"], steps: [
+    { s: 0, fr: "Entschuldigung, was kostet die Lampe?", en: "Excuse me, how much is the lamp?" },
+    { s: 1, fr: "Sie kostet fünfzehn Euro.", en: "It's fifteen euros." },
+    { s: 0, fr: "Fünfzehn? Das ist zu teuer. Zehn Euro?", en: "Fifteen? That's too expensive. Ten euros?" },
+    { s: 1, fr: "Zwölf Euro. Okay?", en: "Twelve euros. OK?", alt: ["Na gut, zehn Euro."] },
+    { s: 0, fr: "Okay, ich nehme sie!", en: "OK, I'll take it!" }
+  ] },
+
+  sounds: {
+    intro: "German vowels can be <b>long</b> or <b>short</b>, and it changes the meaning. A vowel is usually <b>long</b> before one consonant or an <b>h</b> ([[Stuhl]], [[Sofa]]) and <b>short</b> before two consonants ([[Bett]], [[Tisch]]).",
+    letters: [
+      { l: "a · e · i · o · u (lang)", name: "long vowels", tip: "Hold the vowel: before one consonant ([[das Sofa]], [[das Regal]], [[der Name]]) or before h ([[der Stuhl]], [[ihn]]). Double vowels are long too: [[der Tee]].", ex: ["der Stuhl", "das Sofa", "das Regal", "der Name"] },
+      { l: "a · e · i · o · u (kurz)", name: "short vowels", tip: "Quick and crisp, before a double consonant: [[das Bett]], [[der Tisch]], [[der Schrank]], [[die Lampe]], [[hell]].", ex: ["das Bett", "der Tisch", "die Lampe", "hell"] }
+    ],
+    pairs: [
+      { a: ["den", "the (Akk.)"], b: ["denn", "because"], note: "long e / short e" },
+      { a: ["die Miete", "the rent"], b: ["die Mitte", "the middle"], note: "long i / short i" },
+      { a: ["der Staat", "the state"], b: ["die Stadt", "the town"], note: "long a / short a" },
+      { a: ["ihn", "him / it"], b: ["in", "in"], note: "long i / short i" },
+      { a: ["fünfzehn Euro", "€15"], b: ["fünfzig Euro", "€50"], note: "-zehn / -zig" },
+      { a: ["der Stuhl", "the chair"], b: ["die Stühle", "the chairs"], note: "u / ü" }
+    ]
+  },
+  classify: {
+    label: "👂 er, sie oder es?", q: "Listen to the noun. Which pronoun replaces it?",
+    options: ["er (der)", "sie (die)", "es (das)"],
+    items: [
+      { say: "der Schrank", a: 0 }, { say: "die Lampe", a: 1 }, { say: "das Regal", a: 2 }, { say: "der Teppich", a: 0 }, { say: "die Kommode", a: 1 },
+      { say: "das Bett", a: 2 }, { say: "der Spiegel", a: 0 }, { say: "die Küche", a: 1 }, { say: "das Bild", a: 2 }
+    ]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Der Stuhl kostet fünfundzwanzig Euro.", ok: true },
+    { type: "mcq", tag: "Dialog 1", q: "Amaka bezahlt für den Stuhl und die Lampe …", options: ["30 Euro", "37 Euro", "25 Euro"], answer: 0 },
+    { type: "tf", tag: "Dialog 2", s: "Das erste Bett ist zu teuer für Amaka.", ok: true },
+    { type: "mcq", tag: "Dialog 2", q: "Das Bett ‘Lund’ kostet …", options: ["159 €", "349 €", "150 €"], answer: 0 },
+    { type: "tf", tag: "Dialog 3", s: "Der Teppich kostet fünfzig Euro.", ok: false, explain: "Nur fünfzehn Euro." },
+    { type: "tf", tag: "Dialog 4", s: "Tomás' Wohnung hat keine Küche.", ok: true },
+    { type: "mcq", tag: "Dialog 5", q: "Emre findet das Regal …", options: ["zu groß", "zu teuer", "hässlich"], answer: 0 },
+    { type: "fill", tag: "der / die / das", sentence: "___ Sofa ist bequem.", options: ["Das", "Der", "Die"], answer: 0 },
+    { type: "fill", tag: "der / die / das", sentence: "___ Lampe ist hell.", options: ["Die", "Der", "Das"], answer: 0 },
+    { type: "fill", tag: "der / die / das", sentence: "___ Schrank ist zu groß.", options: ["Der", "Die", "Das"], answer: 0 },
+    { type: "fill", tag: "der / die / das", sentence: "___ Stühle sind alt.", options: ["Die", "Der", "Das"], answer: 0, explain: "Plural → always die." },
+    { type: "fill", tag: "er / es / sie", sentence: "Der Teppich? ___ kostet 15 Euro.", options: ["Er", "Es", "Sie"], answer: 0 },
+    { type: "fill", tag: "er / es / sie", sentence: "Das Regal? ___ ist praktisch.", options: ["Es", "Er", "Sie"], answer: 0 },
+    { type: "fill", tag: "er / es / sie", sentence: "Die Kommode? ___ ist sehr schön.", options: ["Sie", "Er", "Es"], answer: 0 },
+    { type: "fill", tag: "er / es / sie", sentence: "Die Betten? ___ kosten 200 Euro.", options: ["Sie", "Es", "Er"], answer: 0 },
+    { type: "fill", tag: "finden", sentence: "Wie ___ du die Wohnung?", options: ["findest", "findst", "finden"], answer: 0 },
+    { type: "type", tag: "Plural", q: "Plural: der Stuhl → die …", answers: ["Stühle", "die Stühle"] },
+    { type: "type", tag: "Plural", q: "Plural: das Bett → die …", answers: ["Betten", "die Betten"] },
+    { type: "mcq", tag: "Zahlen", q: "« dreihundertneunundvierzig » = ?", options: ["349", "394", "943"], answer: 0 },
+    { type: "mcq", tag: "Zahlen", q: "1.200 € = ?", options: ["tausendzweihundert Euro", "eins Komma zwei Euro", "zwölfhundert Euro, the only way"], answer: 0, explain: "Zwölfhundert is also heard, but tausendzweihundert is standard." },
+    { type: "listen", tag: "Preise", q: "How much is it?", say: "Neunundsiebzig Euro neunzig.", options: ["79,90 €", "97,90 €", "79,19 €"], answer: 0 },
+    { type: "listen", tag: "Preise", q: "How much is it?", say: "Das kostet hundertneunundfünfzig Euro.", options: ["159 €", "195 €", "1.059 €"], answer: 0 },
+    { type: "mcq", tag: "Gegenteil", q: "Das Gegenteil von « teuer » ist …", options: ["billig", "hässlich", "klein"], answer: 0 },
+    { type: "mcq", tag: "Gegenteil", q: "Das Gegenteil von « hell » ist …", options: ["dunkel", "neu", "bequem"], answer: 0 },
+    { type: "reply", tag: "Was passt?", prompt: "Kann ich Ihnen helfen?", options: ["Ja, gern. Ich suche ein Sofa.", "Er kostet 20 Euro.", "Ich finde es hässlich."], answer: 0 },
+    { type: "reply", tag: "Was passt?", prompt: "Wie findest du den Sessel?", options: ["Ich finde ihn sehr bequem.", "Er kostet sehr bequem.", "Ja, gern."], answer: 0 },
+    { type: "reply", tag: "Was passt?", prompt: "Suchen Sie etwas Bestimmtes?", options: ["Nein, danke. Ich schaue nur.", "Ja, das ist billig.", "Sie ist schön."], answer: 0 },
+    { type: "order", tag: "Bilden Sie den Satz", en: "How much is the shelf?", words: ["Was", "kostet", "das", "Regal?"] },
+    { type: "order", tag: "Bilden Sie den Satz", en: "The bed is too expensive for me.", words: ["Das", "Bett", "ist", "zu", "teuer", "für", "mich."] },
+    { type: "mcq", tag: "Wortschatz", q: "Was passt nicht?", options: ["der Flohmarkt", "der Tisch", "das Sofa", "der Schrank"], answer: 0, explain: "der Flohmarkt is a place, not furniture." }
+  ],
+
+  roleplays: [
+    { title: "🧺 Auf dem Flohmarkt", brief: "You're at a flea market and want a mirror. Ask the price and bargain a little.", memo: ["Was kostet…?", "Das ist zu teuer.", "… Euro?", "Ich nehme ihn / sie / es."], partner: "m4", you: "f2",
+      turns: [
+        { them: "Guten Tag! Suchen Sie etwas?", themEn: "Hello! Are you looking for something?", hint: "Ask how much the mirror (der Spiegel) costs.", you: "Ja. Was kostet der Spiegel?", youEn: "Yes. How much is the mirror?" },
+        { them: "Er kostet vierzig Euro. Er ist sehr alt!", themEn: "It's forty euros. It's very old!", hint: "Too expensive. Offer 25 euros.", you: "Das ist zu teuer. Fünfundzwanzig Euro?", youEn: "That's too expensive. Twenty-five euros?" },
+        { them: "Hm … dreißig Euro. Okay?", themEn: "Hm … thirty euros. OK?", hint: "Accept: you'll take it.", you: "Okay, dreißig Euro. Ich nehme ihn!", youEn: "OK, thirty euros. I'll take it!" }
+      ] },
+    { title: "🏬 Im Möbelhaus", brief: "A shop assistant offers help. You need a sofa, but not too expensive.", memo: ["Ich suche…", "Was kostet es?", "Ich finde es…", "Haben Sie auch…?"], partner: "f5", you: "m1",
+      turns: [
+        { them: "Kann ich Ihnen helfen?", themEn: "Can I help you?", hint: "Yes please: you're looking for a sofa.", you: "Ja, gern. Ich suche ein Sofa.", youEn: "Yes, please. I'm looking for a sofa." },
+        { them: "Wie finden Sie das Sofa hier? Es ist sehr modern.", themEn: "What do you think of this sofa? It's very modern.", hint: "It's nice. Ask the price.", you: "Es ist schön. Was kostet es?", youEn: "It's nice. How much is it?" },
+        { them: "Achthundertneunzig Euro.", themEn: "Eight hundred and ninety euros.", hint: "Too expensive! Ask if they have one for about 400.", you: "Oh, das ist zu teuer. Haben Sie auch ein Sofa für vierhundert Euro?", youEn: "Oh, that's too expensive. Have you got a sofa for 400 euros too?" }
+      ] },
+    { title: "🛋️ Bei Freunden · Wie findest du …?", brief: "A friend shows you her new flat and asks your opinion. Be honest but kind.", memo: ["Ich finde ihn / sie / es…", "Er / Sie / Es ist…", "sehr / ein bisschen / zu…"], partner: "f4", you: "f1",
+      turns: [
+        { them: "Wie findest du die Wohnung?", themEn: "What do you think of the flat?", hint: "Great and bright.", you: "Toll! Sie ist sehr hell.", youEn: "Great! It's very bright." },
+        { them: "Und der Teppich?", themEn: "And the rug?", hint: "It's colourful, nice.", you: "Er ist bunt. Ich finde ihn schön.", youEn: "It's colourful. I think it's nice." },
+        { them: "Und das Sofa?", themEn: "And the sofa?", hint: "A bit old, but comfortable.", you: "Es ist ein bisschen alt, aber bequem.", youEn: "It's a bit old, but comfortable." }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Meine Traumwohnung für 2.000 Euro", intro: "You have exactly 2.000 euros to furnish an empty flat. Choose furniture (from a furniture store website, a flea market or a classifieds site) and present your shopping list.",
+      steps: [["Vorbereitung", ["List what you need: Bett, Schrank, Tisch, Stühle, Sofa, Lampe…", "Find prices online or invent them. Write each item with its article."]], ["Durchführung", ["Make a shopping list with prices, then add them up. Is it under 2.000 €?", "Write one opinion for each item: [[Das Sofa ist bequem.]]"]], ["Präsentation", ["Present your flat: [[Das Bett kostet… Es ist…]]", "The class votes: whose flat is the nicest? whose is the cheapest?"]]],
+      phrases: ["Ich brauche …", "Der / Die / Das … kostet …", "Er / Sie / Es ist …", "Zusammen kostet das …"],
+      model: { type: "card", style: "receipt", caption: "🧾 Amaka's shopping list · tap a line", title: "MEINE WOHNUNG", sub: "Budget: 2.000 €", rows: [["das Bett ‘Lund’", "159,00 €", "das Bett: hundertneunundfünfzig Euro"], ["der Schrank", "249,00 €", "der Schrank: zweihundertneunundvierzig Euro"], ["der Stuhl (Flohmarkt)", "25,00 €", "der Stuhl: fünfundzwanzig Euro"], ["die Lampe (Flohmarkt)", "5,00 €", "die Lampe: fünf Euro"], ["der Teppich", "15,00 €", "der Teppich: fünfzehn Euro"], ["die Küche (Vormieter)", "1.200,00 €", "die Küche: tausendzweihundert Euro"], ["Zusammen", "1.653,00 €", "Zusammen: tausendsechshundertdreiundfünfzig Euro"]], foot: "Rest: 347 € 🎉" } }
+  ],
+  pruefung: {
+    skill: "Hören, Teil 1", title: "Goethe A1 listening part 1: short everyday dialogues",
+    about: "In <b>Hören Teil 1</b> you hear six short everyday conversations (in a shop, at the station, on the phone…) and choose <b>a, b or c</b>: often a <b>price</b>, a <b>time</b>, a <b>number</b> or a <b>place</b>. You hear each text <b>twice</b>.",
+    tips: ["Read the question and the three options <b>before</b> you listen.", "All three numbers are often mentioned! Listen for the final, correct one (e.g. after a discount).", "Remember: 21–99 backwards. Write the digits as you hear them.", "Second listening: check, don't change your answer without a reason."],
+    items: [
+      { type: "listen", q: "Was kostet der Sessel jetzt?", say: "Der Sessel kostet normalerweise hundertzwanzig Euro. Aber heute ist er im Angebot: nur neunzig Euro.", options: ["90 €", "120 €", "19 €"], answer: 0 },
+      { type: "listen", q: "Was sucht die Frau?", say: "Guten Tag, ich suche eine Lampe für mein Schlafzimmer. Haben Sie auch kleine Lampen?", options: ["eine Lampe", "ein Bett", "einen Schrank"], answer: 0 },
+      { type: "listen", q: "Wie viel bezahlt der Mann?", say: "Die drei Stühle kosten zusammen fünfundsiebzig Euro. Und der Tisch kostet sechzig. Zusammen hundertfünfunddreißig Euro, bitte.", options: ["135 €", "75 €", "60 €"], answer: 0 },
+      { type: "listen", q: "Wie findet die Frau das Sofa?", say: "Das Sofa ist schön, aber es ist zu groß für meine Wohnung.", options: ["zu groß", "zu teuer", "unbequem"], answer: 0 },
+      { type: "listen", q: "Wo ist das Regal?", say: "Die Regale finden Sie im ersten Stock, gleich neben den Betten.", options: ["im ersten Stock", "im Erdgeschoss", "im Keller"], answer: 0 }
+    ]
+  },
+  spiel: {
+    title: "Der, die oder das? · speed round",
+    intro: "Quick! Choose the article. Tip: -e and -ung words are often die.",
+    items: [
+      { type: "mcq", q: "… Spiegel", options: ["der", "die", "das"], answer: 0, keepOrder: true },
+      { type: "mcq", q: "… Wohnung", options: ["der", "die", "das"], answer: 1, keepOrder: true },
+      { type: "mcq", q: "… Regal", options: ["der", "die", "das"], answer: 2, keepOrder: true },
+      { type: "mcq", q: "… Kommode", options: ["der", "die", "das"], answer: 1, keepOrder: true },
+      { type: "mcq", q: "… Teppich", options: ["der", "die", "das"], answer: 0, keepOrder: true },
+      { type: "mcq", q: "… Bild", options: ["der", "die", "das"], answer: 2, keepOrder: true },
+      { type: "mcq", q: "… Waschmaschine", options: ["der", "die", "das"], answer: 1, keepOrder: true },
+      { type: "mcq", q: "… Sofa", options: ["der", "die", "das"], answer: 2, keepOrder: true }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "card", style: "board", caption: "🧺 A night flea market · tap a line", title: "NACHTFLOHMARKT", sub: "Samstag · 18 bis 24 Uhr · in a big market hall", rows: [
+      ["Was?", "Möbel, Lampen, Bücher, Kleidung, Platten", "Es gibt Möbel, Lampen, Bücher, Kleidung und Schallplatten."], ["Wann?", "abends, im Licht von Lampions", "Der Markt ist abends."], ["Eintritt", "3 Euro, Kinder frei", "Der Eintritt kostet drei Euro."], ["Tipp", "Handeln ist erlaubt!", "Handeln ist erlaubt!"]
+    ], foot: "Night flea markets are popular in many German cities." }
+  ],
+  culture: [
+    { icon: "🍳", kind: "Landeskunde", t: "Flats without kitchens", d: "In Germany, rented flats are often let <b>without a fitted kitchen</b> (ohne Einbauküche). Tenants bring their own kitchen when they move, or buy it from the previous tenant (<b>Vormieter</b>)." },
+    { icon: "🧺", kind: "Landeskunde", t: "Flohmarkt", d: "Flea markets are a weekend tradition: in parks, car parks and market halls. Bargaining (<b>handeln</b>) is normal: [[Geht das auch für zehn Euro?]]" },
+    { icon: "🔢", kind: "Sprache", t: "1.200,50 €", d: "Germans write <b>1.200,50</b> where English writes 1,200.50: dot for thousands, comma for decimals. On price tags you'll often see <b>9,99 €</b> or <b>9,– €</b>." },
+    { icon: "♻️", kind: "D-A-CH", t: "Sperrmüll and Zu verschenken", d: "Old furniture is collected as <b>Sperrmüll</b> (bulky waste) on fixed days. Often people put things on the pavement with a sign <b>Zu verschenken</b> (free to take)." },
+    { icon: "🙃", kind: "Klischee?", t: "« Everyone buys their furniture at the same Swedish store. »", d: "It's very popular, but second-hand furniture, online classifieds and flea markets are just as common, especially for students." }
+  ],
+  tips: [
+    { icon: "🧠", t: "Learn the article with the noun", d: "Write nouns in colour: <span class='g-m'>blue der</span>, <span class='g-f'>red die</span>, <span class='g-n'>green das</span>. Your memory keeps the colour!" },
+    { icon: "🔁", t: "der → er, das → es, die → sie", d: "Look at the last letter of the article." },
+    { icon: "💶", t: "Euro has no -s", d: "[[zwanzig Euro]], [[fünfzig Cent]]." }
+  ],
+  mistakes: [
+    ["Der Lampe ist schön.", "Die Lampe ist schön.", "die Lampe"],
+    ["Das Tisch kostet 80 Euro.", "Der Tisch kostet 80 Euro.", "der Tisch"],
+    ["Der Stuhl? Es kostet 25 Euro.", "Der Stuhl? Er kostet 25 Euro.", "der → er"],
+    ["Die Stühle kostet 50 Euro.", "Die Stühle kosten 50 Euro.", "plural verb"],
+    ["Das kostet zwanzig Euros.", "Das kostet zwanzig Euro.", "no plural -s"],
+    ["Wie findst du das?", "Wie findest du das?", "find-e-st"],
+    ["tisch", "der Tisch", "capital letter + article"],
+    ["Das Bett ist bequemes.", "Das Bett ist bequem.", "no ending after sein"]
+  ]
+});
+</script><script>// Lektion 5 · Wie heißt das auf Deutsch? (Menschen A1, Modul 2, book pp. 31–34: Gegenstände, Produkte)
+// Topic: asking for words · asking someone to repeat · describing things (colour, shape, material) · thanking · filling in a form
+// Grammar: indefinite article ein, eine · negative article kein, keine
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l05", rubrique: 2, num: 5,
+  title: "What's that in German?",
+  titleFr: "Wie heißt das auf Deutsch?",
+  pages: "Book pp. 31–34 · Gegenstände, Produkte",
+  opener: { fr: "Was ist das? — Das ist ein Schlüssel. Aber das ist kein Schlüssel von mir!", en: "What's that? — It's a key. But it's not my key!" },
+  hero: { scene: "objets", staff: "Herr Kühn", people: { "Herr Kühn": "m6", "Yuki": "f2" } },
+  situations: [
+    ["❓", "Was ist das?", "ask about things: [[Was ist das?]] — [[Das ist ein Kuli.]]"],
+    ["🗣️", "Wie heißt das auf Deutsch?", "ask for words and repetition: [[Wie bitte?]] · [[Können Sie das bitte wiederholen?]]"],
+    ["🎨", "Wie ist es?", "describe: colour, shape, material: [[Die Tasche ist rot, rund und aus Leder.]]"],
+    ["🚫", "Kein …", "say what something isn't: [[Das ist kein Handy, das ist eine Kamera.]]"],
+    ["📝", "Das Formular", "fill in a lost-property form · say thank you: [[Vielen Dank!]] — [[Gern geschehen!]]"]
+  ],
+  goals: [
+    "Ask what something is and name it with [[ein]] / [[eine]]: [[Was ist das? — Das ist eine Brille.]]",
+    "Ask for a word in German: [[Wie heißt das auf Deutsch?]] · [[Was heißt ‘key’ auf Deutsch?]] · [[Wie schreibt man das?]]",
+    "Ask someone to repeat or speak slowly: [[Wie bitte?]] · [[Noch einmal, bitte.]] · [[Langsam, bitte!]]",
+    "Say what something is not with [[kein]] / [[keine]]: [[Das ist kein Kuli, das ist ein Bleistift.]]",
+    "Describe objects: colours ([[rot]], [[blau]]…), shapes ([[rund]], [[eckig]]) and materials ([[aus Holz]], [[aus Metall]])",
+    "Thank someone and react: [[Danke schön!]] — [[Bitte schön!]] · [[Gern geschehen!]]"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "asking for words · asking to repeat · describing things · thanking · a form"],
+    ["🧩", "Grammatik", "ein / eine · kein / keine · der → ein, das → ein, die → eine"],
+    ["🗂️", "Wortschatz", "everyday objects · colours · shapes · materials"],
+    ["🔊", "Aussprache", "the German ch: ich-sound and ach-sound"],
+    ["⭐", "The phrase to learn first", "[[Wie heißt das auf Deutsch?]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "What's that in German?", titleFr: "Im Kurs · Wie heißt das auf Deutsch?",
+      note: "Tomás doesn't know a word. Listen to how he asks for it, and to [[ein]] / [[eine]].",
+      scene: "classe", staff: "Frau Lorenz", people: { "Frau Lorenz": "f3", "Tomás": "m1" },
+      lines: [
+        ["Tomás", "Frau Lorenz, wie heißt das auf Deutsch?", "Mrs Lorenz, what's that in German?"],
+        ["Frau Lorenz", "Das ist ein Radiergummi.", "That's a rubber (eraser)."],
+        ["Tomás", "Wie bitte? Noch einmal, bitte. Langsam!", "Sorry? Once more, please. Slowly!"],
+        ["Frau Lorenz", "Ein Ra-dier-gum-mi. Der Radiergummi.", "A ru-bber. The rubber."],
+        ["Tomás", "Und wie schreibt man das?", "And how do you spell that?"],
+        ["Frau Lorenz", "R – A – D – I – E – R – G – U – Doppel-M – I.", "R – A – D – I – E – R – G – U – double M – I."],
+        ["Tomás", "Danke! Und was heißt ‘pencil case’ auf Deutsch?", "Thanks! And what's ‘pencil case’ in German?"],
+        ["Frau Lorenz", "Das ist ein Mäppchen. Oder auch: ein Federmäppchen.", "That's a ‘Mäppchen’. Or also: a ‘Federmäppchen’."]
+      ],
+      glossary: [["Wie heißt das auf Deutsch?", "What's that called in German?"], ["Was heißt … auf Deutsch?", "What's … in German?"], ["Noch einmal, bitte.", "Once more, please."], ["Langsam, bitte!", "Slowly, please!"]]
+    },
+    {
+      id: "d2", n: 2, title: "At the lost property office", titleFr: "Im Fundbüro · Meine Tasche ist weg!",
+      note: "Yuki has lost her bag. Listen to how she describes it: colour, shape, material. And to [[kein]] / [[keine]].",
+      scene: "objets", staff: "Herr Kühn", people: { "Herr Kühn": "m6", "Yuki": "f2" },
+      lines: [
+        ["Yuki", "Guten Tag! Meine Tasche ist weg. Ich glaube, im Bus.", "Hello! My bag is gone. I think it was on the bus."],
+        ["Herr Kühn", "Wie ist die Tasche? Welche Farbe hat sie?", "What's the bag like? What colour is it?"],
+        ["Yuki", "Sie ist rot. Und klein und rund.", "It's red. And small and round."],
+        ["Herr Kühn", "Ist sie aus Leder?", "Is it made of leather?"],
+        ["Yuki", "Nein, sie ist aus Stoff.", "No, it's made of fabric."],
+        ["Herr Kühn", "Hier ist eine Tasche. Ist das Ihre Tasche?", "Here's a bag. Is that your bag?"],
+        ["Yuki", "Nein, das ist keine Tasche, das ist ein Rucksack! Und er ist blau.", "No, that's not a bag, that's a rucksack! And it's blue."],
+        ["Herr Kühn", "Ah, Moment … Und die hier? Rot, rund, aus Stoff.", "Ah, one moment … And this one? Red, round, fabric."],
+        ["Yuki", "Ja! Das ist meine Tasche! Vielen Dank!", "Yes! That's my bag! Thank you very much!"],
+        ["Herr Kühn", "Gern geschehen!", "You're welcome!"]
+      ],
+      glossary: [["Meine Tasche ist weg.", "My bag is gone."], ["Welche Farbe hat sie?", "What colour is it?"], ["aus Leder / aus Stoff", "made of leather / fabric"], ["Gern geschehen!", "You're welcome!"]]
+    },
+    {
+      id: "d3", n: 3, title: "What's in your bag?", titleFr: "In der Pause · Was ist in deiner Tasche?",
+      note: "Emre and Amaka look in their bags. Listen to [[ein]], [[eine]] and to [[kein]] / [[keine]].",
+      scene: "cafe", people: { "Emre": "m3", "Amaka": "f4" },
+      lines: [
+        ["Emre", "Amaka, hast du einen Kuli? Mein Kuli ist leer.", "Amaka, have you got a pen? My pen has run out."],
+        ["Amaka", "Moment … Hier: ein Kalender, ein Schlüssel, eine Brille, ein Handy …", "One moment … Here: a diary, a key, glasses, a phone …"],
+        ["Emre", "Und ein Kuli?", "And a pen?"],
+        ["Amaka", "Nein, kein Kuli. Aber hier ist ein Bleistift!", "No, no pen. But here's a pencil!"],
+        ["Emre", "Super, danke. Hast du auch ein Taschentuch?", "Great, thanks. Have you also got a tissue?"],
+        ["Amaka", "Nein, leider kein Taschentuch. Aber eine Packung Kaugummis!", "No, sorry, no tissue. But a pack of chewing gum!"],
+        ["Emre", "Haha, deine Tasche ist ein Supermarkt!", "Haha, your bag is a supermarket!"]
+      ],
+      glossary: [["der Kuli", "the (ballpoint) pen"], ["leer", "empty; run out"], ["die Brille", "the glasses"], ["das Taschentuch", "the tissue, handkerchief"]]
+    },
+    {
+      id: "d4", n: 4, title: "A product online", titleFr: "Im Internet · Ein Produkt beschreiben",
+      note: "Jonas and Lisa look at products online. Listen to the descriptions: colour, shape, material and price.",
+      scene: "bureau", people: { "Jonas": "m5", "Lisa": "f1" },
+      lines: [
+        ["Lisa", "Schau mal, eine Lampe für dein Büro! Sie ist aus Holz.", "Look, a lamp for your office! It's made of wood."],
+        ["Jonas", "Hm, welche Farbe hat sie?", "Hm, what colour is it?"],
+        ["Lisa", "Sie ist weiß und grün. Und sie ist rund.", "It's white and green. And it's round."],
+        ["Jonas", "Ist das eine Lampe oder ein Lautsprecher?", "Is that a lamp or a speaker?"],
+        ["Lisa", "Beides! Eine Lampe mit Lautsprecher. Sie kostet neunundfünfzig Euro.", "Both! A lamp with a speaker. It costs fifty-nine euros."],
+        ["Jonas", "Lustig! Aber ich brauche keine Lampe. Ich brauche eine Maus.", "Funny! But I don't need a lamp. I need a mouse."]
+      ],
+      glossary: [["aus Holz", "made of wood"], ["Welche Farbe hat …?", "What colour is …?"], ["beides", "both"], ["der Lautsprecher", "the loudspeaker"]]
+    },
+    {
+      id: "d5", n: 5, title: "The form", titleFr: "Im Fundbüro · Das Formular",
+      note: "Herr Kühn helps a man fill in a lost-property form. Listen to the spelling and the questions.",
+      scene: "objets", staff: "Herr Kühn", people: { "Herr Kühn": "m6", "Herr Vogt": "m4" },
+      lines: [
+        ["Herr Kühn", "Was haben Sie verloren?", "What have you lost?"],
+        ["Herr Vogt", "Einen Regenschirm. Er ist schwarz und lang.", "An umbrella. It's black and long."],
+        ["Herr Kühn", "Hier haben wir leider keinen schwarzen Regenschirm. Bitte füllen Sie das Formular aus. Ihr Name?", "Unfortunately we don't have a black umbrella here. Please fill in the form. Your name?"],
+        ["Herr Vogt", "Vogt, mit V und mit T am Ende.", "Vogt, with V and T at the end."],
+        ["Herr Kühn", "Und Ihre Telefonnummer?", "And your phone number?"],
+        ["Herr Vogt", "Null drei vier eins, zweiundfünfzig, achtzehn, null sieben.", "0341 52 18 07."],
+        ["Herr Kühn", "Danke. Wir rufen Sie an.", "Thank you. We'll call you."]
+      ],
+      glossary: [["verloren", "lost"], ["der Regenschirm", "the umbrella"], ["das Formular ausfüllen", "to fill in the form"], ["Wir rufen Sie an.", "We'll call you."]]
+    }
+  ],
+
+  vocab: [
+    { t: "der Kuli", pl: "die Kulis", g: "m", en: "the ballpoint pen", pic: "🖊️", cat: "Gegenstände" },
+    { t: "der Bleistift", pl: "die Bleistifte", g: "m", en: "the pencil", pic: "✏️", cat: "Gegenstände" },
+    { t: "der Radiergummi", pl: "die Radiergummis", g: "m", en: "the rubber, eraser", pic: "🧽", cat: "Gegenstände" },
+    { t: "der Schlüssel", pl: "die Schlüssel", g: "m", en: "the key", pic: "🔑", cat: "Gegenstände" },
+    { t: "der Kalender", pl: "die Kalender", g: "m", en: "the diary, calendar", pic: "📅", cat: "Gegenstände" },
+    { t: "der Rucksack", pl: "die Rucksäcke", g: "m", en: "the rucksack", pic: "🎒", cat: "Gegenstände" },
+    { t: "der Regenschirm", pl: "die Regenschirme", g: "m", en: "the umbrella", pic: "☂️", cat: "Gegenstände" },
+    { t: "der Geldbeutel", pl: "die Geldbeutel", g: "m", en: "the purse, wallet", pic: "👛", cat: "Gegenstände", note: "also [[das Portemonnaie]]" },
+    { t: "die Tasche", pl: "die Taschen", g: "f", en: "the bag", pic: "👜", cat: "Gegenstände" },
+    { t: "die Brille", pl: "die Brillen", g: "f", en: "the glasses", pic: "👓", cat: "Gegenstände", note: "singular in German: [[eine Brille]]" },
+    { t: "die Uhr", pl: "die Uhren", g: "f", en: "the watch, clock", pic: "⌚", cat: "Gegenstände" },
+    { t: "die Kamera", pl: "die Kameras", g: "f", en: "the camera", pic: "📷", cat: "Gegenstände" },
+    { t: "die Flasche", pl: "die Flaschen", g: "f", en: "the bottle", pic: "🍾", cat: "Gegenstände" },
+    { t: "die Zeitung", pl: "die Zeitungen", g: "f", en: "the newspaper", pic: "📰", cat: "Gegenstände" },
+    { t: "das Handy", pl: "die Handys", g: "n", en: "the mobile phone", pic: "📱", cat: "Gegenstände" },
+    { t: "das Buch", pl: "die Bücher", g: "n", en: "the book", pic: "📕", cat: "Gegenstände" },
+    { t: "das Heft", pl: "die Hefte", g: "n", en: "the exercise book", pic: "📓", cat: "Gegenstände" },
+    { t: "das Mäppchen", pl: "die Mäppchen", g: "n", en: "the pencil case", pic: "🖍️", cat: "Gegenstände" },
+    { t: "das Taschentuch", pl: "die Taschentücher", g: "n", en: "the tissue, handkerchief", pic: "🤧", cat: "Gegenstände" },
+    { t: "das Feuerzeug", pl: "die Feuerzeuge", g: "n", en: "the lighter", pic: "🔥", cat: "Gegenstände" },
+    { t: "das Formular", pl: "die Formulare", g: "n", en: "the form", pic: "📝", cat: "Gegenstände" },
+    { t: "rot", en: "red", pic: "🔴", cat: "Farben" },
+    { t: "blau", en: "blue", pic: "🔵", cat: "Farben" },
+    { t: "gelb", en: "yellow", pic: "🟡", cat: "Farben" },
+    { t: "grün", en: "green", pic: "🟢", cat: "Farben" },
+    { t: "schwarz", en: "black", pic: "⚫", cat: "Farben" },
+    { t: "weiß", en: "white", pic: "⚪", cat: "Farben" },
+    { t: "grau", en: "grey", pic: "🩶", cat: "Farben" },
+    { t: "braun", en: "brown", pic: "🟤", cat: "Farben" },
+    { t: "orange", en: "orange", pic: "🟠", cat: "Farben" },
+    { t: "lila", en: "purple", pic: "🟣", cat: "Farben" },
+    { t: "rosa", en: "pink", pic: "🩷", cat: "Farben" },
+    { t: "bunt", en: "colourful", pic: "🌈", cat: "Farben" },
+    { t: "rund", en: "round", pic: "⭕", cat: "Formen" },
+    { t: "eckig", en: "angular, square", pic: "⬛", cat: "Formen" },
+    { t: "lang", en: "long", pic: "📏", cat: "Formen" },
+    { t: "kurz", en: "short", pic: "🤏", cat: "Formen" },
+    { t: "leicht", en: "light; easy", pic: "🪶", cat: "Formen" },
+    { t: "schwer", en: "heavy; difficult", pic: "🏋️", cat: "Formen" },
+    { t: "aus Holz", en: "made of wood", pic: "🪵", cat: "Materialien" },
+    { t: "aus Metall", en: "made of metal", pic: "🔩", cat: "Materialien" },
+    { t: "aus Glas", en: "made of glass", pic: "🥛", cat: "Materialien" },
+    { t: "aus Plastik", en: "made of plastic", pic: "🧴", cat: "Materialien" },
+    { t: "aus Papier", en: "made of paper", pic: "📄", cat: "Materialien" },
+    { t: "aus Leder", en: "made of leather", pic: "👞", cat: "Materialien" },
+    { t: "aus Stoff", en: "made of fabric", pic: "🧵", cat: "Materialien" },
+    { t: "wiederholen", en: "to repeat", pic: "🔁", cat: "Im Kurs" },
+    { t: "buchstabieren", en: "to spell", pic: "🔤", cat: "Im Kurs" }
+  ],
+
+  grammar: [
+    {
+      id: "g-ein",
+      title: "The indefinite article: [[ein]] / [[eine]] (a, an)",
+      body: [
+        "der and das words → [[ein]]: [[ein Kuli]], [[ein Handy]]. die words → [[eine]]: [[eine Tasche]], [[eine Brille]].",
+        "There is <b>no plural</b> of ein: [[ein Buch]] → [[Bücher]] (just the plural noun) or [[zwei Bücher]].",
+        "Use <b>ein</b> to introduce something new, then <b>der / die / das</b> when it's known: [[Das ist eine Tasche. Die Tasche ist rot.]]"
+      ],
+      info: [
+        { type: "compare", title: "🔀 der / das → ein · die → eine", cols: [
+          { head: "der → ein", color: "#2f6db5", pic: "🔑", lines: [["ein Schlüssel", "a key"], ["ein Kuli", "a pen"], ["ein Rucksack", "a rucksack"]] },
+          { head: "das → ein", color: "#1f8a4c", pic: "📱", lines: [["ein Handy", "a phone"], ["ein Buch", "a book"], ["ein Heft", "an exercise book"]] },
+          { head: "die → eine", color: "#d0263d", pic: "👜", lines: [["eine Tasche", "a bag"], ["eine Brille", "(a pair of) glasses"], ["eine Uhr", "a watch"]] },
+          { head: "Plural → –", color: "#b8651b", pic: "📚", lines: [["Bücher", "books"], ["Schlüssel", "keys"], ["zwei Taschen", "two bags"]] }
+        ] },
+        { type: "pics", title: "🎒 Was ist in der Tasche? · tap", items: [
+          { t: "ein Schlüssel", pic: "🔑", g: "m" }, { t: "ein Kuli", pic: "🖊️", g: "m" }, { t: "ein Kalender", pic: "📅", g: "m" }, { t: "eine Brille", pic: "👓", g: "f" },
+          { t: "eine Uhr", pic: "⌚", g: "f" }, { t: "eine Flasche", pic: "🍾", g: "f" }, { t: "ein Handy", pic: "📱", g: "n" }, { t: "ein Taschentuch", pic: "🤧", g: "n" }
+        ] }
+      ],
+      widget: {
+        type: "artikel", label: "der → ein → kein · pick a noun and an article", kinds: ["def", "ein", "kein"], cases: ["nom"], frames: { nom: "Das ist {x}." },
+        nouns: [{ t: "Schlüssel", g: "m", pl: "Schlüssel", pic: "🔑", en: "key" }, { t: "Tasche", g: "f", pl: "Taschen", pic: "👜", en: "bag" }, { t: "Handy", g: "n", pl: "Handys", pic: "📱", en: "mobile phone" }, { t: "Brille", g: "f", pl: "Brillen", pic: "👓", en: "glasses" }, { t: "Buch", g: "n", pl: "Bücher", pic: "📕", en: "book" }, { t: "Regenschirm", g: "m", pl: "Regenschirme", pic: "☂️", en: "umbrella" }]
+      }
+    },
+    {
+      id: "g-kein",
+      title: "The negative article: [[kein]] / [[keine]] (not a, no)",
+      body: [
+        "To negate a noun with ein (or no article), use [[kein]]: [[Das ist kein Kuli.]] (= not a pen) · [[Das ist keine Tasche.]] · plural: [[Das sind keine Bücher.]]",
+        "kein = k + ein: der / das → [[kein]], die → [[keine]], plural → [[keine]] (kein <i>has</i> a plural!).",
+        "[[nicht]] or [[kein]]? <b>kein</b> negates a noun with ein / no article; <b>nicht</b> negates a verb, an adjective, or a noun with der / die / das / mein: [[Das ist kein Handy.]] but [[Das ist nicht mein Handy.]] · [[Die Tasche ist nicht rot.]]"
+      ],
+      info: [
+        { type: "merge", title: "➖ k + ein = kein", rows: [
+          { a: "k", b: "ein Kuli", r: "kein Kuli", g: "m", ex: "Das ist kein Kuli.", en: "That's not a pen." },
+          { a: "k", b: "ein Handy", r: "kein Handy", g: "n", ex: "Das ist kein Handy.", en: "That's not a phone." },
+          { a: "k", b: "eine Tasche", r: "keine Tasche", g: "f", ex: "Das ist keine Tasche.", en: "That's not a bag." },
+          { a: "k", b: "Bücher", r: "keine Bücher", g: "pl", ex: "Das sind keine Bücher.", en: "Those aren't books." }
+        ] },
+        { type: "compare", title: "🚫 kein or nicht?", cols: [
+          { head: "kein + noun", en: "ein / no article", color: "#d0263d", lines: [["Das ist kein Rucksack.", "That's not a rucksack."], ["Ich habe keine Kinder.", "I have no children."], ["Ich brauche keine Lampe.", "I don't need a lamp."]] },
+          { head: "nicht", en: "verbs, adjectives, der/mein + noun", color: "#7b4fb5", lines: [["Die Tasche ist nicht rot.", "The bag isn't red."], ["Das ist nicht meine Tasche.", "That's not my bag."], ["Ich arbeite nicht.", "I don't work."]] }
+        ] }
+      ],
+      widget: {
+        type: "sort", label: "kein, keine or nicht? Sort the answers",
+        cols: [{ k: "kein", label: "kein", color: "#2f6db5" }, { k: "keine", label: "keine", color: "#d0263d" }, { k: "nicht", label: "nicht", color: "#7b4fb5" }],
+        items: [
+          { t: "Ist das ein Kuli? — Nein, das ist … Kuli.", k: "kein", say: "Nein, das ist kein Kuli." }, { t: "Ist das eine Uhr? — Nein, das ist … Uhr.", k: "keine", say: "Nein, das ist keine Uhr." },
+          { t: "Ist die Tasche blau? — Nein, sie ist … blau.", k: "nicht", say: "Nein, sie ist nicht blau." }, { t: "Hast du Kinder? — Nein, ich habe … Kinder.", k: "keine", say: "Nein, ich habe keine Kinder." },
+          { t: "Ist das dein Handy? — Nein, das ist … mein Handy.", k: "nicht", say: "Nein, das ist nicht mein Handy." }, { t: "Ist das ein Buch? — Nein, das ist … Buch.", k: "kein", say: "Nein, das ist kein Buch." },
+          { t: "Sind das Taschentücher? — Nein, das sind … Taschentücher.", k: "keine", say: "Nein, das sind keine Taschentücher." }
+        ]
+      }
+    },
+    {
+      id: "g-farben",
+      title: "Describing things: colour, shape, material · [[Welche Farbe hat …?]]",
+      body: [
+        "Colour: [[Welche Farbe hat die Tasche?]] — [[Sie ist rot.]] / [[Sie ist rot und schwarz.]] Light/dark: [[hellblau]], [[dunkelgrün]].",
+        "Shape and size: [[rund]], [[eckig]], [[lang]], [[kurz]], [[groß]], [[klein]], [[leicht]], [[schwer]].",
+        "Material: [[aus]] + material, no article: [[Der Tisch ist aus Holz.]] · [[Die Flasche ist aus Glas.]] Ask: [[Woraus ist das?]] or [[Ist das aus Metall?]]"
+      ],
+      info: [
+        { type: "pics", title: "🎨 Die Farben · tap", items: [
+          { t: "rot", pic: "🔴" }, { t: "orange", pic: "🟠" }, { t: "gelb", pic: "🟡" }, { t: "grün", pic: "🟢" }, { t: "blau", pic: "🔵" }, { t: "lila", pic: "🟣" },
+          { t: "rosa", pic: "🩷" }, { t: "braun", pic: "🟤" }, { t: "schwarz", pic: "⚫" }, { t: "weiß", pic: "⚪" }, { t: "grau", pic: "🩶" }, { t: "bunt", pic: "🌈" }
+        ] },
+        { type: "card", style: "label", caption: "🏷️ A product label · tap a line", title: "TISCHLAMPE ‘HAIN’", sub: "Design aus Leipzig", rows: [["Farbe", "weiß / grün", "Die Farbe ist weiß und grün."], ["Form", "rund", "Die Lampe ist rund."], ["Material", "Holz und Glas", "Sie ist aus Holz und Glas."], ["Gewicht", "nur 900 g, sehr leicht", "Sie ist sehr leicht."], ["Extra", "mit Lautsprecher", "Sie hat einen Lautsprecher."], ["Preis", "59,00 €", "Sie kostet neunundfünfzig Euro."]], foot: "⭐⭐⭐⭐☆ (128 Bewertungen)" }
+      ],
+      widget: {
+        type: "combo", label: "Describe the object · pick a thing and a feature",
+        rows: [{ k: "tasche", label: "👜 die Tasche" }, { k: "schirm", label: "☂️ der Regenschirm" }, { k: "handy", label: "📱 das Handy" }],
+        cols: [{ k: "farbe", label: "🎨 colour" }, { k: "form", label: "⭕ shape / size" }, { k: "mat", label: "🧵 material" }],
+        out: {
+          "tasche|farbe": ["Die Tasche ist rot.", "The bag is red."], "tasche|form": ["Sie ist klein und rund.", "It's small and round.", "die → sie"], "tasche|mat": ["Sie ist aus Stoff.", "It's made of fabric."],
+          "schirm|farbe": ["Der Regenschirm ist schwarz.", "The umbrella is black."], "schirm|form": ["Er ist lang.", "It's long.", "der → er"], "schirm|mat": ["Er ist aus Metall und Stoff.", "It's made of metal and fabric."],
+          "handy|farbe": ["Das Handy ist weiß.", "The phone is white."], "handy|form": ["Es ist eckig und leicht.", "It's rectangular and light.", "das → es"], "handy|mat": ["Es ist aus Glas und Metall.", "It's made of glass and metal."]
+        }
+      }
+    },
+    {
+      id: "g-fragen",
+      title: "Asking for words and asking someone to repeat",
+      body: [
+        "Asking for words: [[Wie heißt das auf Deutsch?]] (pointing) · [[Was heißt ‘umbrella’ auf Deutsch?]] · [[Was ist das?]] · [[Ist das der oder die?]]",
+        "Asking to repeat: [[Wie bitte?]] · [[Noch einmal, bitte.]] · [[Können Sie das bitte wiederholen?]] · [[Langsam, bitte!]] · [[Können Sie das bitte buchstabieren?]]",
+        "Thanking: [[Danke! · Danke schön! · Vielen Dank!]] — answer [[Bitte! · Bitte schön! · Gern geschehen!]]"
+      ],
+      info: { type: "flow", title: "🗺️ When you don't know a word", lanes: ["Lernerin", "Lehrerin"], av: ["f2", "f3"], steps: [
+        { s: 0, fr: "Entschuldigung, wie heißt das auf Deutsch?", en: "Excuse me, what's that in German?" },
+        { s: 1, fr: "Das ist ein Feuerzeug.", en: "That's a lighter." },
+        { s: 0, fr: "Wie bitte? Langsam, bitte!", en: "Sorry? Slowly, please!", alt: ["Noch einmal, bitte."] },
+        { s: 1, fr: "Feu-er-zeug. Das Feuerzeug.", en: "Ligh-ter. The lighter." },
+        { s: 0, fr: "Vielen Dank!", en: "Thank you very much!" },
+        { s: 1, fr: "Gern geschehen!", en: "You're welcome!", alt: ["Bitte schön!"] }
+      ] },
+      widget: { type: "spell", label: "Buchstabieren Sie! · the course spells an object", words: ["Kuli", "Brille", "Schlüssel", "Handy", "Tasche", "Regenschirm", "Rucksack", "Mäppchen", "Flasche", "Taschentuch"] }
+    }
+  ],
+
+  expressions: [
+    { fn: "Nach Wörtern fragen", fnEn: "asking for words", icon: "❓", items: [
+      ["Was ist das? — Das ist ein / eine …", "What's that? — It's a …", "std", true],
+      ["Wie heißt das auf Deutsch?", "What's that called in German?", "std", true],
+      ["Was heißt ‘key’ auf Deutsch?", "What's ‘key’ in German?", "std", true],
+      ["Ist das der, die oder das?", "Is it der, die or das?", "std"]
+    ] },
+    { fn: "Um Wiederholung bitten", fnEn: "asking to repeat", icon: "🔁", items: [
+      ["Wie bitte?", "Sorry? Pardon?", "std", true],
+      ["Noch einmal, bitte.", "Once more, please.", "std", true],
+      ["Können Sie das bitte wiederholen?", "Can you repeat that, please?", "sie", true],
+      ["Langsam, bitte!", "Slowly, please!", "std"],
+      ["Können Sie das bitte buchstabieren?", "Can you spell that, please?", "sie"]
+    ] },
+    { fn: "Etwas beschreiben", fnEn: "describing", icon: "🎨", items: [
+      ["Welche Farbe hat die Tasche? — Sie ist rot.", "What colour is the bag? — It's red.", "std", true],
+      ["Sie ist klein und rund.", "It's small and round.", "std"],
+      ["Er ist aus Holz / Metall / Plastik.", "It's made of wood / metal / plastic.", "std", true]
+    ] },
+    { fn: "Sich bedanken", fnEn: "thanking", icon: "🙏", items: [
+      ["Danke! · Danke schön! · Vielen Dank!", "Thanks! · Thank you! · Thank you very much!", "std", true],
+      ["Bitte! · Bitte schön! · Gern geschehen!", "You're welcome!", "std", true],
+      ["Kein Problem!", "No problem!", "ugs"]
+    ] }
+  ],
+
+  sounds: {
+    intro: "The German <b>ch</b> has two sounds. After <b>a, o, u, au</b> it's the throaty <b>ach-sound</b> [x] (like Scottish ‘loch’). After <b>e, i, ä, ö, ü, ei, eu</b> and consonants it's the soft <b>ich-sound</b> [ç], like a whispered ‘h’ in ‘huge’.",
+    letters: [
+      { l: "ch (nach a, o, u, au)", name: "[x] · ach", tip: "Back of the throat, like clearing it gently: [[das Buch]], [[auch]], [[acht]], [[noch]], [[die Tochter]].", ex: ["das Buch", "auch", "acht", "noch einmal"] },
+      { l: "ch (nach e, i, ü, ei…)", name: "[ç] · ich", tip: "Soft and hissing, tongue high: [[ich]], [[nicht]], [[leicht]], [[das Mäppchen]], [[die Bücher]]. The ending -ig also sounds like ich: [[zwanzig]].", ex: ["ich", "nicht", "leicht", "die Bücher"] }
+    ],
+    pairs: [
+      { a: ["das Buch", "the book"], b: ["die Bücher", "the books"], note: "ach / ich" },
+      { a: ["die Tochter", "the daughter"], b: ["die Töchter", "the daughters"], note: "ach / ich" },
+      { a: ["auch", "also"], b: ["euch", "you (pl.)"], note: "ach / ich" },
+      { a: ["acht", "eight"], b: ["echt", "real(ly)"], note: "ach / ich" },
+      { a: ["ein Kuli", "a pen"], b: ["kein Kuli", "no pen"], note: "ein / kein" },
+      { a: ["eine Tasche", "a bag"], b: ["keine Tasche", "no bag"], note: "eine / keine" }
+    ]
+  },
+  classify: {
+    label: "👂 ach oder ich?", q: "Listen: is the ch an ach-sound [x] or an ich-sound [ç]?",
+    options: ["ach [x]", "ich [ç]"],
+    items: [{ say: "das Buch", a: 0 }, { say: "die Bücher", a: 1 }, { say: "auch", a: 0 }, { say: "leicht", a: 1 }, { say: "acht", a: 0 }, { say: "nicht", a: 1 }, { say: "noch", a: 0 }, { say: "das Mäppchen", a: 1 }, { say: "der Koch", a: 0 }, { say: "die Köchin", a: 1 }]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Tomás weiß nicht, wie ‘eraser’ auf Deutsch heißt.", ok: true },
+    { type: "mcq", tag: "Dialog 1", q: "‘pencil case’ heißt auf Deutsch …", options: ["das Mäppchen", "der Radiergummi", "die Tasche"], answer: 0 },
+    { type: "tf", tag: "Dialog 2", s: "Yuki's Tasche ist blau.", ok: false, explain: "Sie ist rot. Der Rucksack ist blau." },
+    { type: "mcq", tag: "Dialog 2", q: "Die Tasche ist aus …", options: ["Stoff", "Leder", "Plastik"], answer: 0 },
+    { type: "tf", tag: "Dialog 3", s: "Amaka hat keinen Kuli.", ok: true },
+    { type: "mcq", tag: "Dialog 4", q: "Was braucht Jonas?", options: ["eine Maus", "eine Lampe", "einen Lautsprecher"], answer: 0 },
+    { type: "tf", tag: "Dialog 5", s: "Herr Vogt sucht einen schwarzen Regenschirm.", ok: true },
+    { type: "fill", tag: "ein / eine", sentence: "Das ist ___ Brille.", options: ["eine", "ein", "einen"], answer: 0 },
+    { type: "fill", tag: "ein / eine", sentence: "Das ist ___ Handy.", options: ["ein", "eine", "einer"], answer: 0 },
+    { type: "fill", tag: "ein / eine", sentence: "Das ist ___ Schlüssel.", options: ["ein", "eine", "einen"], answer: 0 },
+    { type: "fill", tag: "kein / keine", sentence: "Nein, das ist ___ Uhr.", options: ["keine", "kein", "nicht"], answer: 0 },
+    { type: "fill", tag: "kein / keine", sentence: "Das ist ___ Kuli, das ist ein Bleistift.", options: ["kein", "keine", "nicht"], answer: 0 },
+    { type: "fill", tag: "kein / keine", sentence: "Das sind ___ Bücher, das sind Hefte.", options: ["keine", "kein", "nicht"], answer: 0 },
+    { type: "fill", tag: "kein oder nicht?", sentence: "Die Tasche ist ___ rot.", options: ["nicht", "kein", "keine"], answer: 0 },
+    { type: "fill", tag: "kein oder nicht?", sentence: "Das ist ___ mein Schlüssel.", options: ["nicht", "kein", "keine"], answer: 0, explain: "mein + noun → nicht." },
+    { type: "type", tag: "kein", q: "Negate: « Das ist ein Feuerzeug. »", answers: ["Das ist kein Feuerzeug.", "Das ist kein Feuerzeug"] },
+    { type: "fill", tag: "Material", sentence: "Der Tisch ist ___ Holz.", options: ["aus", "von", "mit"], answer: 0 },
+    { type: "mcq", tag: "Farben", q: "🟡 Welche Farbe ist das?", options: ["gelb", "grün", "grau"], answer: 0 },
+    { type: "mcq", tag: "Farben", q: "⚫ + ⚪ = ?", options: ["grau", "braun", "rosa"], answer: 0 },
+    { type: "reply", tag: "Was passt?", prompt: "Vielen Dank!", options: ["Gern geschehen!", "Wie bitte?", "Langsam, bitte!"], answer: 0 },
+    { type: "reply", tag: "Was passt?", prompt: "Welche Farbe hat der Rucksack?", options: ["Er ist blau.", "Er ist aus Stoff.", "Er ist ein Rucksack."], answer: 0 },
+    { type: "reply", tag: "Was passt?", prompt: "Wie heißt das auf Deutsch?", options: ["Das ist eine Uhr.", "Das ist Deutsch.", "Ich heiße Uhr."], answer: 0 },
+    { type: "order", tag: "Bilden Sie den Satz", en: "That's not a bag, that's a rucksack.", words: ["Das", "ist", "keine", "Tasche,", "das", "ist", "ein", "Rucksack."] },
+    { type: "order", tag: "Bilden Sie den Satz", en: "Can you repeat that, please?", words: ["Können", "Sie", "das", "bitte", "wiederholen?"] },
+    { type: "mcq", tag: "Wortschatz", q: "Was passt nicht?", options: ["aus Glas", "rund", "eckig", "lang"], answer: 0, explain: "aus Glas is a material; the others are shapes." },
+    { type: "listen", tag: "Hören", q: "What is the object?", say: "Es ist klein, eckig und aus Metall. Man öffnet damit die Tür.", options: ["a key", "a phone", "a watch"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What colour is the umbrella?", say: "Mein Regenschirm ist nicht schwarz, er ist dunkelblau.", options: ["dark blue", "black", "light blue"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "🧳 Im Fundbüro", brief: "You lost your rucksack on the tram. Describe it at the lost property office.", memo: ["Mein … ist weg.", "Er ist … (Farbe)", "Er ist aus …", "Vielen Dank!"], partner: "m6", you: "m1",
+      turns: [
+        { them: "Guten Tag! Was haben Sie verloren?", themEn: "Hello! What have you lost?", hint: "Your rucksack, on the tram.", you: "Guten Tag! Mein Rucksack ist weg. In der Straßenbahn.", youEn: "Hello! My rucksack is gone. On the tram." },
+        { them: "Welche Farbe hat er?", themEn: "What colour is it?", hint: "Green and grey.", you: "Er ist grün und grau.", youEn: "It's green and grey." },
+        { them: "Ist er groß?", themEn: "Is it big?", hint: "No, small. Made of fabric.", you: "Nein, er ist klein. Er ist aus Stoff.", youEn: "No, it's small. It's made of fabric." },
+        { them: "Ist das Ihr Rucksack?", themEn: "Is this your rucksack?", hint: "Yes! Thank him warmly.", you: "Ja, das ist mein Rucksack! Vielen Dank!", youEn: "Yes, that's my rucksack! Thank you very much!" }
+      ] },
+    { title: "❓ Im Kurs · Wie heißt das?", brief: "You don't know a word. Ask the teacher, ask her to repeat, and to spell it.", memo: ["Wie heißt das auf Deutsch?", "Wie bitte?", "Wie schreibt man das?", "Danke!"], partner: "f3", you: "f4",
+      turns: [
+        { them: "Ja, bitte?", themEn: "Yes?", hint: "Point at the lighter: ask what it's called in German.", you: "Wie heißt das auf Deutsch?", youEn: "What's that called in German?" },
+        { them: "Das ist ein Feuerzeug.", themEn: "That's a lighter.", hint: "Ask her to say it again, slowly.", you: "Wie bitte? Noch einmal, bitte. Langsam!", youEn: "Sorry? Once more, please. Slowly!" },
+        { them: "Feu-er-zeug.", themEn: "Ligh-ter.", hint: "Ask how to spell it.", you: "Wie schreibt man das?", youEn: "How do you spell that?" },
+        { them: "F – E – U – E – R – Z – E – U – G.", themEn: "F – E – U – E – R – Z – E – U – G.", hint: "Thank her.", you: "Vielen Dank!", youEn: "Thank you very much!" }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Das Ding-Rätsel (riddle cards)", intro: "Make riddle cards: describe an object without naming it; the others guess.",
+      steps: [["Vorbereitung", ["Choose 5 everyday objects. Note: Farbe · Form · Material · Preis.", "Look up any words you don't know and note the article."]], ["Durchführung", ["Write a card: [[Es ist klein und eckig. Es ist aus Plastik und Glas. Es kostet 300 Euro. Was ist das?]]", "Use the right pronoun: er (der), sie (die), es (das)."]], ["Präsentation", ["Read your riddles. The others guess with [[Ist das ein / eine …?]] — answer [[Ja!]] or [[Nein, das ist kein / keine …]]"]]],
+      phrases: ["Er / Sie / Es ist …", "Er / Sie / Es ist aus …", "Ist das ein / eine …?", "Nein, das ist kein / keine …"] }
+  ],
+  pruefung: {
+    skill: "Schreiben, Teil 1", title: "Goethe A1 writing part 1: a form",
+    about: "In <b>Schreiben Teil 1</b> you read a short text and fill in <b>5 missing details</b> in a form: e.g. a lost-property report, a course registration, a hotel booking. Read carefully: the answer is in the text, but sometimes in other words.",
+    tips: ["Read the form first: which details are missing?", "Find each one in the text and copy it carefully (spelling, numbers).", "Some fields need a cross ☒: e.g. Zahlung: bar ☐ / Karte ☒.", "Typical form words: [[Name]], [[Gegenstand]], [[Farbe]], [[Datum]], [[Ort]], [[Telefon]], [[Unterschrift]]."],
+    docs: [{ type: "card", style: "receipt", caption: "📄 Read the text", title: "Text", rows: [["", "Frau Ana Pereira (Tel. 0176 22 41 90) verliert am Montag, 3. März,"], ["", "im Bus Linie 60 ihre Kamera. Die Kamera ist klein und silbern,"], ["", "in einer schwarzen Tasche aus Leder. Sie möchte eine Nachricht per SMS."]], foot: "Fundbüro · Verlustmeldung" }],
+    items: [
+      { type: "mcq", q: "Gegenstand?", options: ["Kamera", "Tasche aus Leder", "Handy"], answer: 0 },
+      { type: "mcq", q: "Wo verloren?", options: ["im Bus (Linie 60)", "in der Straßenbahn", "im Café"], answer: 0 },
+      { type: "mcq", q: "Farbe der Kamera?", options: ["silbern", "schwarz", "braun"], answer: 0 },
+      { type: "mcq", q: "Datum?", options: ["3. März", "30. März", "13. März"], answer: 0 },
+      { type: "mcq", q: "Kontakt per …", options: ["SMS", "E-Mail", "Telefonanruf"], answer: 0 }
+    ]
+  },
+  spiel: {
+    title: "Kofferpacken · what's in the bag?",
+    intro: "A memory game: what is it? Choose the right object for each description.",
+    items: [
+      { type: "mcq", q: "Sie ist aus Glas und Metall. Man trägt sie auf der Nase.", options: ["eine Brille", "eine Uhr", "eine Flasche"], answer: 0 },
+      { type: "mcq", q: "Er ist lang und schützt (protects) vor Regen.", options: ["ein Regenschirm", "ein Rucksack", "ein Kalender"], answer: 0 },
+      { type: "mcq", q: "Es ist aus Papier und hat viele Seiten.", options: ["ein Buch", "ein Handy", "ein Feuerzeug"], answer: 0 },
+      { type: "mcq", q: "Sie ist rund und zeigt die Zeit.", options: ["eine Uhr", "eine Kamera", "eine Tasche"], answer: 0 },
+      { type: "mcq", q: "Er ist aus Gummi. Man korrigiert damit Fehler.", options: ["ein Radiergummi", "ein Kuli", "ein Schlüssel"], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "card", style: "board", caption: "🏢 Das Fundbüro · tap a line", title: "FUNDBÜRO", sub: "lost and found in German towns", rows: [["Was?", "Schlüssel, Handys, Brillen, Regenschirme, Taschen …", "Im Fundbüro gibt es Schlüssel, Handys, Brillen, Regenschirme und Taschen."], ["Wo?", "im Rathaus oder online", "Das Fundbüro ist im Rathaus oder online."], ["Bus und Bahn", "eigenes Fundbüro der Verkehrsbetriebe", "Bus und Bahn haben ein eigenes Fundbüro."], ["Wie lange?", "Fundsachen bleiben meist 6 Monate", "Die Fundsachen bleiben meistens sechs Monate dort."]], foot: "Umbrellas are the classic lost item!" }
+  ],
+  culture: [
+    { icon: "🔑", kind: "Landeskunde", t: "Das Fundbüro", d: "Every German town has a <b>Fundbüro</b> (lost property office), often at the town hall, and many have an online search. Public transport companies run their own. If you find a wallet, you're expected to hand it in; the owner often gives a small <b>Finderlohn</b> (reward)." },
+    { icon: "✏️", kind: "Landeskunde", t: "Der Füller", d: "Many German schoolchildren learn to write with a <b>Füller</b> (fountain pen), not a ballpoint. The <b>Mäppchen</b> (pencil case) is an essential school item." },
+    { icon: "🌈", kind: "Sprache", t: "Colour idioms", d: "<b>blau sein</b> = to be drunk 🍺 · <b>grün hinter den Ohren</b> = inexperienced · <b>schwarzfahren</b> = to ride without a ticket · <b>rot sehen</b> = to see red, get angry." },
+    { icon: "👓", kind: "Sprache", t: "eine Brille, eine Schere", d: "‘Glasses’, ‘scissors’ and ‘trousers’ are plural in English but <b>singular</b> in German: [[eine Brille]], [[eine Schere]], [[eine Hose]]." },
+    { icon: "🙃", kind: "Klischee?", t: "« German words are endless. »", d: "Some are: <b>Regen-schirm</b> (rain-screen), <b>Taschen-tuch</b> (pocket-cloth), <b>Feder-mäppchen</b> (feather-little-folder)! But once you cut them into parts, they're logical. More in Lektion 9." }
+  ],
+  tips: [
+    { icon: "🎨", t: "kein = ein with a k", d: "kein follows ein: ein/kein, eine/keine. Plus a plural: keine Bücher." },
+    { icon: "🚫", t: "kein or nicht?", d: "Can you say ‘a’ or nothing before the noun? → [[kein]]. Is there der/die/das/mein, an adjective or a verb? → [[nicht]]." },
+    { icon: "🗣️", t: "Ask! It's not rude", d: "[[Wie bitte?]] and [[Langsam, bitte!]] are polite and normal. Use them as often as you need." }
+  ],
+  mistakes: [
+    ["Das ist ein Tasche.", "Das ist eine Tasche.", "die → eine"],
+    ["Das ist nicht ein Kuli.", "Das ist kein Kuli.", "ein + noun → kein"],
+    ["Das ist kein mein Handy.", "Das ist nicht mein Handy.", "mein → nicht"],
+    ["Das sind eine Bücher.", "Das sind Bücher.", "no plural of ein"],
+    ["Die Brillen ist schwarz. (one pair)", "Die Brille ist schwarz.", "eine Brille = one pair"],
+    ["Der Tisch ist von Holz.", "Der Tisch ist aus Holz.", "material: aus"],
+    ["Was ist das auf Deutsch?", "Wie heißt das auf Deutsch?", "wie heißt"],
+    ["Danke! — Bitte sehr gern! ", "Danke! — Bitte! / Gern geschehen!", "fixed phrases"]
+  ]
+});
+</script><script>// Lektion 6 · Der Drucker funktioniert nicht! (Menschen A1, Modul 2, book pp. 35–38: Büro & Technik)
+// Topic: the office and the computer · phone calls and phone strategies · reading emails and text messages
+// Grammar: plural forms of nouns · the accusative (den, einen, keinen)
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l06", rubrique: 2, num: 6,
+  title: "The printer isn't working!",
+  titleFr: "Der Drucker funktioniert nicht!",
+  pages: "Book pp. 35–38 · Büro & Technik",
+  opener: { fr: "Ich brauche einen Drucker, keinen Laptop!", en: "I need a printer, not a laptop!" },
+  hero: { scene: "bureau", people: { "Jonas": "m5", "Lisa": "f1", "Herr Brandt": "m4" } },
+  situations: [
+    ["🖥️", "Im Büro", "office things in the plural: [[die Computer]], [[die Drucker]], [[die Bildschirme]]"],
+    ["🧾", "Was brauchst du?", "the accusative: [[Ich brauche einen Laptop.]] · [[Wir haben keinen Drucker.]]"],
+    ["☎️", "Am Telefon", "phone calls: [[Firma Brandt, Lisa Weber, guten Tag!]] · [[Kann ich bitte Herrn Brandt sprechen?]]"],
+    ["🔁", "Telefonstrategien", "when you don't understand: [[Können Sie das bitte buchstabieren?]] · [[Ich rufe später noch mal an.]]"],
+    ["📧", "E-Mail und SMS", "read short emails and text messages at work"]
+  ],
+  goals: [
+    "Form plurals: [[der Computer]] → [[die Computer]], [[der Drucker]] → [[die Drucker]], [[die Maus]] → [[die Mäuse]], [[das Handy]] → [[die Handys]]",
+    "Use the accusative after [[haben]], [[brauchen]], [[suchen]], [[kaufen]]: [[Ich brauche einen Drucker.]] · [[Ich suche den Schlüssel.]]",
+    "Know that only the masculine changes: [[der]] → [[den]], [[ein]] → [[einen]], [[kein]] → [[keinen]]",
+    "Answer the phone and ask for someone: [[Kann ich bitte Frau Weber sprechen?]] · [[Einen Moment, bitte.]]",
+    "Use phone strategies: [[Wie bitte?]] · [[Können Sie das bitte wiederholen?]] · [[Ich rufe später zurück.]]",
+    "Understand short emails and text messages (SMS)"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "phone calls · phone strategies · emails and text messages"],
+    ["🧩", "Grammatik", "plural forms · Akkusativ: den / einen / keinen"],
+    ["🗂️", "Wortschatz", "office · computer · technology"],
+    ["🔊", "Aussprache", "word stress: COMputer, DRUcker, but TeleFON"],
+    ["⭐", "The phrase to learn first", "[[Ich brauche einen neuen Drucker.]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "The printer!", titleFr: "Im Büro · Der Drucker funktioniert nicht!",
+      note: "Jonas has a problem with the printer. Listen to the accusative: [[Ich brauche einen Drucker]], [[Hast du den Schlüssel?]]",
+      scene: "bureau", people: { "Jonas": "m5", "Lisa": "f1" },
+      lines: [
+        ["Jonas", "Oh nein! Der Drucker funktioniert schon wieder nicht!", "Oh no! The printer isn't working again!"],
+        ["Lisa", "Hat er kein Papier?", "Hasn't it got any paper?"],
+        ["Jonas", "Doch, Papier hat er. Aber er druckt nicht. Ich brauche die Dokumente um zehn!", "Yes, it's got paper. But it isn't printing. I need the documents at ten!"],
+        ["Lisa", "Nimm doch den Drucker im Büro von Herrn Brandt.", "Use the printer in Mr Brandt's office."],
+        ["Jonas", "Gute Idee! Hast du den Schlüssel?", "Good idea! Have you got the key?"],
+        ["Lisa", "Ja, hier. Und wir brauchen wirklich einen neuen Drucker!", "Yes, here. And we really need a new printer!"]
+      ],
+      glossary: [["funktionieren", "to work (machines)"], ["drucken / der Drucker", "to print / the printer"], ["schon wieder", "yet again"], ["einen neuen Drucker", "a new printer (Akk.)"]]
+    },
+    {
+      id: "d2", n: 2, title: "What do we need?", titleFr: "Im Büro · Was brauchen wir?",
+      note: "Herr Brandt plans the new office. Listen to the plurals and to [[keinen]] / [[keine]].",
+      scene: "bureau", people: { "Herr Brandt": "m4", "Lisa": "f1" },
+      lines: [
+        ["Herr Brandt", "Frau Weber, wir haben ab Juni drei neue Kollegen. Was brauchen wir?", "Ms Weber, from June we'll have three new colleagues. What do we need?"],
+        ["Lisa", "Wir brauchen drei Laptops, drei Bildschirme und drei Mäuse.", "We need three laptops, three monitors and three mice."],
+        ["Herr Brandt", "Und Schreibtische?", "And desks?"],
+        ["Lisa", "Wir haben zwei Schreibtische. Wir brauchen nur einen Schreibtisch.", "We have two desks. We only need one desk."],
+        ["Herr Brandt", "Brauchen wir auch Telefone?", "Do we need phones too?"],
+        ["Lisa", "Nein, wir brauchen keine Telefone. Alle haben Handys.", "No, we don't need phones. Everyone has a mobile."],
+        ["Herr Brandt", "Und einen Drucker? Der Drucker ist ja kaputt.", "And a printer? The printer is broken, after all."],
+        ["Lisa", "Ja, unbedingt! Wir brauchen einen Drucker.", "Yes, definitely! We need a printer."]
+      ],
+      glossary: [["der Bildschirm", "the screen, monitor"], ["die Maus / die Mäuse", "the mouse / the mice"], ["der Schreibtisch", "the desk"], ["kaputt", "broken"]]
+    },
+    {
+      id: "d3", n: 3, title: "A phone call", titleFr: "Am Telefon · Kann ich bitte Herrn Brandt sprechen?",
+      note: "A customer phones the company. Listen to how Lisa answers the phone and takes a message.",
+      scene: "bureau", people: { "Lisa": "f1", "Frau Arslan": "f5" }, phone: ["Lisa", "Frau Arslan"],
+      lines: [
+        ["Lisa", "Brandt Design, Lisa Weber, guten Tag!", "Brandt Design, Lisa Weber speaking, hello!"],
+        ["Frau Arslan", "Guten Tag, hier ist Arslan. Kann ich bitte Herrn Brandt sprechen?", "Hello, this is Arslan. Can I speak to Mr Brandt, please?"],
+        ["Lisa", "Tut mir leid, Herr Brandt ist nicht im Büro. Kann ich etwas ausrichten?", "I'm sorry, Mr Brandt isn't in the office. Can I take a message?"],
+        ["Frau Arslan", "Ja, bitte. Er hat meine E-Mail noch nicht beantwortet. Er soll mich zurückrufen.", "Yes, please. He hasn't answered my email yet. He should call me back."],
+        ["Lisa", "Wie ist Ihr Name, bitte? Können Sie ihn buchstabieren?", "What's your name, please? Can you spell it?"],
+        ["Frau Arslan", "Arslan: A – R – S – L – A – N. Meine Nummer ist null sechs neun, vierundachtzig, siebenundzwanzig, dreizehn.", "Arslan: A – R – S – L – A – N. My number is 069 84 27 13."],
+        ["Lisa", "Danke, Frau Arslan. Ich sage es ihm. Auf Wiederhören!", "Thank you, Ms Arslan. I'll tell him. Goodbye!"],
+        ["Frau Arslan", "Auf Wiederhören!", "Goodbye!"]
+      ],
+      glossary: [["Kann ich bitte … sprechen?", "Can I speak to …, please?"], ["Kann ich etwas ausrichten?", "Can I take a message?"], ["zurückrufen", "to call back"], ["Auf Wiederhören!", "Goodbye! (on the phone)"]]
+    },
+    {
+      id: "d4", n: 4, title: "A bad line", titleFr: "Am Telefon · Die Verbindung ist schlecht",
+      note: "Amaka calls a computer shop. The line is bad. Listen to the phone strategies.",
+      scene: "appartement", people: { "Amaka": "f4", "Herr Lang": "m6" }, phone: ["Amaka", "Herr Lang"],
+      lines: [
+        ["Herr Lang", "Computer-Service Lang, guten Tag.", "Computer-Service Lang, hello."],
+        ["Amaka", "Guten Tag. Mein Laptop ist kaputt. Er startet nicht.", "Hello. My laptop is broken. It doesn't start."],
+        ["Herr Lang", "… bringen Sie … Montag …", "… bring … Monday …"],
+        ["Amaka", "Entschuldigung, die Verbindung ist schlecht. Können Sie das bitte wiederholen?", "Sorry, the line is bad. Could you repeat that, please?"],
+        ["Herr Lang", "Bringen Sie den Laptop am Montag. Wir haben bis achtzehn Uhr offen.", "Bring the laptop on Monday. We're open until 6 p.m."],
+        ["Amaka", "Am Montag bis achtzehn Uhr. Okay. Und was kostet die Reparatur?", "On Monday until 6 p.m. OK. And how much does the repair cost?"],
+        ["Herr Lang", "Das weiß ich noch nicht. Ich rufe Sie dann an.", "I don't know yet. I'll call you then."],
+        ["Amaka", "Gut, vielen Dank. Auf Wiederhören!", "Fine, thank you very much. Goodbye!"]
+      ],
+      glossary: [["Er startet nicht.", "It doesn't start."], ["Die Verbindung ist schlecht.", "The line is bad."], ["die Reparatur", "the repair"], ["Ich rufe Sie an.", "I'll call you."]]
+    },
+    {
+      id: "d5", n: 5, title: "Text messages", titleFr: "SMS · Hast du den Akku?",
+      note: "Jonas and Lisa write messages. Read them in the grammar tab too, and notice the short style.",
+      scene: "bureau", people: { "Jonas": "m5", "Lisa": "f1" }, phone: ["Jonas", "Lisa"],
+      lines: [
+        ["Jonas", "Lisa, hast du ein Ladekabel? Mein Akku ist leer.", "Lisa, have you got a charging cable? My battery is dead."],
+        ["Lisa", "Ja, im Schreibtisch, rechts. Aber bitte zurückbringen!", "Yes, in the desk, on the right. But please bring it back!"],
+        ["Jonas", "Klar! Brauchst du etwas aus dem Supermarkt?", "Sure! Do you need anything from the supermarket?"],
+        ["Lisa", "Ja, Kaffee! Wir haben keinen Kaffee mehr. 😱", "Yes, coffee! We don't have any coffee left. 😱"],
+        ["Jonas", "Okay, ich kaufe Kaffee und Milch. Bis gleich!", "OK, I'll buy coffee and milk. See you soon!"]
+      ],
+      glossary: [["das Ladekabel", "the charging cable"], ["der Akku", "the (phone) battery"], ["zurückbringen", "to bring back"], ["Bis gleich!", "See you in a moment!"]]
+    }
+  ],
+
+  vocab: [
+    { t: "das Büro", pl: "die Büros", g: "n", en: "the office", pic: "🏢", cat: "Büro" },
+    { t: "der Schreibtisch", pl: "die Schreibtische", g: "m", en: "the desk", pic: "🗃️", cat: "Büro" },
+    { t: "der Drucker", pl: "die Drucker", g: "m", en: "the printer", pic: "🖨️", cat: "Büro" },
+    { t: "das Papier", g: "n", en: "the paper", pic: "📄", cat: "Büro" },
+    { t: "das Dokument", pl: "die Dokumente", g: "n", en: "the document", pic: "📑", cat: "Büro" },
+    { t: "der Termin", pl: "die Termine", g: "m", en: "the appointment, meeting", pic: "📆", cat: "Büro" },
+    { t: "das Telefon", pl: "die Telefone", g: "n", en: "the telephone", pic: "☎️", cat: "Büro" },
+    { t: "der Kopierer", pl: "die Kopierer", g: "m", en: "the photocopier", pic: "📠", cat: "Büro" },
+    { t: "die Notiz", pl: "die Notizen", g: "f", en: "the note", pic: "🗒️", cat: "Büro" },
+    { t: "der Computer", pl: "die Computer", g: "m", en: "the computer", pic: "🖥️", cat: "Computer" },
+    { t: "der Laptop", pl: "die Laptops", g: "m", en: "the laptop", pic: "💻", cat: "Computer" },
+    { t: "der Bildschirm", pl: "die Bildschirme", g: "m", en: "the screen, monitor", pic: "🖥️", cat: "Computer" },
+    { t: "die Tastatur", pl: "die Tastaturen", g: "f", en: "the keyboard", pic: "⌨️", cat: "Computer" },
+    { t: "die Maus", pl: "die Mäuse", g: "f", en: "the mouse", pic: "🖱️", cat: "Computer" },
+    { t: "das Internet", g: "n", en: "the internet", pic: "🌐", cat: "Computer" },
+    { t: "die E-Mail", pl: "die E-Mails", g: "f", en: "the email", pic: "📧", cat: "Computer" },
+    { t: "die SMS", pl: "die SMS", g: "f", en: "the text message", pic: "💬", cat: "Computer" },
+    { t: "das Ladekabel", pl: "die Ladekabel", g: "n", en: "the charging cable", pic: "🔌", cat: "Computer" },
+    { t: "der Akku", pl: "die Akkus", g: "m", en: "the (rechargeable) battery", pic: "🔋", cat: "Computer" },
+    { t: "das Passwort", pl: "die Passwörter", g: "n", en: "the password", pic: "🔐", cat: "Computer" },
+    { t: "brauchen", en: "to need", pic: "🛒", cat: "Verben" },
+    { t: "haben", en: "to have", pic: "🤲", cat: "Verben" },
+    { t: "kaufen", en: "to buy", pic: "🛍️", cat: "Verben" },
+    { t: "drucken", en: "to print", pic: "🖨️", cat: "Verben" },
+    { t: "schreiben", en: "to write", pic: "✍️", cat: "Verben" },
+    { t: "funktionieren", en: "to work, function", pic: "⚙️", cat: "Verben" },
+    { t: "anrufen", en: "to call (phone)", pic: "📞", cat: "Verben", note: "[[Ich rufe Sie an.]] (separable, Lektion 10)" },
+    { t: "zurückrufen", en: "to call back", pic: "↩️", cat: "Verben" },
+    { t: "kaputt", en: "broken", pic: "💥", cat: "Verben" },
+    { t: "leer", en: "empty; flat (battery)", pic: "🪫", cat: "Verben" },
+    { t: "Einen Moment, bitte.", en: "One moment, please.", pic: "⏳", cat: "Telefon" },
+    { t: "Kann ich etwas ausrichten?", en: "Can I take a message?", pic: "📝", cat: "Telefon" },
+    { t: "Auf Wiederhören!", en: "Goodbye! (on the phone)", pic: "📞", cat: "Telefon" },
+    { t: "Tut mir leid.", en: "I'm sorry.", pic: "😔", cat: "Telefon" },
+    { t: "die Verbindung", pl: "die Verbindungen", g: "f", en: "the (phone) connection", pic: "📶", cat: "Telefon" }
+  ],
+
+  grammar: [
+    {
+      id: "g-plural",
+      title: "Plural forms: five patterns, one article ([[pl:die]])",
+      body: [
+        "In the plural, all nouns take [[pl:die]], but the <b>ending</b> varies. Learn every noun with its plural, e.g. <i>der Tisch, -e</i> = die Tische.",
+        "<b>-e</b> (often + umlaut): [[die Tische]], [[die Stühle]] · <b>-(e)n</b> (most die-words): [[die Lampen]], [[die Tastaturen]] · <b>-er</b> (+ umlaut where possible): [[die Bilder]], [[die Bücher]] · <b>-s</b> (foreign words, words ending in a vowel): [[die Handys]], [[die Laptops]], [[die Büros]] · <b>– / ¨</b> (no ending, often der/das-words in -er, -el): [[die Computer]], [[die Drucker]], [[die Schlüssel]], sometimes with an umlaut: [[die Mütter]].",
+        "In dictionaries: <i>die Maus, ¨-e</i> → die Mäuse · <i>der Computer, -</i> → die Computer."
+      ],
+      info: [
+        { type: "compare", title: "📚 The five plural patterns · tap", cols: [
+          { head: "-e / ¨-e", color: "#2f6db5", lines: [["der Tisch → die Tische", ""], ["der Stuhl → die Stühle", ""], ["die Maus → die Mäuse", ""]] },
+          { head: "-(e)n", color: "#d0263d", lines: [["die Lampe → die Lampen", ""], ["die Tastatur → die Tastaturen", ""], ["die Notiz → die Notizen", ""]] },
+          { head: "-er / ¨-er", color: "#1f8a4c", lines: [["das Bild → die Bilder", ""], ["das Buch → die Bücher", ""], ["das Passwort → die Passwörter", ""]] },
+          { head: "-s", color: "#7b4fb5", lines: [["das Handy → die Handys", ""], ["der Laptop → die Laptops", ""], ["das Büro → die Büros", ""]] },
+          { head: "– / ¨", color: "#b8651b", lines: [["der Computer → die Computer", ""], ["der Drucker → die Drucker", ""], ["die Mutter → die Mütter", ""]] }
+        ], note: "Rules of thumb: die-words ending in -e → <b>-n</b>. der/das-words ending in -er, -el, -en → <b>no ending</b>. English & French loanwords → <b>-s</b>." }
+      ],
+      widget: {
+        type: "sort", label: "Which plural pattern? Sort the words",
+        cols: [{ k: "e", label: "-e / ¨-e", color: "#2f6db5" }, { k: "n", label: "-(e)n", color: "#d0263d" }, { k: "er", label: "-er", color: "#1f8a4c" }, { k: "s", label: "-s", color: "#7b4fb5" }, { k: "0", label: "– / ¨", color: "#b8651b" }],
+        items: [
+          { t: "der Bildschirm → Bildschirme", k: "e" }, { t: "die Lampe → Lampen", k: "n" }, { t: "das Buch → Bücher", k: "er" }, { t: "das Handy → Handys", k: "s" }, { t: "der Drucker → Drucker", k: "0" },
+          { t: "die Maus → Mäuse", k: "e" }, { t: "die E-Mail → E-Mails", k: "s" }, { t: "das Bild → Bilder", k: "er" }, { t: "der Schlüssel → Schlüssel", k: "0" }, { t: "die Tastatur → Tastaturen", k: "n" }
+        ]
+      }
+    },
+    {
+      id: "g-akk",
+      title: "The accusative (Akkusativ): [[den]], [[einen]], [[keinen]] · only the masculine changes!",
+      body: [
+        "The <b>subject</b> (who does it) is in the <b>Nominativ</b>: [[Der Drucker ist kaputt.]] The <b>direct object</b> (what you have, need, buy, look for) is in the <b>Akkusativ</b>: [[Ich brauche einen Drucker.]]",
+        "Good news: only <b>masculine</b> articles change: [[der]] → [[den]], [[ein]] → [[einen]], [[kein]] → [[keinen]], [[mein]] → [[meinen]]. Feminine, neuter and plural stay the same!",
+        "Verbs with the accusative: [[haben]], [[brauchen]], [[kaufen]], [[suchen]], [[finden]], [[nehmen]], [[möchten]], [[es gibt]]… Also the question word: [[Wen?]] / [[Was?]] — [[Was brauchst du?]]"
+      ],
+      info: [
+        { type: "sk", title: "🧱 Subject (Nominativ) and object (Akkusativ)", cols: ["p1", "v", "mf"], head: { p1: "Subjekt · Nominativ", v: "Verb", mf: "Objekt · Akkusativ" }, rows: [
+          { parts: [["Ich", "p1"], ["brauche", "v"], ["einen Drucker.", "mf"]], en: "I need a printer." },
+          { parts: [["Lisa", "p1"], ["sucht", "v"], ["den Schlüssel.", "mf"]], en: "Lisa is looking for the key." },
+          { parts: [["Wir", "p1"], ["haben", "v"], ["keinen Kaffee.", "mf"]], en: "We have no coffee." },
+          { parts: [["Jonas", "p1"], ["kauft", "v"], ["eine Maus.", "mf"]], en: "Jonas buys a mouse. (die: no change)" },
+          { parts: [["Der Drucker", "p1"], ["ist", "v"], ["kaputt.", "mf"]], en: "The printer is broken. (sein: no object, Nominativ)" }
+        ], note: "After [[sein]] there is no Akkusativ: [[Das ist ein Drucker.]] (Nominativ)." },
+        { type: "card", style: "board", caption: "📋 Only der-words change · tap a line", title: "NOMINATIV → AKKUSATIV", sub: "maskulin ✎ · feminin, neutral, Plural = gleich", rows: [
+          ["der Drucker", "→ den Drucker", "Ich brauche den Drucker."], ["ein Drucker", "→ einen Drucker", "Ich brauche einen Drucker."], ["kein Drucker", "→ keinen Drucker", "Ich brauche keinen Drucker."],
+          ["die / eine Maus", "= die / eine Maus", "Ich brauche eine Maus."], ["das / ein Handy", "= das / ein Handy", "Ich brauche ein Handy."], ["die Laptops", "= die Laptops", "Ich brauche die Laptops."]
+        ], foot: "der → den · ein → einen · kein → keinen" }
+      ],
+      widget: {
+        type: "artikel", label: "Nominativ or Akkusativ? · pick a noun, an article and a case", kinds: ["def", "ein", "kein"], cases: ["nom", "akk"], frames: { nom: "Das ist {x}.", akk: "Ich brauche {x}." },
+        nouns: [{ t: "Drucker", g: "m", pl: "Drucker", pic: "🖨️", en: "printer" }, { t: "Laptop", g: "m", pl: "Laptops", pic: "💻", en: "laptop" }, { t: "Maus", g: "f", pl: "Mäuse", pic: "🖱️", en: "mouse" }, { t: "Tastatur", g: "f", pl: "Tastaturen", pic: "⌨️", en: "keyboard" }, { t: "Ladekabel", g: "n", pl: "Ladekabel", pic: "🔌", en: "charging cable" }, { t: "Handy", g: "n", pl: "Handys", pic: "📱", en: "phone" }]
+      }
+    },
+    {
+      id: "g-akkverben",
+      title: "What do you need? Sentences with the accusative",
+      body: [
+        "[[Was brauchst du?]] — [[Ich brauche einen Laptop / eine Maus / ein Ladekabel / Druckerpapier.]]",
+        "Negative: [[Ich habe keinen Akku / keine Zeit / kein Papier / keine Kopfhörer.]]",
+        "Without an article for uncountable things: [[Wir brauchen Papier und Kaffee.]] Negative: [[Wir haben keinen Kaffee mehr.]] (no more coffee)."
+      ],
+      info: { type: "sms", title: "💬 Text messages · tap a message", with: "Lisa 💼", msgs: [
+        { t: "Hast du einen Kuli für mich? Meiner ist leer 🙈", en: "Have you got a pen for me? Mine's run out." },
+        { t: "Klar, im Schreibtisch. Brauchst du auch Papier?", en: "Sure, in the desk. Do you need paper too?", me: true },
+        { t: "Nein, Papier habe ich. Aber ich habe keinen Kaffee mehr ☕😢", en: "No, I've got paper. But I've got no coffee left." },
+        { t: "Ich kaufe einen Kaffee für dich. Bis gleich!", en: "I'll buy a coffee for you. See you soon!", me: true }
+      ], note: "In messages, Germans often drop the subject: [[Bin gleich da!]] (= Ich bin gleich da)." },
+      widget: {
+        type: "combo", label: "Need or don't need? · pick a verb and a thing",
+        rows: [{ k: "brauche", label: "✅ Ich brauche …" }, { k: "habe", label: "❌ Ich habe … (kein)" }, { k: "suche", label: "🔎 Ich suche … (der/die/das)" }],
+        cols: [{ k: "akku", label: "🔋 der Akku" }, { k: "maus", label: "🖱️ die Maus" }, { k: "kabel", label: "🔌 das Ladekabel" }, { k: "kopf", label: "🎧 die Kopfhörer (Pl.)" }],
+        out: {
+          "brauche|akku": ["Ich brauche einen Akku.", "I need a battery.", "der → <b>einen</b>"], "brauche|maus": ["Ich brauche eine Maus.", "I need a mouse.", "die: no change"], "brauche|kabel": ["Ich brauche ein Ladekabel.", "I need a charging cable.", "das: no change"], "brauche|kopf": ["Ich brauche Kopfhörer.", "I need headphones.", "plural: no article"],
+          "habe|akku": ["Ich habe keinen Akku.", "I haven't got a battery.", "kein → <b>keinen</b>"], "habe|maus": ["Ich habe keine Maus.", "I haven't got a mouse."], "habe|kabel": ["Ich habe kein Ladekabel.", "I haven't got a charging cable."], "habe|kopf": ["Ich habe keine Kopfhörer.", "I haven't got headphones."],
+          "suche|akku": ["Ich suche den Akku.", "I'm looking for the battery.", "der → <b>den</b>"], "suche|maus": ["Ich suche die Maus.", "I'm looking for the mouse."], "suche|kabel": ["Ich suche das Ladekabel.", "I'm looking for the charging cable."], "suche|kopf": ["Ich suche die Kopfhörer.", "I'm looking for the headphones."]
+        }
+      }
+    },
+    {
+      id: "g-telefon",
+      title: "On the phone: answering, asking for someone, phone strategies",
+      body: [
+        "Answering: Germans say their <b>surname</b> or company: [[Weber.]] · [[Brandt Design, Lisa Weber, guten Tag!]]",
+        "Calling: [[Guten Tag, hier ist Okafor.]] · [[Kann ich bitte Herrn Brandt / Frau Weber sprechen?]] (Herr → Herr<b>n</b> in the accusative!)",
+        "Strategies: [[Wie bitte?]] · [[Können Sie das bitte wiederholen?]] · [[Können Sie bitte langsamer sprechen?]] · [[Die Verbindung ist schlecht.]] · [[Ich rufe später noch einmal an.]] Goodbye on the phone: [[Auf Wiederhören!]] (you <i>hear</i> each other again)."
+      ],
+      info: { type: "flow", title: "🗺️ Conversation map · a business call", lanes: ["Firma", "Anruferin"], av: ["f1", "f5"], steps: [
+        { s: 0, fr: "Brandt Design, Lisa Weber, guten Tag!", en: "Brandt Design, Lisa Weber speaking, hello!" },
+        { s: 1, fr: "Guten Tag, hier ist Arslan. Kann ich bitte Herrn Brandt sprechen?", en: "Hello, this is Arslan. Can I speak to Mr Brandt, please?" },
+        { s: 0, fr: "Einen Moment, bitte. … Tut mir leid, er ist nicht da.", en: "One moment, please. … Sorry, he's not here.", alt: ["Ich verbinde.", "Er ist in einem Termin."] },
+        { s: 1, fr: "Kann er mich zurückrufen?", en: "Can he call me back?" },
+        { s: 0, fr: "Natürlich. Wie ist Ihre Nummer?", en: "Of course. What's your number?" },
+        { s: 1, fr: "069 84 27 13. Vielen Dank. Auf Wiederhören!", en: "069 84 27 13. Thank you. Goodbye!" }
+      ] },
+      widget: {
+        type: "sort", label: "Who says it? The caller or the person answering?",
+        cols: [{ k: "a", label: "📞 Anrufer (caller)", color: "#2f6db5" }, { k: "b", label: "🏢 Firma (answering)", color: "#1f8a4c" }],
+        items: [{ t: "Kann ich bitte Frau Weber sprechen?", k: "a" }, { t: "Einen Moment, bitte.", k: "b" }, { t: "Hier ist Okafor.", k: "a" }, { t: "Kann ich etwas ausrichten?", k: "b" }, { t: "Tut mir leid, sie ist nicht da.", k: "b" }, { t: "Ich rufe später noch einmal an.", k: "a" }]
+      }
+    }
+  ],
+
+  expressions: [
+    { fn: "Am Telefon", fnEn: "on the phone", icon: "☎️", items: [
+      ["Brandt Design, Lisa Weber, guten Tag!", "Brandt Design, Lisa Weber speaking, hello!", "sie", true],
+      ["Guten Tag, hier ist …", "Hello, this is …", "std", true],
+      ["Kann ich bitte Herrn / Frau … sprechen?", "Can I speak to Mr / Ms … please?", "sie", true],
+      ["Einen Moment, bitte. · Ich verbinde.", "One moment, please. · I'll put you through.", "sie"],
+      ["Tut mir leid, er / sie ist nicht da.", "Sorry, he / she isn't here.", "std"],
+      ["Kann ich etwas ausrichten?", "Can I take a message?", "sie"],
+      ["Auf Wiederhören!", "Goodbye! (phone)", "sie", true]
+    ] },
+    { fn: "Telefonstrategien", fnEn: "when it's hard to understand", icon: "🔁", items: [
+      ["Wie bitte? · Noch einmal, bitte.", "Sorry? · Once more, please.", "std", true],
+      ["Können Sie bitte langsamer sprechen?", "Could you speak more slowly, please?", "sie", true],
+      ["Die Verbindung ist schlecht.", "The line is bad.", "std"],
+      ["Ich rufe später noch einmal an.", "I'll call again later.", "std"],
+      ["Können Sie mich bitte zurückrufen?", "Could you call me back, please?", "sie"]
+    ] },
+    { fn: "Etwas brauchen", fnEn: "needing things", icon: "🧾", items: [
+      ["Ich brauche einen Laptop / eine Maus / ein Kabel.", "I need a laptop / a mouse / a cable.", "std", true],
+      ["Wir haben keinen Drucker / kein Papier mehr.", "We don't have a printer / any paper left.", "std"],
+      ["Der Drucker funktioniert nicht. · Er ist kaputt.", "The printer isn't working. · It's broken.", "std", true]
+    ] }
+  ],
+
+  sounds: {
+    intro: "<b>Word stress</b>: most German words are stressed on the <b>first syllable</b>: [[DRU-cker]], [[BILD-schirm]], [[SCHREIB-tisch]]. Many foreign words are stressed at the end: [[Te-le-FON]], [[Bü-RO]], [[Do-ku-MENT]], [[Pa-PIER]], [[funk-tio-NIE-ren]] (all -ieren verbs).",
+    letters: [
+      { l: "´ · · ", name: "first syllable", tip: "German words and compounds: [[der Drucker]], [[der Bildschirm]], [[der Schreibtisch]], [[das Ladekabel]]. In compounds, the first part carries the stress.", ex: ["der Drucker", "der Bildschirm", "der Schreibtisch", "das Ladekabel"] },
+      { l: "· · ´", name: "last syllable", tip: "Loanwords: [[das Telefon]], [[das Büro]], [[das Papier]], [[die Tastatur]], [[das Dokument]], and verbs in -ieren: [[telefonieren]], [[funktionieren]].", ex: ["das Telefon", "das Büro", "das Dokument", "telefonieren"] }
+    ],
+    pairs: [
+      { a: ["der Drucker", "the printer"], b: ["die Drucker", "the printers"], note: "same form, other article" },
+      { a: ["der Computer", "the computer"], b: ["den Computer", "the computer (Akk.)"], note: "der / den" },
+      { a: ["ein Laptop", "a laptop"], b: ["einen Laptop", "a laptop (Akk.)"], note: "ein / einen" },
+      { a: ["die Maus", "the mouse"], b: ["die Mäuse", "the mice"], note: "au / äu" },
+      { a: ["Auf Wiedersehen!", "Goodbye (in person)"], b: ["Auf Wiederhören!", "Goodbye (phone)"], note: "sehen / hören" }
+    ]
+  },
+  classify: {
+    label: "👂 Nominativ oder Akkusativ?", q: "Listen: is the masculine noun the subject (der / ein) or the object (den / einen)?",
+    options: ["Nominativ (der / ein)", "Akkusativ (den / einen)"],
+    items: [{ say: "Der Drucker ist neu.", a: 0 }, { say: "Ich kaufe den Drucker.", a: 1 }, { say: "Wir brauchen einen Laptop.", a: 1 }, { say: "Das ist ein Laptop.", a: 0 }, { say: "Ich habe keinen Akku.", a: 1 }, { say: "Der Akku ist leer.", a: 0 }, { say: "Sie sucht den Schlüssel.", a: 1 }, { say: "Hier ist der Schlüssel.", a: 0 }]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Der Drucker hat kein Papier.", ok: false, explain: "« Doch, Papier hat er. Aber er druckt nicht. »" },
+    { type: "mcq", tag: "Dialog 1", q: "Jonas nimmt den Drucker …", options: ["im Büro von Herrn Brandt", "im Supermarkt", "zu Hause"], answer: 0 },
+    { type: "mcq", tag: "Dialog 2", q: "Wie viele Schreibtische brauchen sie?", options: ["einen", "drei", "keinen"], answer: 0 },
+    { type: "tf", tag: "Dialog 2", s: "Sie brauchen neue Telefone.", ok: false, explain: "« Wir brauchen keine Telefone. Alle haben Handys. »" },
+    { type: "tf", tag: "Dialog 3", s: "Herr Brandt ist nicht im Büro.", ok: true },
+    { type: "mcq", tag: "Dialog 4", q: "Wann bringt Amaka den Laptop?", options: ["am Montag", "heute um 18 Uhr", "am Wochenende"], answer: 0 },
+    { type: "tf", tag: "Dialog 5", s: "Sie haben keinen Kaffee mehr.", ok: true },
+    { type: "fill", tag: "Akkusativ", sentence: "Ich brauche ___ Drucker.", options: ["einen", "ein", "eine"], answer: 0 },
+    { type: "fill", tag: "Akkusativ", sentence: "Wir kaufen ___ Maus.", options: ["eine", "einen", "ein"], answer: 0, explain: "die Maus: feminine doesn't change." },
+    { type: "fill", tag: "Akkusativ", sentence: "Hast du ___ Schlüssel? (the)", options: ["den", "der", "die"], answer: 0 },
+    { type: "fill", tag: "Akkusativ", sentence: "Ich habe ___ Akku.", options: ["keinen", "kein", "keine"], answer: 0 },
+    { type: "fill", tag: "Akkusativ", sentence: "Lisa hat ___ Handy.", options: ["ein", "einen", "eine"], answer: 0 },
+    { type: "fill", tag: "Nom. oder Akk.?", sentence: "___ Laptop ist kaputt.", options: ["Der", "Den", "Einen"], answer: 0, explain: "Subject → Nominativ." },
+    { type: "fill", tag: "Nom. oder Akk.?", sentence: "Das ist ___ Bildschirm.", options: ["ein", "einen", "eine"], answer: 0, explain: "After sein → Nominativ." },
+    { type: "type", tag: "Akkusativ", q: "Complete: Ich suche ___ Computer. (the)", answers: ["den", "den Computer"] },
+    { type: "type", tag: "Plural", q: "Plural: die Maus → die …", answers: ["Mäuse", "die Mäuse"] },
+    { type: "type", tag: "Plural", q: "Plural: das Handy → die …", answers: ["Handys", "die Handys"] },
+    { type: "mcq", tag: "Plural", q: "Plural: der Computer → die …", options: ["Computer", "Computers", "Computeren"], answer: 0 },
+    { type: "mcq", tag: "Plural", q: "Plural: das Passwort → die …", options: ["Passwörter", "Passworte", "Passworts"], answer: 0 },
+    { type: "reply", tag: "Telefon", prompt: "Kann ich bitte Frau Weber sprechen?", options: ["Einen Moment, bitte.", "Auf Wiedersehen!", "Ich brauche einen Drucker."], answer: 0 },
+    { type: "reply", tag: "Telefon", prompt: "Tut mir leid, sie ist nicht im Büro.", options: ["Kann sie mich zurückrufen?", "Gern geschehen!", "Er ist kaputt."], answer: 0 },
+    { type: "mcq", tag: "Telefon", q: "You end a phone call. You say …", options: ["Auf Wiederhören!", "Auf Wiedersehen!", "Gute Nacht!"], answer: 0 },
+    { type: "order", tag: "Bilden Sie den Satz", en: "We need a new printer.", words: ["Wir", "brauchen", "einen", "neuen", "Drucker."] },
+    { type: "order", tag: "Bilden Sie den Satz", en: "Can I speak to Mr Brandt, please?", words: ["Kann", "ich", "bitte", "Herrn", "Brandt", "sprechen?"] },
+    { type: "listen", tag: "Hören", q: "What's broken?", say: "Hallo Lisa, die Tastatur funktioniert nicht. Hast du eine neue?", options: ["the keyboard", "the mouse", "the screen"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What does the caller want?", say: "Hier ist Müller. Herr Brandt soll mich bitte heute noch zurückrufen.", options: ["a call back today", "an email", "a meeting tomorrow"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "☎️ Am Telefon · Sie rufen an", brief: "You call a company to speak to Frau Weber. She's not there. Leave a message.", memo: ["Hier ist…", "Kann ich bitte … sprechen?", "Kann sie mich zurückrufen?", "Auf Wiederhören!"], partner: "m6", you: "f4",
+      turns: [
+        { them: "Brandt Design, guten Tag!", themEn: "Brandt Design, hello!", hint: "Say who you are (Okafor) and ask for Frau Weber.", you: "Guten Tag, hier ist Okafor. Kann ich bitte Frau Weber sprechen?", youEn: "Hello, this is Okafor. Can I speak to Ms Weber, please?" },
+        { them: "Tut mir leid, Frau Weber ist nicht da.", themEn: "Sorry, Ms Weber isn't here.", hint: "Ask if she can call you back.", you: "Kann sie mich bitte zurückrufen?", youEn: "Can she call me back, please?" },
+        { them: "Natürlich. Wie ist Ihre Nummer?", themEn: "Of course. What's your number?", hint: "0157 24 68 19.", you: "Null eins fünf sieben, vierundzwanzig, achtundsechzig, neunzehn.", youEn: "0157 24 68 19." },
+        { them: "Gut, ich richte es aus.", themEn: "Fine, I'll pass it on.", hint: "Thank him and say goodbye (phone).", you: "Vielen Dank! Auf Wiederhören!", youEn: "Thank you very much! Goodbye!" }
+      ] },
+    { title: "🖥️ Im Büro · Was brauchen wir?", brief: "Your boss asks what equipment the new colleague needs. Use the accusative.", memo: ["Wir brauchen einen / eine / ein…", "Wir haben keinen / keine / kein…"], partner: "m4", you: "f1",
+      turns: [
+        { them: "Was braucht die neue Kollegin?", themEn: "What does the new colleague need?", hint: "A laptop and a monitor.", you: "Sie braucht einen Laptop und einen Bildschirm.", youEn: "She needs a laptop and a monitor." },
+        { them: "Hat sie schon einen Schreibtisch?", themEn: "Has she already got a desk?", hint: "No, she hasn't got a desk.", you: "Nein, sie hat keinen Schreibtisch.", youEn: "No, she hasn't got a desk." },
+        { them: "Und ein Telefon?", themEn: "And a phone?", hint: "She doesn't need a phone: she has a mobile.", you: "Sie braucht kein Telefon. Sie hat ein Handy.", youEn: "She doesn't need a phone. She has a mobile." }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Unser Büro-Einkauf", intro: "Plan the equipment for a small office (or your home office) with a budget of 3.000 € and write a short email to your boss.",
+      steps: [["Vorbereitung", ["List the people and what each one needs.", "Find prices (online) for laptops, screens, a printer, chairs…"]], ["Durchführung", ["Make a table: Was? · Wie viele? · Preis. Use plurals: [[zwei Laptops]], [[drei Stühle]].", "Write a 5-sentence email: [[Wir brauchen… Wir haben keinen / keine / kein…]]"]], ["Präsentation", ["Present your list. The others ask: [[Brauchen wir wirklich einen…?]]"]]],
+      phrases: ["Wir brauchen …", "Wir haben keinen / keine / kein …", "Zusammen kostet das …", "Viele Grüße"],
+      model: { type: "card", style: "receipt", caption: "📧 Lisa's email · tap a line", title: "Betreff: Neue Kollegen – Bestellung", sub: "An: Herrn Brandt", rows: [["Lieber Herr Brandt,", "", "Lieber Herr Brandt,"], ["wir brauchen", "3 Laptops, 3 Bildschirme, 3 Mäuse", "wir brauchen drei Laptops, drei Bildschirme und drei Mäuse."], ["und", "einen Schreibtisch und einen Drucker", "Wir brauchen auch einen Schreibtisch und einen Drucker."], ["wir brauchen", "keine Telefone", "Wir brauchen keine Telefone."], ["Preis", "ca. 2.850 €", "Das kostet ungefähr zweitausendachthundertfünfzig Euro."], ["Viele Grüße", "Lisa Weber", "Viele Grüße, Lisa Weber"]], foot: "Gesendet am Montag, 9:15" } }
+  ],
+  pruefung: {
+    skill: "Lesen, Teil 1", title: "Goethe A1 reading part 1: short emails and messages",
+    about: "In <b>Lesen Teil 1</b> you read two short texts, often an <b>email</b> or a <b>text message</b>, and decide whether five statements are <b>richtig</b> or <b>falsch</b>. The texts use everyday words; you don't need to understand every word.",
+    tips: ["Read the statements first, then look for the matching part of the text.", "Watch out for small words: [[nicht]], [[kein]], [[nur]], [[noch]], [[schon]].", "Times, days and numbers are often the key.", "If the text says something different, or doesn't say it at all → falsch."],
+    docs: [{ type: "sms", title: "📱 Read the message", with: "Jonas", msgs: [{ t: "Hi Lisa! Ich bin heute nicht im Büro, mein Sohn ist krank. Der Termin mit Frau Arslan ist um 14 Uhr. Kannst du bitte die Dokumente drucken? Sie sind auf meinem Schreibtisch, im blauen Ordner. Der Drucker im ersten Stock funktioniert, unser Drucker ist ja kaputt. Danke!! Jonas" }] }],
+    items: [
+      { type: "tf", s: "Jonas ist heute krank.", ok: false, explain: "His son is ill, not Jonas." },
+      { type: "tf", s: "Der Termin mit Frau Arslan ist am Nachmittag.", ok: true },
+      { type: "tf", s: "Die Dokumente sind im blauen Ordner.", ok: true },
+      { type: "tf", s: "Lisa soll den Drucker im Büro nehmen.", ok: false, explain: "Their printer is broken: she should use the one on the first floor." },
+      { type: "tf", s: "Jonas braucht einen neuen Laptop.", ok: false, explain: "Not mentioned." }
+    ]
+  },
+  spiel: {
+    title: "Ein Wort, zwei Bedeutungen · tech words",
+    intro: "Many German tech words have a second, everyday meaning. Can you guess?",
+    items: [
+      { type: "mcq", q: "die Maus 🖱️ … and also?", options: ["a small animal", "a coffee cup", "a cable"], answer: 0 },
+      { type: "mcq", q: "das Handy 📱 is German for …", options: ["mobile phone", "handy, practical", "glove"], answer: 0, explain: "A false friend: English speakers don't say ‘handy’ for phones!" },
+      { type: "mcq", q: "der Akku 🔋 is short for …", options: ["Akkumulator (rechargeable battery)", "Akkusativ", "Akkordeon"], answer: 0 },
+      { type: "mcq", q: "der Bildschirm = Bild + Schirm = …", options: ["picture + screen/shield", "picture + umbrella only", "image + window"], answer: 0 },
+      { type: "mcq", q: "der Rechner (from rechnen, to calculate) means …", options: ["computer / calculator", "printer", "keyboard"], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "card", style: "board", caption: "✉️ Emails at work · tap a line", title: "E-MAIL-FORMELN", sub: "formell · informell", rows: [
+      ["Sehr geehrte Frau Arslan,", "very formal opening", "Sehr geehrte Frau Arslan,"], ["Sehr geehrter Herr Brandt,", "very formal opening", "Sehr geehrter Herr Brandt,"], ["Liebe Lisa, / Hallo Jonas,", "informal opening", "Liebe Lisa, Hallo Jonas,"],
+      ["Mit freundlichen Grüßen", "formal closing", "Mit freundlichen Grüßen"], ["Viele Grüße / Liebe Grüße", "informal closing", "Viele Grüße, Liebe Grüße"]
+    ], foot: "After the comma, the email continues with a small letter." }
+  ],
+  culture: [
+    { icon: "📞", kind: "Landeskunde", t: "Answering with your surname", d: "Many Germans answer the phone by saying only their <b>surname</b>: « Weber? » or « Weber, hallo? ». Companies use the name of the firm + your name. A plain « Hallo? » is common on mobiles." },
+    { icon: "✉️", kind: "Landeskunde", t: "Formal emails", d: "Business emails start with <b>Sehr geehrte Frau…</b> / <b>Sehr geehrter Herr…</b> and end with <b>Mit freundlichen Grüßen</b>. Among colleagues, <b>Hallo Lisa,</b> and <b>Viele Grüße</b> are fine." },
+    { icon: "📠", kind: "Übrigens", t: "Fax and paper", d: "Germany is known for loving paper: some offices and doctors still use <b>fax machines</b> and letters. But digital forms are spreading quickly." },
+    { icon: "🔌", kind: "Sprache", t: "Denglisch", d: "Many tech words come from English: <b>der Laptop</b>, <b>die E-Mail</b>, <b>das Meeting</b>, <b>downloaden</b>, <b>googeln</b>. They get German articles and endings: [[Ich habe das gegoogelt.]]" },
+    { icon: "🙃", kind: "Klischee?", t: "« Germans don't use first names at work. »", d: "In traditional companies, colleagues may use <b>Sie</b> for years. In start-ups, IT and creative firms, <b>du</b> and first names are the norm from day one." }
+  ],
+  tips: [
+    { icon: "🔵", t: "Akkusativ = only masculine!", d: "If the noun is die, das or plural, nothing changes. Only check der-words: der → den, ein → einen." },
+    { icon: "🧠", t: "Learn the plural like a family name", d: "Say it as a pair: der Stuhl – die Stühle, das Buch – die Bücher." },
+    { icon: "📞", t: "Auf Wiederhören", d: "On the phone you don't ‘see’ each other again, you ‘hear’ each other again!" }
+  ],
+  mistakes: [
+    ["Ich brauche ein Drucker.", "Ich brauche einen Drucker.", "der → einen"],
+    ["Ich habe kein Akku.", "Ich habe keinen Akku.", "der → keinen"],
+    ["Ich kaufe einen Maus.", "Ich kaufe eine Maus.", "die: no change"],
+    ["Den Drucker ist kaputt.", "Der Drucker ist kaputt.", "subject → Nominativ"],
+    ["Das ist einen Laptop.", "Das ist ein Laptop.", "sein → Nominativ"],
+    ["die Computers", "die Computer", "-er words: no ending"],
+    ["Kann ich Herr Brandt sprechen?", "Kann ich Herrn Brandt sprechen?", "Herr → Herrn (Akk.)"],
+    ["Auf Wiedersehen! (on the phone)", "Auf Wiederhören!", "phone"]
   ]
 });
 </script><script>// Wiederholung: one page to search and revise the whole course (vocabulary, grammar, expressions, common mistakes).

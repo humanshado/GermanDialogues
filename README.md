@@ -51,7 +51,7 @@ Workflow: `node tools/check.js` → `python3 build.py`.
 ## Progress
 
 - [x] Modul 1 · Erste Kontakte: Lektion 1 *Hallo! Wie geht's?*, Lektion 2 *Was sind Sie von Beruf?*, Lektion 3 *Meine Familie* + Modultest
-- [ ] Modul 2 · Dinge und Preise: Lektionen 4–6
+- [x] Modul 2 · Dinge und Preise: Lektion 4 *Was kostet der Stuhl?*, Lektion 5 *Wie heißt das auf Deutsch?*, Lektion 6 *Der Drucker funktioniert nicht!* + Modultest
 - [ ] Modul 3 · Freizeit und Essen: Lektionen 7–9
 - [ ] Modul 4 · Unterwegs und Erlebnisse: Lektionen 10–12
 - [ ] Modul 5 · Stadt und Wohnen: Lektionen 13–15
