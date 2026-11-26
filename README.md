@@ -56,6 +56,6 @@ Workflow: `node tools/check.js` → `python3 build.py`.
 - [x] Modul 4 · Unterwegs und Erlebnisse: Lektion 10 *Der Zug fährt gleich ab!*, Lektion 11 *Wie war dein Tag?*, Lektion 12 *Wir sind nach Wien gefahren!* + Modultest
 - [x] Modul 5 · Stadt und Wohnen: Lektion 13 *Wie komme ich zum Bahnhof?*, Lektion 14 *Wie findest du die Wohnung?*, Lektion 15 *Mein Viertel gefällt mir!* + Modultest
 - [x] Modul 6 · Termine, Pläne, Gesundheit: Lektion 16 *Ich brauche einen Termin.*, Lektion 17 *Was willst du werden?*, Lektion 18 *Gute Besserung!* + Modultest
-- [ ] Modul 7 · Menschen und Regeln: Lektionen 19–21
+- [x] Modul 7 · Menschen und Regeln: Lektion 19 *Früher hatte er lange Haare!*, Lektion 20 *Räum bitte dein Zimmer auf!*, Lektion 21 *Hier darf man nicht parken!* + Modultest
 - [ ] Modul 8 · Kleidung, Wetter, Feste: Lektionen 22–24
 - [ ] Goethe-Zertifikat A1 · Modellprüfung

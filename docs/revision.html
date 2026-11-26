@@ -530,7 +530,7 @@ body:not(.no-gc) .ft-m .ftc{color:var(--m)} body:not(.no-gc) .ft-f .ftc{color:va
 .signs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .sign{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
 .sg-ic{position:relative;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;border:6px solid #d62839;background:#fff}
-.sign-yes .sg-ic{border-color:#2b59c3;background:#2b59c3}
+.sign-yes .sg-ic,.sign-ok .sg-ic{border-color:#2b59c3;background:#2b59c3}
 .sg-pic{font-size:30px}
 .sg-bar{position:absolute;width:62px;height:6px;background:#d62839;transform:rotate(-45deg);border-radius:3px}
 .sign .fr{font-size:14px}.sign .en{font-size:12px}
@@ -8011,6 +8011,1183 @@ LESSONS.push({
     ["Machen Sie auf den Mund!", "Machen Sie den Mund auf!", "prefix at the end"],
     ["Ich solle im Bett bleiben.", "Ich soll im Bett bleiben.", "ich soll (no ending)"],
     ["Gute Besserung! — Danke, gleichfalls!", "Danke!", "only say gleichfalls if they're ill too"]
+  ]
+});
+</script><script>// Lektion 19 · Früher hatte er lange Haare! (Menschen A1, Modul 7, book pp. 107–110: Aussehen und Charakter)
+// Topic: describing people's appearance and character · small talk · reacting with surprise
+// Grammar: Präteritum of sein and haben (war, hatte) · Perfekt of inseparable verbs (be-, ver-, er-, ent-, ge-) · word formation with un-
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l19", rubrique: 7, num: 19,
+  title: "He used to have long hair!",
+  titleFr: "Früher hatte er lange Haare!",
+  pages: "Book pp. 107–110 · Aussehen und Charakter",
+  opener: { fr: "Ist das wirklich Herr Brandt? Früher hatte er lange Haare und war so schlank! — Ja, das war vor dreißig Jahren.", en: "Is that really Mr Brandt? He used to have long hair and was so slim! — Yes, that was thirty years ago." },
+  hero: { scene: "maison", people: { "Malte": "m2", "Amaka": "f4", "Herr Brandt": "m4" } },
+  situations: [
+    ["🧑", "Aussehen", "appearance: [[groß]], [[klein]], [[schlank]], [[lange / kurze Haare]], [[ein Bart]], [[eine Brille]]"],
+    ["💛", "Charakter", "character: [[nett]], [[lustig]], [[ruhig]], [[freundlich]], [[ungeduldig]], [[unpünktlich]]"],
+    ["📸", "Früher und heute", "[[Früher war er …]] · [[Damals hatte sie …]] · [[Heute ist er …]]"],
+    ["😲", "Erstaunt reagieren", "[[Wirklich?]] · [[Echt?]] · [[Das gibt's doch nicht!]] · [[Das glaube ich nicht!]]"],
+    ["☕", "Smalltalk", "[[Kennst du …?]] · [[Woher kennt ihr euch?]] · [[Wie war das damals?]]"]
+  ],
+  goals: [
+    "Describe what people look like: [[Er ist groß und hat kurze, graue Haare.]] · [[Sie trägt eine Brille.]]",
+    "Describe character: [[Sie ist sehr nett und lustig.]] · [[Er ist manchmal ungeduldig.]]",
+    "Talk about the past with [[war]] and [[hatte]]: [[Früher war ich schüchtern.]] · [[Wir hatten keinen Fernseher.]]",
+    "Form the Perfekt of verbs with <b>be-, ver-, er-, ent-, ge-</b> (no ge-): [[bekommen]] → [[bekommen]], [[verstehen]] → [[verstanden]], [[erzählen]] → [[erzählt]]",
+    "Make opposites with [[un-]]: [[freundlich]] → [[unfreundlich]], [[pünktlich]] → [[unpünktlich]]",
+    "Make small talk and react with surprise: [[Echt? Das gibt's doch nicht!]]"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "describing people · small talk · reacting with surprise"],
+    ["🧩", "Grammatik", "Präteritum war / hatte · Perfekt without ge- (be-, ver-, er-…) · un-"],
+    ["🗂️", "Wortschatz", "hair, face, body · character adjectives · then and now"],
+    ["🔊", "Aussprache", "surprised intonation: Wirklich?! · unstressed be-, ver-, er- · stressed un-"],
+    ["⭐", "The phrase to learn first", "[[Früher hatte ich lange Haare. — Echt? Das gibt's doch nicht!]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "Old photos", titleFr: "Bei Familie Brandt · Ist das wirklich Papa?",
+      note: "Malte and Amaka look at old family photos. Listen to [[war]], [[hatte]] and to surprised reactions.",
+      scene: "maison", people: { "Amaka": "f4", "Malte": "m2", "Herr Brandt": "m4" },
+      lines: [
+        ["Amaka", "Wer ist denn der Mann hier mit den langen Haaren und der Gitarre?", "Who's the man here with the long hair and the guitar?"],
+        ["Malte", "Das ist mein Vater! Das Foto ist von 1990.", "That's my father! The photo is from 1990."],
+        ["Amaka", "Wirklich? Das gibt's doch nicht! Er war ja so schlank und hatte keinen Bart!", "Really? I don't believe it! He was so slim and didn't have a beard!"],
+        ["Herr Brandt", "Ja, ja, damals hatte ich auch noch keinen Bauch. Ich war Sänger in einer Rockband.", "Yes, yes, back then I didn't have a belly either. I was a singer in a rock band."],
+        ["Amaka", "Echt? Und warum haben Sie aufgehört?", "Really? And why did you stop?"],
+        ["Herr Brandt", "Wir hatten kein Geld und keine Fans! Dann habe ich eine Ausbildung bei der Bank begonnen.", "We had no money and no fans! Then I started an apprenticeship at the bank."]
+      ],
+      glossary: [["die Haare", "the hair"], ["Das gibt's doch nicht!", "I don't believe it!"], ["schlank", "slim"], ["der Bart", "the beard"], ["damals", "back then"], ["aufhören", "to stop"]]
+    },
+    {
+      id: "d2", n: 2, title: "What does he look like?", titleFr: "Am Telefon · Wie sieht er aus?",
+      note: "Lisa is picking up Jonas's cousin from the station but has never met him. Listen to descriptions of appearance.",
+      scene: "gare", people: { "Lisa": "f1", "Jonas": "m5" }, phone: ["Lisa", "Jonas"],
+      lines: [
+        ["Lisa", "Jonas, ich bin am Bahnhof. Wie sieht dein Cousin aus? Ich kenne ihn ja nicht.", "Jonas, I'm at the station. What does your cousin look like? I don't know him."],
+        ["Jonas", "Felix ist sehr groß, fast zwei Meter, und ziemlich dünn.", "Felix is very tall, almost two metres, and pretty thin."],
+        ["Lisa", "Und seine Haare?", "And his hair?"],
+        ["Jonas", "Er hat kurze, rote Haare und einen Bart. Und er trägt meistens eine Brille.", "He has short red hair and a beard. And he usually wears glasses."],
+        ["Lisa", "Ah, ich glaube, ich sehe ihn! Mit einer grünen Jacke und einem großen Rucksack?", "Ah, I think I can see him! With a green jacket and a big rucksack?"],
+        ["Jonas", "Genau, das ist er. Er ist ein bisschen schüchtern, aber sehr nett!", "Exactly, that's him. He's a bit shy, but very nice!"]
+      ],
+      glossary: [["Wie sieht er aus?", "What does he look like?"], ["groß ↔ klein", "tall ↔ short"], ["dünn", "thin"], ["kurze, rote Haare", "short red hair"], ["eine Brille tragen", "to wear glasses"], ["schüchtern", "shy"]]
+    },
+    {
+      id: "d3", n: 3, title: "My first teacher", titleFr: "Im Kurs · Wie war Ihre erste Lehrerin?",
+      note: "Frau Lorenz asks about the students' first teachers. Listen to character adjectives and to [[war]] / [[waren]].",
+      scene: "classe", staff: "Frau Lorenz", people: { "Frau Lorenz": "f3", "Emre": "m3", "Yuki": "f2" },
+      lines: [
+        ["Frau Lorenz", "Erinnern Sie sich an Ihre erste Lehrerin oder Ihren ersten Lehrer? Wie war sie oder er?", "Do you remember your first teacher? What was she or he like?"],
+        ["Emre", "Meine erste Lehrerin war sehr streng, aber gerecht. Wir hatten alle ein bisschen Angst vor ihr.", "My first teacher was very strict, but fair. We were all a bit afraid of her."],
+        ["Yuki", "Mein Lehrer war total lustig. Er hat uns immer Geschichten erzählt.", "My teacher was really funny. He always told us stories."],
+        ["Frau Lorenz", "Und waren Sie gute Schüler?", "And were you good pupils?"],
+        ["Emre", "Ich war ziemlich faul und manchmal unpünktlich. Aber in Mathe war ich gut!", "I was pretty lazy and sometimes late. But I was good at maths!"],
+        ["Yuki", "Ich war sehr ruhig. Ich habe nie etwas gesagt!", "I was very quiet. I never said anything!"],
+        ["Frau Lorenz", "Das glaube ich nicht, Yuki! Heute sprechen Sie im Kurs am meisten.", "I don't believe that, Yuki! Today you talk the most in class."]
+      ],
+      glossary: [["sich erinnern an", "to remember"], ["streng", "strict"], ["gerecht", "fair"], ["Angst haben vor", "to be afraid of"], ["erzählt (erzählen)", "told"], ["faul ↔ fleißig", "lazy ↔ hard-working"]]
+    },
+    {
+      id: "d4", n: 4, title: "I didn't understand!", titleFr: "Nach dem Kurs · Hast du das verstanden?",
+      note: "Tomás and Amaka talk after a hard lesson. Listen to participles <b>without ge-</b>: [[verstanden]], [[bekommen]], [[vergessen]], [[erklärt]].",
+      scene: "classe", people: { "Tomás": "m1", "Amaka": "f4" },
+      lines: [
+        ["Tomás", "Hast du die Grammatik heute verstanden? Ich habe gar nichts verstanden!", "Did you understand the grammar today? I didn't understand a thing!"],
+        ["Amaka", "Ein bisschen. Frau Lorenz hat es gut erklärt, aber es war schwer.", "A bit. Frau Lorenz explained it well, but it was hard."],
+        ["Tomás", "Und ich habe meine Hausaufgaben vergessen. Schon wieder!", "And I forgot my homework. Again!"],
+        ["Amaka", "Oh je. Hast du schon deine Note vom Test bekommen?", "Oh dear. Have you got your mark from the test yet?"],
+        ["Tomás", "Ja, eine Zwei! Ich habe viel wiederholt.", "Yes, a two! I revised a lot."],
+        ["Amaka", "Echt? Glückwunsch! Dann kannst du mir die Grammatik ja erklären!", "Really? Congratulations! Then you can explain the grammar to me!"]
+      ],
+      glossary: [["verstanden (verstehen)", "understood"], ["erklärt (erklären)", "explained"], ["vergessen", "forgotten"], ["bekommen", "got, received"], ["die Note", "the mark, grade"], ["wiederholt (wiederholen)", "revised"]]
+    },
+    {
+      id: "d5", n: 5, title: "We met twenty years ago!", titleFr: "Auf der Party · Woher kennt ihr euch?",
+      note: "At a party, Frau Lorenz meets an old friend from school. Listen to small talk: [[Woher kennt ihr euch?]] and to [[un-]] adjectives.",
+      scene: "fete", people: { "Frau Lorenz": "f3", "Otto": "m4", "Emre": "m3" },
+      lines: [
+        ["Emre", "Frau Lorenz! Und Sie sind Otto, oder? Woher kennen Sie sich?", "Frau Lorenz! And you're Otto, aren't you? How do you know each other?"],
+        ["Frau Lorenz", "Wir waren zusammen in der Schule, in der gleichen Klasse. Das war vor zwanzig Jahren!", "We were at school together, in the same class. That was twenty years ago!"],
+        ["Otto", "Damals war Sabine total unordentlich. Ihr Schreibtisch war ein Chaos!", "Back then Sabine was really untidy. Her desk was chaos!"],
+        ["Emre", "Wirklich? Das glaube ich nicht! Heute ist sie so ordentlich!", "Really? I don't believe it! Today she's so tidy!"],
+        ["Frau Lorenz", "Und Otto war immer unpünktlich. Er hat oft den Bus verpasst.", "And Otto was always late. He often missed the bus."],
+        ["Otto", "Das stimmt leider. Aber heute habe ich ein Haus im Wald und brauche keinen Bus mehr!", "Unfortunately that's true. But today I have a house in the forest and don't need a bus any more!"]
+      ],
+      glossary: [["Woher kennt ihr euch?", "How do you know each other?"], ["in der gleichen Klasse", "in the same class"], ["unordentlich ↔ ordentlich", "untidy ↔ tidy"], ["unpünktlich", "unpunctual, late"], ["verpasst (verpassen)", "missed"], ["Das stimmt.", "That's true."]]
+    }
+  ],
+
+  vocab: [
+    { t: "das Aussehen", g: "n", en: "appearance", pic: "🪞", cat: "Aussehen" },
+    { t: "die Haare", g: "pl", en: "the hair", pic: "💇", cat: "Aussehen", note: "usually plural: [[lange / kurze / blonde Haare]]" },
+    { t: "der Bart", pl: "die Bärte", g: "m", en: "the beard", pic: "🧔", cat: "Aussehen" },
+    { t: "die Brille", pl: "die Brillen", g: "f", en: "the glasses", pic: "👓", cat: "Aussehen", note: "singular in German: [[eine Brille]]" },
+    { t: "der Bauch", pl: "die Bäuche", g: "m", en: "the belly", pic: "🫃", cat: "Aussehen" },
+    { t: "groß", en: "tall, big", pic: "🦒", cat: "Aussehen" },
+    { t: "klein", en: "short, small", pic: "🐭", cat: "Aussehen" },
+    { t: "schlank", en: "slim", pic: "🧍", cat: "Aussehen" },
+    { t: "dünn", en: "thin", pic: "🥢", cat: "Aussehen" },
+    { t: "dick", en: "fat, thick", pic: "🍩", cat: "Aussehen" },
+    { t: "blond", en: "blond", pic: "👱", cat: "Aussehen" },
+    { t: "lockig", en: "curly", pic: "🌀", cat: "Aussehen" },
+    { t: "glatt", en: "straight (hair)", pic: "📏", cat: "Aussehen" },
+    { t: "hübsch", en: "pretty", pic: "🌸", cat: "Aussehen" },
+    { t: "alt", en: "old", pic: "👴", cat: "Aussehen" },
+    { t: "jung", en: "young", pic: "🧒", cat: "Aussehen" },
+    { t: "der Charakter", pl: "die Charaktere", g: "m", en: "the character", pic: "💛", cat: "Charakter" },
+    { t: "nett", en: "nice", pic: "😊", cat: "Charakter" },
+    { t: "freundlich", en: "friendly", pic: "🤗", cat: "Charakter", note: "↔ [[unfreundlich]]" },
+    { t: "lustig", en: "funny", pic: "😂", cat: "Charakter" },
+    { t: "ruhig", en: "quiet, calm", pic: "😌", cat: "Charakter" },
+    { t: "schüchtern", en: "shy", pic: "🙈", cat: "Charakter" },
+    { t: "streng", en: "strict", pic: "😠", cat: "Charakter" },
+    { t: "geduldig", en: "patient", pic: "🧘", cat: "Charakter", note: "↔ [[ungeduldig]]" },
+    { t: "fleißig", en: "hard-working", pic: "🐝", cat: "Charakter" },
+    { t: "faul", en: "lazy", pic: "🦥", cat: "Charakter" },
+    { t: "ordentlich", en: "tidy", pic: "🗂️", cat: "Charakter", note: "↔ [[unordentlich]]" },
+    { t: "pünktlich", en: "punctual", pic: "⏱️", cat: "Charakter", note: "↔ [[unpünktlich]]" },
+    { t: "früher", en: "in the past, used to", pic: "📼", cat: "Früher und heute" },
+    { t: "damals", en: "back then", pic: "🕰️", cat: "Früher und heute" },
+    { t: "heute", en: "today, nowadays", pic: "📱", cat: "Früher und heute" },
+    { t: "aussehen", en: "to look (like)", pic: "👀", cat: "Verben", note: "[[Wie sieht er aus?]] · [[du siehst aus]]" },
+    { t: "tragen", en: "to wear; carry", pic: "👕", cat: "Verben", note: "[[du trägst]], [[er trägt]]" },
+    { t: "erzählen", en: "to tell", pic: "🗨️", cat: "Verben", note: "Perfekt: [[hat erzählt]]" },
+    { t: "verstehen", en: "to understand", pic: "💡", cat: "Verben", note: "Perfekt: [[hat verstanden]]" },
+    { t: "bekommen", en: "to get, receive", pic: "📬", cat: "Verben", note: "Perfekt: [[hat bekommen]] · ≠ become!" },
+    { t: "Wirklich?", en: "Really?", pic: "😲", cat: "Reagieren" },
+    { t: "Das gibt's doch nicht!", en: "I don't believe it!", pic: "🤯", cat: "Reagieren" }
+  ],
+
+  grammar: [
+    {
+      id: "g-aussehen",
+      title: "Describing people: [[Er ist groß.]] · [[Sie hat lange Haare.]] · [[Er trägt eine Brille.]]",
+      body: [
+        "[[sein]] + adjective for body and character: [[Er ist groß und schlank.]] · [[Sie ist sehr nett.]]",
+        "[[haben]] + adjective + noun for features: [[Sie hat lange, blonde Haare.]] · [[Er hat einen Bart.]] · [[Er hat blaue Augen.]] (adjective endings: just learn these chunks for now).",
+        "[[tragen]] for glasses, clothes, jewellery: [[Sie trägt eine Brille.]] (careful: [[du trägst]], [[er trägt]]). Ask: [[Wie sieht er aus?]] · [[Wie ist sie?]] (= what's she like?)"
+      ],
+      info: [
+        { type: "tree", title: "👥 Who's who? · tap a person", rows: [[
+          { n: "Herr Brandt", k: "m4", rel: "Glatze, Brille", say: "Herr Brandt hat eine Glatze und trägt eine Brille." },
+          { n: "Malte", k: "m2", rel: "kurze Haare, Bart", say: "Malte hat kurze, schwarze Haare und einen Bart." },
+          { n: "Lisa", k: "f1", rel: "lange, rote Haare", say: "Lisa hat lange, rote Haare." },
+          { n: "Amaka", k: "f4", rel: "lockige Haare", say: "Amaka hat lockige, schwarze Haare." },
+          { n: "Frau Brandt", k: "f6", rel: "graue Haare, Brille", say: "Frau Brandt hat graue Haare und trägt eine Brille." }
+        ]], note: "Tap a person to hear the description." },
+        { type: "pattern", title: "🧩 Sentence frames for descriptions", rows: [
+          ["Er / Sie ist", { opts: ["groß", "klein", "schlank", "jung", "alt"] }, "."],
+          ["Er / Sie hat", { opts: ["lange", "kurze", "lockige", "blonde"] }, "Haare."],
+          ["Er hat", { opts: ["einen Bart", "blaue Augen", "eine Glatze"], g: "m" }, "."],
+          ["Sie trägt", { opts: ["eine Brille", "einen Hut", "Ohrringe"], g: "f" }, "."]
+        ] }
+      ],
+      widget: {
+        type: "sort", label: "Aussehen or Charakter?",
+        cols: [{ k: "a", label: "🪞 Aussehen", color: "#2f6db5" }, { k: "c", label: "💛 Charakter", color: "#e8a317" }],
+        items: [{ t: "groß", k: "a" }, { t: "lustig", k: "c" }, { t: "schlank", k: "a" }, { t: "geduldig", k: "c" }, { t: "lockige Haare", k: "a" }, { t: "schüchtern", k: "c" }, { t: "einen Bart", k: "a" }, { t: "fleißig", k: "c" }, { t: "eine Brille", k: "a" }, { t: "streng", k: "c" }]
+      }
+    },
+    {
+      id: "g-war-hatte",
+      title: "The past of [[sein]] and [[haben]]: [[war]] and [[hatte]] (Präteritum)",
+      body: [
+        "For [[sein]] and [[haben]] Germans don't usually use the Perfekt ([[ist gewesen]], [[hat gehabt]]) but the short <b>Präteritum</b>: [[Ich war müde.]] · [[Wir hatten keine Zeit.]]",
+        "Forms: [[ich war]], [[du warst]], [[er war]], [[wir waren]], [[ihr wart]], [[sie waren]] · [[ich hatte]], [[du hattest]], [[er hatte]], [[wir hatten]], [[ihr hattet]], [[sie hatten]]. As with modal verbs: [[ich]] = [[er]] (no -t).",
+        "Typical time words: [[früher]] (in the past / used to), [[damals]] (back then), [[als Kind]] (as a child), [[vor zwanzig Jahren]]. Contrast with [[heute]]: [[Früher hatte er lange Haare, heute hat er eine Glatze.]]"
+      ],
+      info: [
+        { type: "conj", title: "🕰️ war · hatte · tap a form · quiz me", verbs: [
+          { inf: "sein → war", en: "to be → was", forms: ["ich |war", "du |warst", "er |war", "wir |waren", "ihr |wart", "sie |waren"] },
+          { inf: "haben → hatte", en: "to have → had", forms: ["ich |hatte", "du |hattest", "er |hatte", "wir |hatten", "ihr |hattet", "sie |hatten"] }
+        ], note: "Also [[wollte]] (L17): [[Ich wollte Sänger werden.]] Same endings!" },
+        { type: "compare", title: "📸 Früher und heute · Herr Brandt", cols: [
+          { head: "früher (1990)", en: "", color: "#7b4fb5", pic: "🎸", lines: [["Er war schlank.", "He was slim."], ["Er hatte lange Haare.", "He had long hair."], ["Er hatte keinen Bart.", "He didn't have a beard."], ["Er war Sänger.", "He was a singer."]] },
+          { head: "heute", en: "", color: "#0f7b6c", pic: "👓", lines: [["Er hat einen Bauch.", "He has a belly."], ["Er hat eine Glatze.", "He's bald."], ["Er hat einen Bart.", "He has a beard."], ["Er ist Bankkaufmann.", "He's a bank clerk."]] }
+        ] }
+      ],
+      widget: {
+        type: "combo", label: "Früher … · pick a person and a memory",
+        rows: [{ k: "ich", label: "ich" }, { k: "du", label: "du (Frage)" }, { k: "er", label: "Herr Brandt" }, { k: "wir", label: "wir" }],
+        cols: [{ k: "haare", label: "💇 lange Haare haben" }, { k: "schuecht", label: "🙈 schüchtern sein" }, { k: "zeit", label: "⏳ keine Zeit haben" }],
+        out: {
+          "ich|haare": ["Früher hatte ich lange Haare.", "I used to have long hair.", "ich <b>hatte</b>"], "ich|schuecht": ["Als Kind war ich schüchtern.", "As a child I was shy.", "ich <b>war</b>"], "ich|zeit": ["Ich hatte keine Zeit.", "I had no time."],
+          "du|haare": ["Hattest du früher lange Haare?", "Did you use to have long hair?", "du <b>hattest</b>"], "du|schuecht": ["Warst du als Kind schüchtern?", "Were you shy as a child?", "du <b>warst</b>"], "du|zeit": ["Hattest du keine Zeit?", "Didn't you have time?"],
+          "er|haare": ["Früher hatte er lange Haare.", "He used to have long hair."], "er|schuecht": ["Er war nie schüchtern.", "He was never shy."], "er|zeit": ["Er hatte keine Zeit.", "He had no time."],
+          "wir|haare": ["Damals hatten wir alle lange Haare.", "Back then we all had long hair.", "wir <b>hatten</b>"], "wir|schuecht": ["Wir waren schüchtern.", "We were shy.", "wir <b>waren</b>"], "wir|zeit": ["Wir hatten keine Zeit.", "We had no time."]
+        }
+      }
+    },
+    {
+      id: "g-ohne-ge",
+      title: "Perfekt without [[ge-]]: [[verstanden]], [[bekommen]], [[erzählt]] · and opposites with [[un-]]",
+      body: [
+        "Verbs with an <b>inseparable prefix</b> (<b>be-, ver-, er-, ent-, ge-, zer-, emp-</b>) don't add <b>ge-</b> in the Perfekt: [[besuchen]] → [[besucht]], [[erklären]] → [[erklärt]], [[verstehen]] → [[verstanden]], [[bekommen]] → [[bekommen]], [[vergessen]] → [[vergessen]], [[gefallen]] → [[gefallen]].",
+        "These prefixes are never stressed and never separate: [[ver<b>STEH</b>en]] (compare separable [[<b>AN</b>kommen]] → [[angekommen]]).",
+        "<b>un-</b> + adjective = the opposite: [[freundlich]] → [[unfreundlich]], [[pünktlich]] → [[unpünktlich]], [[geduldig]] → [[ungeduldig]], [[ordentlich]] → [[unordentlich]], [[glücklich]] → [[unglücklich]]. Not every adjective works: [[nett]] ↔ [[unfreundlich]] (not *unnett*)!"
+      ],
+      info: [
+        { type: "compare", title: "✂️ separable vs 🔒 inseparable", cols: [
+          { head: "trennbar (stressed)", en: "ge- in the middle", color: "#e8a317", pic: "✂️", lines: [["ankommen → angekommen", "arrived"], ["einkaufen → eingekauft", "shopped"], ["anrufen → angerufen", "called"]] },
+          { head: "untrennbar (not stressed)", en: "no ge-", color: "#7b4fb5", pic: "🔒", lines: [["bekommen → bekommen", "got"], ["verstehen → verstanden", "understood"], ["erzählen → erzählt", "told"], ["vergessen → vergessen", "forgotten"]] }
+        ], note: "⚠️ [[bekommen]] = to <b>get</b>, not to ‘become’ (= [[werden]])! [[Ich bekomme ein Steak.]] = I'll have a steak." },
+        { type: "merge", title: "🔄 un- + adjective = the opposite", rows: [
+          { a: "un", b: "freundlich", r: "unfreundlich", ex: "Der Kellner war unfreundlich.", en: "unfriendly" },
+          { a: "un", b: "pünktlich", r: "unpünktlich", ex: "Otto war immer unpünktlich.", en: "unpunctual" },
+          { a: "un", b: "geduldig", r: "ungeduldig", ex: "Sei nicht so ungeduldig!", en: "impatient" },
+          { a: "un", b: "ordentlich", r: "unordentlich", ex: "Mein Zimmer ist unordentlich.", en: "untidy" },
+          { a: "un", b: "glücklich", r: "unglücklich", ex: "Er war unglücklich.", en: "unhappy" }
+        ] }
+      ],
+      widget: {
+        type: "sort", label: "Partizip: with ge- or without?",
+        cols: [{ k: "ge", label: "with ge-", color: "#0f7b6c" }, { k: "no", label: "without ge-", color: "#7b4fb5" }],
+        items: [{ t: "verstanden", k: "no" }, { t: "gemacht", k: "ge" }, { t: "erzählt", k: "no" }, { t: "angerufen", k: "ge" }, { t: "bekommen", k: "no" }, { t: "geschlafen", k: "ge" }, { t: "besucht", k: "no" }, { t: "eingekauft", k: "ge" }, { t: "vergessen", k: "no" }, { t: "telefoniert", k: "no" }]
+      }
+    }
+  ],
+
+  expressions: [
+    { fn: "Personen beschreiben", fnEn: "describing people", icon: "🧑", items: [
+      ["Wie sieht er / sie aus?", "What does he / she look like?", "std", true],
+      ["Er ist groß und hat kurze Haare.", "He's tall and has short hair.", "std", true],
+      ["Sie trägt eine Brille.", "She wears glasses.", "std"],
+      ["Wie ist er / sie? — Sehr nett und lustig.", "What's he / she like? — Very nice and funny.", "std", true]
+    ] },
+    { fn: "Früher und heute", fnEn: "then and now", icon: "📸", items: [
+      ["Früher war ich … / hatte ich …", "I used to be … / have …", "std", true],
+      ["Als Kind war ich sehr schüchtern.", "As a child I was very shy.", "std"],
+      ["Das war vor zwanzig Jahren.", "That was twenty years ago.", "std"]
+    ] },
+    { fn: "Smalltalk", fnEn: "small talk", icon: "☕", items: [
+      ["Woher kennt ihr euch? / Woher kennen Sie sich?", "How do you know each other?", "std", true],
+      ["Wir waren zusammen in der Schule.", "We were at school together.", "std"],
+      ["Kennst du … ?", "Do you know …?", "du"]
+    ] },
+    { fn: "Erstaunt reagieren", fnEn: "reacting with surprise", icon: "😲", items: [
+      ["Wirklich? / Echt?", "Really?", "std", true],
+      ["Das gibt's doch nicht!", "I don't believe it!", "std", true],
+      ["Das glaube ich nicht!", "I don't believe that!", "std"],
+      ["Das stimmt.", "That's true.", "std"]
+    ] }
+  ],
+
+  sounds: {
+    intro: "Surprise has its own melody: high and long: [[Wiiirklich?!]] · [[Echt?!]] And inseparable prefixes (be-, ver-, er-) are never stressed: [[verSTEHen]], [[beKOMmen]], [[erZÄHlen]].",
+    letters: [
+      { l: "Erstaunt", name: "↗ Wirklich?!", tip: "Start high, stretch the stressed vowel: [[Wirklich?]] · [[Echt?]] · [[Das gibt's doch nicht!]]", ex: ["Wirklich?", "Echt?", "Das gibt's doch nicht!", "Das glaube ich nicht!"] },
+      { l: "be- · ver- · er-", name: "unstressed", tip: "Short and weak: [[bekommen]], [[verstanden]], [[erzählt]], [[vergessen]]. The stress is on the verb stem.", ex: ["bekommen", "verstanden", "erzählt", "vergessen"] },
+      { l: "un-", name: "UNfreundlich", tip: "un- is stressed: [[UNfreundlich]], [[UNpünktlich]], [[UNgeduldig]].", ex: ["unfreundlich", "unpünktlich", "ungeduldig", "unordentlich"] }
+    ],
+    pairs: [
+      { a: ["Er war müde.", "He was tired."], b: ["Er ist müde.", "He is tired."], note: "past / present" },
+      { a: ["ich hatte", "I had"], b: ["ich habe", "I have"], note: "" },
+      { a: ["angekommen", "arrived"], b: ["bekommen", "received"], note: "ge / no ge" },
+      { a: ["pünktlich", "punctual"], b: ["unpünktlich", "late"], note: "un-" },
+      { a: ["Wirklich.", "Really. (statement)"], b: ["Wirklich?!", "Really?! (surprised)"], note: "↘ / ↗" }
+    ]
+  },
+  classify: {
+    label: "👂 früher oder heute?", q: "Listen: is the sentence about the past (früher) or the present (heute)?",
+    options: ["📼 früher", "📱 heute"],
+    items: [{ say: "Er hatte lange Haare.", a: 0 }, { say: "Er hat lange Haare.", a: 1 }, { say: "Wir waren in der gleichen Klasse.", a: 0 }, { say: "Sie ist sehr fleißig.", a: 1 }, { say: "Ich war als Kind schüchtern.", a: 0 }, { say: "Hast du einen Bart?", a: 1 }, { say: "Hattet ihr einen Hund?", a: 0 }, { say: "Wo warst du?", a: 0 }]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Herr Brandt hatte 1990 einen Bart.", ok: false, explain: "« … und hatte keinen Bart! »" },
+    { type: "mcq", tag: "Dialog 1", q: "Was war Herr Brandt früher?", options: ["Sänger in einer Rockband", "Lehrer", "Koch"], answer: 0 },
+    { type: "mcq", tag: "Dialog 2", q: "Wie sieht Felix aus?", options: ["groß, dünn, rote Haare, Bart", "klein, blond, Brille", "groß, dick, lange Haare"], answer: 0 },
+    { type: "tf", tag: "Dialog 2", s: "Felix ist ein bisschen schüchtern.", ok: true },
+    { type: "tf", tag: "Dialog 3", s: "Emres erste Lehrerin war sehr streng.", ok: true },
+    { type: "mcq", tag: "Dialog 4", q: "Welche Note hat Tomás bekommen?", options: ["eine Zwei", "eine Vier", "eine Eins"], answer: 0 },
+    { type: "tf", tag: "Dialog 5", s: "Frau Lorenz war früher sehr ordentlich.", ok: false, explain: "« Damals war Sabine total unordentlich. »" },
+    { type: "fill", tag: "war / hatte", sentence: "Früher ___ ich lange Haare.", options: ["hatte", "hatten", "war"], answer: 0 },
+    { type: "fill", tag: "war / hatte", sentence: "Wo ___ du gestern?", options: ["warst", "war", "wart"], answer: 0 },
+    { type: "fill", tag: "war / hatte", sentence: "Wir ___ keinen Fernseher.", options: ["hatten", "hattet", "waren"], answer: 0 },
+    { type: "fill", tag: "war / hatte", sentence: "___ ihr zusammen in der Schule?", options: ["Wart", "Waren", "Warst"], answer: 0 },
+    { type: "fill", tag: "Aussehen", sentence: "Sie ___ eine Brille.", options: ["trägt", "tragt", "hat an"], answer: 0 },
+    { type: "fill", tag: "Partizip", sentence: "Hast du die Grammatik ___?", options: ["verstanden", "geverstanden", "verstehen"], answer: 0 },
+    { type: "fill", tag: "Partizip", sentence: "Er hat uns eine Geschichte ___.", options: ["erzählt", "geerzählt", "erzählen"], answer: 0 },
+    { type: "fill", tag: "Partizip", sentence: "Ich habe einen Brief ___.", options: ["bekommen", "gebekommen", "bekommt"], answer: 0 },
+    { type: "fill", tag: "un-", sentence: "Er kommt immer zu spät. Er ist ___.", options: ["unpünktlich", "unruhig", "unnett"], answer: 0 },
+    { type: "type", tag: "un-", q: "The opposite of geduldig?", answers: ["ungeduldig"] },
+    { type: "type", tag: "war / hatte", q: "Präteritum: Ich bin müde. → Ich ___ müde.", answers: ["war", "Ich war müde."] },
+    { type: "reply", tag: "Reagieren", prompt: "Früher war ich Profi-Fußballspieler!", options: ["Echt? Das gibt's doch nicht!", "Gute Besserung!", "Schon gut."], answer: 0 },
+    { type: "reply", tag: "Beschreiben", prompt: "Wie sieht deine Schwester aus?", options: ["Sie ist klein und hat lockige Haare.", "Sie ist sehr nett.", "Sie sieht fern."], answer: 0 },
+    { type: "reply", tag: "Smalltalk", prompt: "Woher kennt ihr euch?", options: ["Wir waren zusammen im Sprachkurs.", "Wir kennen uns.", "Aus Leipzig kommen."], answer: 0 },
+    { type: "order", tag: "Bilden Sie den Satz", en: "As a child I was very quiet.", words: ["Als", "Kind", "war", "ich", "sehr", "ruhig."] },
+    { type: "order", tag: "Bilden Sie den Satz", en: "He has short hair and wears glasses.", words: ["Er", "hat", "kurze", "Haare", "und", "trägt", "eine", "Brille."] },
+    { type: "mcq", tag: "Wortschatz", q: "Das Gegenteil von « fleißig » ist …", options: ["faul", "streng", "ruhig"], answer: 0 },
+    { type: "mcq", tag: "Wortschatz", q: "« bekommen » means …", options: ["to get", "to become", "to come"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What does the woman look like?", say: "Meine Freundin ist ziemlich klein und schlank. Sie hat lange, schwarze Haare und trägt keine Brille.", options: ["small, slim, long black hair, no glasses", "tall, long black hair, glasses", "small, short blond hair"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What was the man like as a child?", say: "Als Kind war ich sehr laut und frech, aber heute bin ich ganz ruhig.", options: ["loud and cheeky", "quiet and shy", "lazy"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "👀 Wie sieht er aus?", brief: "You're meeting a friend's brother at the airport. Phone your friend and ask what he looks like.", memo: ["Wie sieht er aus?", "Hat er …?", "Trägt er …?"], partner: "f1", you: "m3",
+      turns: [
+        { them: "Hallo! Bist du schon am Flughafen?", themEn: "Hi! Are you at the airport yet?", hint: "Yes. Ask what her brother looks like.", you: "Ja. Wie sieht dein Bruder aus?", youEn: "Yes. What does your brother look like?" },
+        { them: "Er ist groß und hat kurze, blonde Haare.", themEn: "He's tall and has short blond hair.", hint: "Ask if he wears glasses.", you: "Trägt er eine Brille?", youEn: "Does he wear glasses?" },
+        { them: "Nein, aber er hat einen Bart.", themEn: "No, but he has a beard.", hint: "You think you see him: with a red jacket?", you: "Ah, ich glaube, ich sehe ihn! Mit einer roten Jacke?", youEn: "Ah, I think I can see him! With a red jacket?" }
+      ] },
+    { title: "📸 Alte Fotos", brief: "A friend shows you an old photo of himself. React with surprise and ask questions.", memo: ["Wirklich? / Echt?", "Das gibt's doch nicht!", "Warst du …? / Hattest du …?"], partner: "m2", you: "f2",
+      turns: [
+        { them: "Schau mal, das bin ich mit sechzehn!", themEn: "Look, that's me at sixteen!", hint: "React with surprise.", you: "Echt? Das gibt's doch nicht!", youEn: "Really? I don't believe it!" },
+        { them: "Ja, damals hatte ich grüne Haare!", themEn: "Yes, back then I had green hair!", hint: "Ask if he was in a band.", you: "Warst du in einer Band?", youEn: "Were you in a band?" },
+        { them: "Ja, ich war Schlagzeuger. Aber ich war ganz schlecht!", themEn: "Yes, I was the drummer. But I was really bad!", hint: "Say you don't believe that.", you: "Das glaube ich nicht!", youEn: "I don't believe that!" }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Früher und heute", intro: "Make a ‘then and now’ poster about yourself or a famous person from D-A-CH.",
+      steps: [["Vorbereitung", ["Find (or draw) a photo from then and one from now.", "Note appearance, character, job, hobbies then and now."]], ["Durchführung", ["Write 4 sentences with [[war]] / [[hatte]] and 4 in the present: [[Früher hatte ich …, heute habe ich …]]", "Use at least two un-adjectives."]], ["Präsentation", ["Show only the ‘then’ photo. The class guesses who it is.", "The others react: [[Echt? Das gibt's doch nicht!]]"]]],
+      phrases: ["Früher war ich …", "Damals hatte ich …", "Heute bin ich …", "Als Kind wollte ich …"],
+      model: { type: "compare", title: "📸 Yuki · then and now · tap a line", cols: [
+        { head: "Yuki mit 10", color: "#7b4fb5", pic: "👧", lines: [["Ich war sehr schüchtern.", "I was very shy."], ["Ich hatte kurze Haare und eine Brille.", "I had short hair and glasses."], ["Ich wollte Pianistin werden.", "I wanted to be a pianist."]] },
+        { head: "Yuki heute", color: "#0f7b6c", pic: "👩", lines: [["Ich bin offen und lustig.", "I'm open and funny."], ["Ich habe lange Haare und keine Brille.", "I have long hair and no glasses."], ["Ich studiere Architektur.", "I study architecture."]] }
+      ] } }
+  ],
+  pruefung: {
+    skill: "Hören, Teil 1", title: "Goethe A1 listening part 1: short everyday conversations",
+    about: "In <b>Hören Teil 1</b> you hear six short conversations <b>twice</b> and choose a, b or c. Sometimes the answer is a <b>description</b> (which person?), a number, a time or a place.",
+    tips: ["Read the question and options before listening.", "Often all three options are mentioned: listen for the final, correct one ([[nicht …, sondern …]], [[Nein, …]]).", "In the second listening, check your answer."],
+    docs: [{ type: "card", style: "board", caption: "🎧 Read the transcripts (in the exam you only hear them)", title: "GESPRÄCHE", sub: "Welche Person?", rows: [["1", "— Ist das deine Schwester, die mit den langen Haaren? — Nein, meine Schwester hat kurze Haare und trägt eine Brille."], ["2", "— War der Film gut? — Na ja, er war ziemlich langweilig."], ["3", "— Wie war deine Lehrerin? — Sehr streng, aber gerecht."], ["4", "— Hattest du früher einen Hund? — Nein, eine Katze."]] }],
+    items: [
+      { type: "mcq", q: "1 · Die Schwester hat …", options: ["kurze Haare und eine Brille", "lange Haare", "lange Haare und eine Brille"], answer: 0 },
+      { type: "mcq", q: "2 · Der Film war …", options: ["langweilig", "super", "lustig"], answer: 0 },
+      { type: "mcq", q: "3 · Die Lehrerin war …", options: ["streng", "faul", "lustig"], answer: 0 },
+      { type: "mcq", q: "4 · Früher hatte die Person …", options: ["eine Katze", "einen Hund", "keine Tiere"], answer: 0 }
+    ]
+  },
+  spiel: {
+    title: "Gegenteile · find the opposite",
+    intro: "Choose the opposite.",
+    items: [
+      { type: "mcq", q: "freundlich ↔", options: ["unfreundlich", "unfreund", "nicht freundlicher"], answer: 0 },
+      { type: "mcq", q: "groß ↔", options: ["klein", "dick", "jung"], answer: 0 },
+      { type: "mcq", q: "fleißig ↔", options: ["faul", "streng", "ungeduldig"], answer: 0 },
+      { type: "mcq", q: "lange Haare ↔", options: ["kurze Haare", "keine Brille", "lockige Haare"], answer: 0 },
+      { type: "mcq", q: "ordentlich ↔", options: ["unordentlich", "unpünktlich", "ruhig"], answer: 0 },
+      { type: "mcq", q: "alt ↔", options: ["jung", "neu", "klein"], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "bars", title: "📊 What do people find most important in a friend? (example class survey)", unit: "", items: [
+      { fr: "ehrlich", en: "honest", v: 15, pic: "🤝" }, { fr: "lustig", en: "funny", v: 12, pic: "😂" }, { fr: "zuverlässig", en: "reliable", v: 11, pic: "🔒" },
+      { fr: "geduldig", en: "patient", v: 7, pic: "🧘" }, { fr: "pünktlich", en: "punctual", v: 6, pic: "⏱️" }, { fr: "gut aussehend", en: "good-looking", v: 2, pic: "😎" }
+    ], source: "Invented class survey, 16 students, several answers possible.", note: "Your turn: [[Für mich ist … am wichtigsten.]]" }
+  ],
+  culture: [
+    { icon: "🎓", kind: "Landeskunde", t: "Noten von 1 bis 6", d: "German schools grade from <b>1 (sehr gut)</b> to <b>6 (ungenügend)</b>: so a <b>Zwei</b> is good! Austria uses 1–5. Switzerland is the other way round: <b>6</b> is the best mark!" },
+    { icon: "🫂", kind: "Landeskunde", t: "Klassentreffen", d: "School reunions (<b>Klassentreffen</b>) are popular, often 10, 20 or 25 years after the <b>Abitur</b>. A favourite topic: [[Weißt du noch …?]] (Do you remember …?) and [[Du hast dich gar nicht verändert!]] (You haven't changed at all!)." },
+    { icon: "🗣️", kind: "Übrigens", t: "Komplimente zum Aussehen", d: "In German-speaking countries, comments on someone's body or weight ([[Du bist dick geworden!]]) are considered impolite, even among friends. Compliments on clothes or a haircut are fine: [[Die Frisur steht dir super!]]" },
+    { icon: "🇦🇹", kind: "D-A-CH", t: "Smalltalk über das Wetter", d: "When small talk gets difficult, the weather, holidays and (in Austria) food are always safe topics. Politics and money are usually avoided with people you don't know well." },
+    { icon: "🙃", kind: "Klischee?", t: "« Germans have no sense of humour. »", d: "Not true! German humour is often dry, ironic and wordplay-based. Comedy, cabaret (<b>Kabarett</b>, especially in Austria) and carnival speeches are hugely popular." }
+  ],
+  tips: [
+    { icon: "🕰️", t: "war / hatte, not Perfekt", d: "For sein and haben in the past, use [[war]] and [[hatte]]: they're shorter and more natural." },
+    { icon: "🔒", t: "be-, ver-, er-: no ge-", d: "[[verstanden]], [[bekommen]], [[erzählt]], [[besucht]], [[vergessen]]." },
+    { icon: "⚠️", t: "bekommen ≠ become", d: "[[bekommen]] = to get. ‘Become’ = [[werden]]." }
+  ],
+  mistakes: [
+    ["Ich bin gewesen müde.", "Ich war müde.", "use war"],
+    ["Er hatten lange Haare.", "Er hatte lange Haare.", "er hatte"],
+    ["Du warest in Berlin?", "Warst du in Berlin?", "du warst"],
+    ["Ich habe es geverstanden.", "Ich habe es verstanden.", "ver-: no ge-"],
+    ["Ich habe einen Brief gebekommen.", "Ich habe einen Brief bekommen.", "be-: no ge-"],
+    ["Ich will Lehrer bekommen.", "Ich will Lehrer werden.", "become = werden"],
+    ["Sie hat eine Brillen.", "Sie trägt eine Brille.", "eine Brille (singular)"],
+    ["Er ist unnett.", "Er ist unfreundlich.", "not every adjective takes un-"]
+  ]
+});
+</script><script>// Lektion 20 · Räum bitte dein Zimmer auf! (Menschen A1, Modul 7, book pp. 111–114: Im Haushalt)
+// Topic: housework · requests and instructions at home · a diary entry · an e-mail
+// Grammar: the imperative with du and ihr · personal pronouns in the Akkusativ (mich, dich, ihn …)
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l20", rubrique: 7, num: 20,
+  title: "Please tidy your room!",
+  titleFr: "Räum bitte dein Zimmer auf!",
+  pages: "Book pp. 111–114 · Im Haushalt",
+  opener: { fr: "Selin, räum bitte dein Zimmer auf! — Ja, Mama, gleich! — Nicht gleich, sofort!", en: "Selin, please tidy your room! — Yes, Mum, in a minute! — Not in a minute, right now!" },
+  hero: { scene: "appartement", people: { "Frau Kaya": "f5", "Selin": "k2" } },
+  situations: [
+    ["🧹", "Hausarbeit", "housework: [[aufräumen]], [[putzen]], [[staubsaugen]], [[spülen]], [[Wäsche waschen]], [[den Müll rausbringen]]"],
+    ["🙏", "Bitten", "requests: [[Kannst du bitte …?]] · [[Hilf mir bitte!]] · [[Würdest du …?]]"],
+    ["👆", "Aufforderungen", "instructions: [[Komm sofort runter!]] · [[Macht bitte das Fenster zu!]]"],
+    ["📋", "Der Putzplan", "the cleaning rota in a shared flat"],
+    ["🧩", "Pronomen", "[[Ich rufe dich an.]] · [[Kannst du ihn bitte holen?]] · [[Ich mache es gleich.]]"]
+  ],
+  goals: [
+    "Name household chores: [[Wäsche waschen]], [[bügeln]], [[kochen]], [[einkaufen]], [[den Tisch decken]], [[die Blumen gießen]]…",
+    "Ask, tell and remind people at home: [[Räum bitte auf!]] · [[Vergiss den Müll nicht!]]",
+    "Form the imperative for [[du]] ([[Komm!]], [[Hilf mir!]], [[Räum auf!]]) and [[ihr]] ([[Kommt!]], [[Helft mir!]], [[Räumt auf!]])",
+    "Make requests polite or urgent with [[bitte]], [[mal]], [[doch]], [[sofort]], [[endlich]]",
+    "Use the Akkusativ pronouns [[mich]], [[dich]], [[ihn]], [[sie]], [[es]], [[uns]], [[euch]], [[sie]], [[Sie]] to avoid repeating nouns",
+    "Read a diary entry and write a short e-mail about chores"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "requests and instructions · reacting · agreeing on chores"],
+    ["🧩", "Grammatik", "Imperativ (du / ihr) · Personalpronomen im Akkusativ"],
+    ["🗂️", "Wortschatz", "housework · household objects"],
+    ["🔊", "Aussprache", "friendly vs strict requests · the -t of ihr-imperatives"],
+    ["⭐", "The phrase to learn first", "[[Kannst du mir bitte helfen? — Klar, mache ich!]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "Tidy your room!", titleFr: "Bei Familie Kaya · Räum bitte auf!",
+      note: "Saturday morning at Frau Kaya's. Listen to the du-imperative: [[Räum auf!]] · [[Komm!]] · [[Mach … aus!]]",
+      scene: "appartement", people: { "Frau Kaya": "f5", "Selin": "k2" },
+      lines: [
+        ["Frau Kaya", "Selin! Oma kommt heute Nachmittag. Räum bitte dein Zimmer auf!", "Selin! Grandma's coming this afternoon. Please tidy your room!"],
+        ["Selin", "Ja, gleich. Ich spiele gerade.", "Yes, in a minute. I'm playing right now."],
+        ["Frau Kaya", "Nicht gleich, sofort! Und mach bitte den Computer aus.", "Not in a minute, right now! And please switch the computer off."],
+        ["Selin", "Ach Mama! Muss ich auch staubsaugen?", "Oh Mum! Do I have to hoover too?"],
+        ["Frau Kaya", "Nein, das mache ich. Aber bring bitte den Müll raus und gieß die Blumen.", "No, I'll do that. But please take the rubbish out and water the flowers."],
+        ["Selin", "Okay, okay. Und dann darf ich wieder spielen?", "OK, OK. And then can I play again?"],
+        ["Frau Kaya", "Dann hilf mir in der Küche. Wir backen zusammen einen Kuchen für Oma!", "Then help me in the kitchen. We're baking a cake for Grandma together!"]
+      ],
+      glossary: [["aufräumen", "to tidy up"], ["gleich ↔ sofort", "in a minute ↔ right now"], ["ausmachen", "to switch off"], ["staubsaugen", "to hoover"], ["den Müll rausbringen", "to take the rubbish out"], ["die Blumen gießen", "to water the flowers"]]
+    },
+    {
+      id: "d2", n: 2, title: "The cleaning rota", titleFr: "In der WG · Der Putzplan",
+      note: "Tomás's flatmates have a meeting about the kitchen. Listen to the ihr-imperative: [[Macht …!]] · [[Spült …!]] · [[Vergesst … nicht!]]",
+      scene: "appartement", people: { "Tomás": "m1", "Jana": "f3", "Paul": "m5" },
+      lines: [
+        ["Jana", "Leute, so geht das nicht! Die Küche ist total schmutzig. Wer war diese Woche dran?", "Guys, this can't go on! The kitchen is totally dirty. Whose turn was it this week?"],
+        ["Paul", "Tomás und ich. Aber Tomás war krank.", "Tomás and me. But Tomás was ill."],
+        ["Jana", "Dann macht es jetzt bitte zusammen! Spült das Geschirr und putzt den Herd.", "Then please do it together now! Wash the dishes and clean the cooker."],
+        ["Tomás", "Okay, okay. Und wer bringt den Müll raus? Ich bringe ihn nicht schon wieder raus!", "OK, OK. And who's taking the rubbish out? I'm not taking it out again!"],
+        ["Jana", "Den bringe ich raus. Aber vergesst bitte den Putzplan nicht! Er hängt am Kühlschrank.", "I'll take it out. But please don't forget the cleaning rota! It's on the fridge."],
+        ["Paul", "Ja, wir lesen ihn jeden Tag. Versprochen!", "Yes, we'll read it every day. Promise!"]
+      ],
+      glossary: [["Wer ist dran?", "Whose turn is it?"], ["schmutzig ↔ sauber", "dirty ↔ clean"], ["das Geschirr spülen", "to do the washing-up"], ["putzen", "to clean"], ["der Putzplan", "the cleaning rota"], ["Versprochen!", "Promise!"]]
+    },
+    {
+      id: "d3", n: 3, title: "Can you help me?", titleFr: "Bei Amaka · Kannst du mir mal helfen?",
+      note: "Amaka is preparing her housewarming party. Listen to polite requests and to Akkusativ pronouns: [[ihn]], [[sie]], [[es]].",
+      scene: "appartement", people: { "Amaka": "f4", "Malte": "m2" },
+      lines: [
+        ["Amaka", "Malte, kannst du mir mal helfen? Der Tisch ist so schwer.", "Malte, can you give me a hand? The table's so heavy."],
+        ["Malte", "Klar. Wohin soll ich ihn stellen?", "Sure. Where shall I put it?"],
+        ["Amaka", "Stell ihn bitte ans Fenster. Und die Lampe? Kannst du sie anmachen? Sie funktioniert nicht.", "Please put it by the window. And the lamp? Can you switch it on? It's not working."],
+        ["Malte", "Hm … Ah, der Stecker! So, jetzt geht sie.", "Hm … Ah, the plug! There, now it works."],
+        ["Amaka", "Super, danke! Und das Geschirr? Hast du es schon gespült?", "Great, thanks! And the dishes? Have you washed them yet?"],
+        ["Malte", "Noch nicht. Ich mache es gleich. Aber zuerst brauche ich einen Kaffee!", "Not yet. I'll do it in a minute. But first I need a coffee!"]
+      ],
+      glossary: [["Kannst du mir mal helfen?", "Can you give me a hand?"], ["stellen", "to put (upright)"], ["anmachen ↔ ausmachen", "to switch on ↔ off"], ["der Stecker", "the plug"], ["das Geschirr", "the dishes"], ["noch nicht", "not yet"]]
+    },
+    {
+      id: "d4", n: 4, title: "Selin's diary", titleFr: "Selins Tagebuch · Immer muss ich helfen!",
+      note: "Selin reads her diary entry to Yuki. Listen to the Perfekt and to [[mich]] / [[mir]].",
+      scene: "jardin", people: { "Selin": "k2", "Yuki": "f2" },
+      lines: [
+        ["Selin", "Soll ich dir mein Tagebuch vorlesen? ‚Liebes Tagebuch, heute war ein schrecklicher Tag.'", "Shall I read you my diary? ‘Dear diary, today was a terrible day.’"],
+        ["Yuki", "Oh nein! Warum denn?", "Oh no! Why?"],
+        ["Selin", "‚Mama hat mich um acht geweckt. Am Samstag! Dann musste ich mein Zimmer aufräumen, die Blumen gießen und den Müll rausbringen.'", "‘Mum woke me at eight. On a Saturday! Then I had to tidy my room, water the flowers and take the rubbish out.’"],
+        ["Yuki", "Das klingt nach viel Arbeit.", "That sounds like a lot of work."],
+        ["Selin", "‚Aber dann haben wir einen Kuchen gebacken, und Oma hat mich gelobt. Sie hat gesagt: Selin, du bist super! Der Tag war doch ganz okay.'", "‘But then we baked a cake, and Grandma praised me. She said: Selin, you're great! The day was quite OK after all.’"],
+        ["Yuki", "Siehst du? Ende gut, alles gut!", "You see? All's well that ends well!"]
+      ],
+      glossary: [["das Tagebuch", "the diary"], ["vorlesen", "to read aloud"], ["schrecklich", "terrible"], ["wecken", "to wake (someone)"], ["loben", "to praise"], ["Ende gut, alles gut!", "All's well that ends well!"]]
+    },
+    {
+      id: "d5", n: 5, title: "Who's doing what?", titleFr: "Bei Lisa · Wer macht was?",
+      note: "Lisa and her boyfriend Ben share the housework. Listen to suggestions and to [[ihn]] / [[sie]] / [[es]] referring to things.",
+      scene: "appartement", people: { "Lisa": "f1", "Ben": "m7" },
+      lines: [
+        ["Ben", "Was machen wir heute? Die Wohnung ist ein Chaos.", "What are we doing today? The flat is chaos."],
+        ["Lisa", "Lass uns die Arbeit teilen. Ich putze das Bad und du saugst Staub. Okay?", "Let's split the work. I'll clean the bathroom and you hoover. OK?"],
+        ["Ben", "Einverstanden. Und die Wäsche? Wer wäscht sie?", "Agreed. And the laundry? Who's washing it?"],
+        ["Lisa", "Die Wäsche wasche ich. Aber du bügelst die Hemden. Ich bügle sie nicht!", "I'll do the washing. But you're ironing the shirts. I'm not ironing them!"],
+        ["Ben", "Na gut. Und das Abendessen? Kochst du es?", "All right. And dinner? Are you cooking it?"],
+        ["Lisa", "Nein, heute kochst du! Ich habe es gestern gekocht.", "No, today you cook! I cooked it yesterday."]
+      ],
+      glossary: [["Lass uns …", "Let's …"], ["teilen", "to share, split"], ["Einverstanden.", "Agreed."], ["die Wäsche waschen", "to do the laundry"], ["bügeln", "to iron"], ["das Hemd", "the shirt"]]
+    }
+  ],
+
+  vocab: [
+    { t: "der Haushalt", pl: "die Haushalte", g: "m", en: "the household, housework", pic: "🏠", cat: "Hausarbeit" },
+    { t: "aufräumen", en: "to tidy up", pic: "🧸", cat: "Hausarbeit" },
+    { t: "putzen", en: "to clean", pic: "🧽", cat: "Hausarbeit" },
+    { t: "staubsaugen", en: "to hoover, vacuum", pic: "🌀", cat: "Hausarbeit", note: "[[ich sauge Staub]] or [[ich staubsauge]]" },
+    { t: "spülen", en: "to wash up", pic: "🍽️", cat: "Hausarbeit", note: "also [[abwaschen]]" },
+    { t: "Wäsche waschen", en: "to do the laundry", pic: "🧺", cat: "Hausarbeit", note: "[[du wäschst]], [[er wäscht]]" },
+    { t: "bügeln", en: "to iron", pic: "👔", cat: "Hausarbeit" },
+    { t: "den Tisch decken", en: "to set the table", pic: "🍴", cat: "Hausarbeit" },
+    { t: "den Müll rausbringen", en: "to take the rubbish out", pic: "🗑️", cat: "Hausarbeit" },
+    { t: "die Blumen gießen", en: "to water the flowers", pic: "🌻", cat: "Hausarbeit" },
+    { t: "backen", en: "to bake", pic: "🎂", cat: "Hausarbeit" },
+    { t: "wecken", en: "to wake (someone) up", pic: "⏰", cat: "Hausarbeit" },
+    { t: "das Geschirr", g: "n", en: "the dishes, crockery", pic: "🥣", cat: "Im Haushalt" },
+    { t: "die Wäsche", g: "f", en: "the laundry", pic: "👕", cat: "Im Haushalt" },
+    { t: "der Müll", g: "m", en: "the rubbish", pic: "🗑️", cat: "Im Haushalt" },
+    { t: "die Waschmaschine", pl: "die Waschmaschinen", g: "f", en: "the washing machine", pic: "🫧", cat: "Im Haushalt" },
+    { t: "der Staubsauger", pl: "die Staubsauger", g: "m", en: "the vacuum cleaner", pic: "🧹", cat: "Im Haushalt" },
+    { t: "der Kühlschrank", pl: "die Kühlschränke", g: "m", en: "the fridge", pic: "🧊", cat: "Im Haushalt" },
+    { t: "der Herd", pl: "die Herde", g: "m", en: "the cooker", pic: "🍳", cat: "Im Haushalt" },
+    { t: "die Spülmaschine", pl: "die Spülmaschinen", g: "f", en: "the dishwasher", pic: "🚿", cat: "Im Haushalt" },
+    { t: "das Bügeleisen", pl: "die Bügeleisen", g: "n", en: "the iron", pic: "🔥", cat: "Im Haushalt" },
+    { t: "die Blume", pl: "die Blumen", g: "f", en: "the flower", pic: "🌷", cat: "Im Haushalt" },
+    { t: "das Hemd", pl: "die Hemden", g: "n", en: "the shirt", pic: "👔", cat: "Im Haushalt" },
+    { t: "der Putzplan", pl: "die Putzpläne", g: "m", en: "the cleaning rota", pic: "📋", cat: "Im Haushalt" },
+    { t: "das Tagebuch", pl: "die Tagebücher", g: "n", en: "the diary", pic: "📔", cat: "Im Haushalt" },
+    { t: "anmachen", en: "to switch on", pic: "💡", cat: "Verben", note: "↔ [[ausmachen]]" },
+    { t: "ausmachen", en: "to switch off", pic: "🔌", cat: "Verben" },
+    { t: "stellen", en: "to put (upright)", pic: "📥", cat: "Verben" },
+    { t: "vergessen", en: "to forget", pic: "🤦", cat: "Verben", note: "[[Vergiss das nicht!]] (e → i)" },
+    { t: "loben", en: "to praise", pic: "👏", cat: "Verben" },
+    { t: "teilen", en: "to share, split", pic: "➗", cat: "Verben" },
+    { t: "sofort", en: "immediately, right now", pic: "⚡", cat: "Wörter" },
+    { t: "gleich", en: "in a minute", pic: "⏲️", cat: "Wörter" },
+    { t: "endlich", en: "finally, at last", pic: "😤", cat: "Wörter" },
+    { t: "schmutzig", en: "dirty", pic: "🦠", cat: "Wörter" },
+    { t: "Einverstanden.", en: "Agreed. OK.", pic: "🤝", cat: "Wörter" }
+  ],
+
+  grammar: [
+    {
+      id: "g-imp-du-ihr",
+      title: "The imperative with [[du]] and [[ihr]]: [[Räum auf!]] · [[Räumt auf!]]",
+      body: [
+        "<b>du</b>: take the du-form and drop <b>-st</b> (and the [[du]]): [[du kommst]] → [[Komm!]] · [[du machst]] → [[Mach!]] · [[du räumst auf]] → [[Räum auf!]] Verbs with e → i keep the i: [[du hilfst]] → [[Hilf!]] · [[du isst]] → [[Iss!]] · [[du nimmst]] → [[Nimm!]] · [[du vergisst]] → [[Vergiss!]] But a → ä loses the umlaut: [[du fährst]] → [[Fahr!]] · [[du schläfst]] → [[Schlaf!]]",
+        "<b>ihr</b>: simply the ihr-form without [[ihr]]: [[ihr kommt]] → [[Kommt!]] · [[ihr helft]] → [[Helft!]] · [[ihr räumt auf]] → [[Räumt auf!]]",
+        "<b>Sie</b> (L18): [[Kommen Sie!]] And [[sein]]: [[Sei leise!]] · [[Seid leise!]] · [[Seien Sie leise!]]. Separable verbs: prefix at the end in all three: [[Mach das Licht aus!]]"
+      ],
+      info: [
+        { type: "compare", title: "👆 Three imperatives · du · ihr · Sie", cols: [
+          { head: "du", en: "drop -st", color: "#e8a317", pic: "👦", lines: [["Komm!", "Come!"], ["Räum auf!", "Tidy up!"], ["Hilf mir!", "Help me!"], ["Fahr langsam!", "Drive slowly!"], ["Sei leise!", "Be quiet!"]] },
+          { head: "ihr", en: "ihr-form", color: "#2f9c8a", pic: "👫", lines: [["Kommt!", "Come!"], ["Räumt auf!", "Tidy up!"], ["Helft mir!", "Help me!"], ["Fahrt langsam!", "Drive slowly!"], ["Seid leise!", "Be quiet!"]] },
+          { head: "Sie", en: "verb + Sie", color: "#2f6db5", pic: "🧑‍💼", lines: [["Kommen Sie!", "Come!"], ["Räumen Sie auf!", "Tidy up!"], ["Helfen Sie mir!", "Help me!"], ["Fahren Sie langsam!", "Drive slowly!"], ["Seien Sie leise!", "Be quiet!"]] }
+        ] },
+        { type: "merge", title: "✂️ du-imperative: du-form − st", rows: [
+          { a: "du machst", b: "− st", r: "Mach!", ex: "Mach bitte das Fenster zu!", en: "close the window" },
+          { a: "du räumst auf", b: "− st", r: "Räum auf!", ex: "Räum dein Zimmer auf!", en: "tidy your room" },
+          { a: "du hilfst", b: "− st", r: "Hilf!", ex: "Hilf mir bitte!", en: "help me (e → i stays)" },
+          { a: "du isst", b: "− st", r: "Iss!", ex: "Iss dein Gemüse!", en: "eat your vegetables" },
+          { a: "du fährst", b: "− st, ä → a", r: "Fahr!", ex: "Fahr nicht so schnell!", en: "don't drive so fast" }
+        ], note: "Verbs in -t / -d often keep an -e: [[Warte!]] · [[Arbeite nicht so viel!]]" }
+      ],
+      widget: {
+        type: "combo", label: "Give instructions · pick who and what",
+        rows: [{ k: "du", label: "👦 du" }, { k: "ihr", label: "👫 ihr" }, { k: "sie", label: "🧑‍💼 Sie" }],
+        cols: [{ k: "auf", label: "🧸 aufräumen" }, { k: "helfen", label: "🤝 mir helfen" }, { k: "muell", label: "🗑️ den Müll rausbringen" }, { k: "vergessen", label: "🤦 nicht vergessen" }],
+        out: {
+          "du|auf": ["Räum bitte auf!", "Please tidy up!", "du räumst auf → <b>Räum … auf!</b>"], "du|helfen": ["Hilf mir bitte!", "Please help me!", "e → i stays: <b>Hilf!</b>"], "du|muell": ["Bring bitte den Müll raus!", "Please take the rubbish out!"], "du|vergessen": ["Vergiss das nicht!", "Don't forget that!", "<b>Vergiss!</b>"],
+          "ihr|auf": ["Räumt bitte auf!", "Please tidy up!", "ihr räumt auf → <b>Räumt … auf!</b>"], "ihr|helfen": ["Helft mir bitte!", "Please help me!"], "ihr|muell": ["Bringt bitte den Müll raus!", "Please take the rubbish out!"], "ihr|vergessen": ["Vergesst das nicht!", "Don't forget that!"],
+          "sie|auf": ["Räumen Sie bitte auf!", "Please tidy up!"], "sie|helfen": ["Helfen Sie mir bitte!", "Please help me!"], "sie|muell": ["Bringen Sie bitte den Müll raus!", "Please take the rubbish out!"], "sie|vergessen": ["Vergessen Sie das nicht!", "Don't forget that!"]
+        }
+      }
+    },
+    {
+      id: "g-bitten",
+      title: "Polite or urgent? [[bitte]], [[mal]], [[doch]] · [[sofort]], [[endlich]]",
+      body: [
+        "The imperative can sound rude. Soften it: [[bitte]] (please), [[mal]] (just), [[doch]] (why don't you): [[Mach bitte mal das Fenster zu.]] · [[Komm doch mit!]]",
+        "Even more polite: a question: [[Kannst du bitte das Fenster zumachen?]] · [[Könntest du mir helfen?]] · [[Würdest du bitte …?]]",
+        "Make it urgent or impatient: [[sofort]] (right now), [[endlich]] (at last!), [[jetzt]]: [[Räum jetzt endlich dein Zimmer auf!]] React: [[Ja, gleich!]] · [[Mache ich!]] · [[Klar, kein Problem.]] · [[Okay, okay!]]"
+      ],
+      info: [
+        { type: "scale", title: "🌡️ From very polite to very strict", colors: ["#1f8a4c", "#d0263d"], items: [
+          { v: 4, fr: "Könntest du bitte aufräumen?", en: "Could you tidy up, please?", pic: "😇" }, { v: 26, fr: "Kannst du bitte aufräumen?", en: "Can you tidy up, please?", pic: "🙂" },
+          { v: 50, fr: "Räum bitte mal auf!", en: "Just tidy up, please!", pic: "😐" }, { v: 74, fr: "Räum sofort auf!", en: "Tidy up right now!", pic: "😠" }, { v: 96, fr: "Räum jetzt endlich auf!", en: "Tidy up now, for heaven's sake!", pic: "🤬" }
+        ], ends: ["höflich", "streng"] },
+        { type: "flow", title: "🗺️ Conversation map · asking a flatmate", lanes: ["Jana", "Tomás"], av: ["f3", "m1"], steps: [
+          { s: 0, fr: "Tomás, kannst du bitte den Müll rausbringen?", en: "Tomás, can you take the rubbish out, please?" },
+          { s: 1, fr: "Ja, gleich.", en: "Yes, in a minute.", alt: ["Klar, mache ich!", "Kann das Paul machen?"] },
+          { s: 0, fr: "Nicht gleich. Bring ihn bitte jetzt raus. Er stinkt!", en: "Not in a minute. Please take it out now. It stinks!" },
+          { s: 1, fr: "Okay, okay. Ich mache es sofort.", en: "OK, OK. I'll do it right now." },
+          { s: 0, fr: "Danke! Das ist lieb.", en: "Thanks! That's sweet of you." }
+        ] }
+      ],
+      widget: {
+        type: "sort", label: "Polite or strict?",
+        cols: [{ k: "p", label: "😇 höflich", color: "#1f8a4c" }, { k: "s", label: "😠 streng", color: "#d0263d" }],
+        items: [{ t: "Könntest du mir bitte helfen?", k: "p" }, { t: "Komm sofort runter!", k: "s" }, { t: "Mach doch bitte mal das Licht an.", k: "p" }, { t: "Räum jetzt endlich auf!", k: "s" }, { t: "Kannst du bitte spülen?", k: "p" }, { t: "Sei sofort leise!", k: "s" }]
+      }
+    },
+    {
+      id: "g-akk-pron",
+      title: "Akkusativ pronouns: [[mich]], [[dich]], [[ihn]], [[sie]], [[es]], [[uns]], [[euch]], [[sie]], [[Sie]]",
+      body: [
+        "Replace an Akkusativ object with a pronoun: [[Ich bringe den Müll raus.]] → [[Ich bringe ihn raus.]] · [[Wer wäscht die Wäsche?]] → [[Wer wäscht sie?]] · [[Kochst du das Essen?]] → [[Kochst du es?]]",
+        "Only <b>masculine</b> changes: [[er]] → [[ihn]]. The others look like the Nominativ: [[sie]], [[es]], [[sie]] (Pl.). For people: [[Mama weckt mich.]] · [[Ich rufe dich an.]] · [[Oma lobt uns.]]",
+        "Compare the Dativ (L15): [[Hilf mir!]] (helfen + Dativ) but [[Weck mich!]] (wecken + Akkusativ). Pronouns usually come early in the Mittelfeld: [[Ich habe ihn gestern gesehen.]]"
+      ],
+      info: [
+        { type: "compare", title: "📋 Nominativ · Akkusativ · Dativ", cols: [
+          { head: "Nominativ", en: "subject", color: "#2f6db5", pic: "1️⃣", lines: ["ich", "du", "er / sie / es", "wir", "ihr", "sie / Sie"] },
+          { head: "Akkusativ", en: "direct object", color: "#d0263d", pic: "2️⃣", lines: ["mich", "dich", "ihn / sie / es", "uns", "euch", "sie / Sie"] },
+          { head: "Dativ", en: "after helfen, gefallen…", color: "#7b4fb5", pic: "3️⃣", lines: ["mir", "dir", "ihm / ihr / ihm", "uns", "euch", "ihnen / Ihnen"] }
+        ], note: "The only Akkusativ forms that are new: [[mich]], [[dich]], [[ihn]]." },
+        { type: "gender", title: "🎨 Things → pronouns (Akkusativ)", cols: [
+          { g: "m", badge: "den → ihn", head: "der Müll", items: [["Ich bringe ihn raus.", "I'll take it out."], ["der Tisch → Stell ihn ans Fenster.", "Put it by the window."]] },
+          { g: "f", badge: "die → sie", head: "die Wäsche", items: [["Wer wäscht sie?", "Who's washing it?"], ["die Lampe → Mach sie an.", "Switch it on."]] },
+          { g: "n", badge: "das → es", head: "das Geschirr", items: [["Ich spüle es gleich.", "I'll wash it in a minute."], ["das Essen → Kochst du es?", "Are you cooking it?"]] },
+          { g: "pl", badge: "die → sie", head: "die Hemden", items: [["Ich bügle sie nicht!", "I'm not ironing them!"], ["die Blumen → Gieß sie bitte!", "Water them, please!"]] }
+        ] }
+      ],
+      widget: {
+        type: "combo", label: "Replace the noun · pick a verb and a thing",
+        rows: [{ k: "spuelen", label: "🍽️ Wer spült …?" }, { k: "brauchen", label: "🛒 Ich brauche …" }, { k: "finden", label: "🔍 Ich finde … nicht." }],
+        cols: [{ k: "m", label: "der Teller" }, { k: "f", label: "die Tasse" }, { k: "n", label: "das Glas" }, { k: "pl", label: "die Löffel (Pl.)" }],
+        out: {
+          "spuelen|m": ["Wer spült den Teller? — Ich spüle ihn.", "Who's washing the plate? — I'll wash it.", "den → <b>ihn</b>"], "spuelen|f": ["Wer spült die Tasse? — Ich spüle sie.", "I'll wash it.", "die → <b>sie</b>"], "spuelen|n": ["Wer spült das Glas? — Ich spüle es.", "I'll wash it.", "das → <b>es</b>"], "spuelen|pl": ["Wer spült die Löffel? — Ich spüle sie.", "I'll wash them.", "plural → <b>sie</b>"],
+          "brauchen|m": ["Brauchst du den Teller? — Ja, ich brauche ihn.", "Yes, I need it."], "brauchen|f": ["Brauchst du die Tasse? — Ja, ich brauche sie.", "Yes, I need it."], "brauchen|n": ["Brauchst du das Glas? — Nein, ich brauche es nicht.", "No, I don't need it."], "brauchen|pl": ["Brauchst du die Löffel? — Ja, ich brauche sie.", "Yes, I need them."],
+          "finden|m": ["Wo ist der Teller? Ich finde ihn nicht.", "I can't find it."], "finden|f": ["Wo ist die Tasse? Ich finde sie nicht.", "I can't find it."], "finden|n": ["Wo ist das Glas? Ich finde es nicht.", "I can't find it."], "finden|pl": ["Wo sind die Löffel? Ich finde sie nicht.", "I can't find them."]
+        }
+      }
+    }
+  ],
+
+  expressions: [
+    { fn: "Bitten", fnEn: "requests", icon: "🙏", items: [
+      ["Kannst du / Könntest du mir bitte helfen?", "Can / Could you help me, please?", "du", true],
+      ["Hilf mir bitte mal!", "Give me a hand, please!", "du", true],
+      ["Macht bitte das Fenster zu!", "Please close the window (you all)!", "du"],
+      ["Würden Sie bitte …?", "Would you please …?", "sie"]
+    ] },
+    { fn: "Aufforderungen", fnEn: "instructions", icon: "👆", items: [
+      ["Räum sofort dein Zimmer auf!", "Tidy your room right now!", "du", true],
+      ["Vergiss den Müll nicht!", "Don't forget the rubbish!", "du", true],
+      ["Seid bitte leise!", "Please be quiet (you all)!", "du"],
+      ["Jetzt aber endlich!", "Now, for heaven's sake!", "du"]
+    ] },
+    { fn: "Reagieren", fnEn: "reacting", icon: "👌", items: [
+      ["Ja, gleich! / Mache ich!", "Yes, in a minute! / Will do!", "std", true],
+      ["Klar, kein Problem.", "Sure, no problem.", "std", true],
+      ["Einverstanden.", "Agreed.", "std"],
+      ["Muss das sein?", "Do I have to?", "std"]
+    ] },
+    { fn: "Aufgaben verteilen", fnEn: "sharing chores", icon: "📋", items: [
+      ["Wer ist diese Woche dran?", "Whose turn is it this week?", "std", true],
+      ["Lass uns die Arbeit teilen.", "Let's split the work.", "du", true],
+      ["Ich mache …, und du machst …", "I'll do …, and you do …", "std"]
+    ] }
+  ],
+
+  sounds: {
+    intro: "The same words can be friendly or strict: it's the <b>tone</b>. Friendly: soft, a bit higher, with [[bitte]]: [[Räum bitte auf ↗]]. Strict: short, loud, falling: [[Räum auf! ↘]]. And don't forget the <b>-t</b> of ihr-imperatives: [[Kommt!]], [[Helft!]].",
+    letters: [
+      { l: "Freundlich ↗", name: "friendly", tip: "Soft voice, rising slightly, with bitte / mal: [[Hilf mir bitte mal!]] · [[Kannst du bitte spülen?]]", ex: ["Hilf mir bitte mal!", "Mach doch mal das Fenster zu.", "Kannst du bitte spülen?", "Räum bitte auf."] },
+      { l: "Streng ↘", name: "strict", tip: "Short and falling, stress on the verb or sofort: [[Komm sofort!]] · [[Räum jetzt auf!]]", ex: ["Komm sofort!", "Räum jetzt auf!", "Sei leise!", "Jetzt aber endlich!"] },
+      { l: "-t (ihr)", name: "Kommt!", tip: "The ihr-imperative ends in a clear t: [[Kommt!]], [[Macht!]], [[Helft!]], [[Räumt auf!]].", ex: ["Kommt!", "Macht mit!", "Helft mir!", "Räumt auf!"] }
+    ],
+    pairs: [
+      { a: ["Komm!", "Come! (du)"], b: ["Kommt!", "Come! (ihr)"], note: "du / ihr" },
+      { a: ["Ich sehe ihn.", "I see him."], b: ["Ich sehe ihm.", "✗ wrong!"], note: "ihn (Akk)" },
+      { a: ["Hilf mir!", "Help me!"], b: ["Weck mich!", "Wake me!"], note: "Dat / Akk" },
+      { a: ["gleich", "in a minute"], b: ["sofort", "right now"], note: "" },
+      { a: ["Iss!", "Eat!"], b: ["Ist?", "Is?"], note: "same sound" }
+    ]
+  },
+  classify: {
+    label: "👂 du oder ihr?", q: "Listen: is the instruction for one person (du) or several (ihr)?",
+    options: ["👦 du", "👫 ihr"],
+    items: [{ say: "Räum dein Zimmer auf!", a: 0 }, { say: "Räumt euer Zimmer auf!", a: 1 }, { say: "Kommt sofort runter!", a: 1 }, { say: "Hilf mir bitte!", a: 0 }, { say: "Helft mir bitte!", a: 1 }, { say: "Vergiss den Schlüssel nicht!", a: 0 }, { say: "Seid bitte leise!", a: 1 }, { say: "Iss dein Gemüse!", a: 0 }]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Selin soll staubsaugen.", ok: false, explain: "« Nein, das mache ich. »" },
+    { type: "mcq", tag: "Dialog 1", q: "Wer kommt am Nachmittag?", options: ["Oma", "Yuki", "Selins Lehrerin"], answer: 0 },
+    { type: "tf", tag: "Dialog 2", s: "Tomás war diese Woche krank.", ok: true },
+    { type: "mcq", tag: "Dialog 2", q: "Wo hängt der Putzplan?", options: ["am Kühlschrank", "an der Tür", "im Bad"], answer: 0 },
+    { type: "tf", tag: "Dialog 3", s: "Malte hat das Geschirr schon gespült.", ok: false, explain: "« Noch nicht. Ich mache es gleich. »" },
+    { type: "mcq", tag: "Dialog 4", q: "Wann hat Frau Kaya Selin geweckt?", options: ["um acht Uhr", "um zehn Uhr", "um sieben Uhr"], answer: 0 },
+    { type: "mcq", tag: "Dialog 5", q: "Wer kocht heute?", options: ["Ben", "Lisa", "niemand"], answer: 0 },
+    { type: "fill", tag: "Imperativ du", sentence: "___ bitte dein Zimmer auf!", options: ["Räum", "Räumst", "Räumt"], answer: 0 },
+    { type: "fill", tag: "Imperativ du", sentence: "___ mir bitte!", options: ["Hilf", "Helf", "Hilfst"], answer: 0 },
+    { type: "fill", tag: "Imperativ du", sentence: "___ nicht so schnell!", options: ["Fahr", "Fähr", "Fährst"], answer: 0 },
+    { type: "fill", tag: "Imperativ du", sentence: "___ leise, das Baby schläft!", options: ["Sei", "Bist", "Seid"], answer: 0 },
+    { type: "fill", tag: "Imperativ ihr", sentence: "Kinder, ___ bitte den Tisch!", options: ["deckt", "deck", "decken"], answer: 0 },
+    { type: "fill", tag: "Imperativ ihr", sentence: "___ den Schlüssel nicht!", options: ["Vergesst", "Vergiss", "Vergisst"], answer: 0 },
+    { type: "fill", tag: "Pronomen", sentence: "Der Müll stinkt! Bring ___ bitte raus!", options: ["ihn", "ihm", "er"], answer: 0 },
+    { type: "fill", tag: "Pronomen", sentence: "Wo ist die Lampe? Ich finde ___ nicht.", options: ["sie", "ihr", "ihn"], answer: 0 },
+    { type: "fill", tag: "Pronomen", sentence: "Mama weckt ___ jeden Tag um sieben. (ich)", options: ["mich", "mir", "ich"], answer: 0 },
+    { type: "fill", tag: "Pronomen", sentence: "Ich rufe ___ morgen an. (du)", options: ["dich", "dir", "du"], answer: 0 },
+    { type: "type", tag: "Imperativ", q: "du / das Fenster zumachen → ___!", answers: ["Mach das Fenster zu!", "Mach das Fenster zu", "Mach bitte das Fenster zu!"] },
+    { type: "type", tag: "Pronomen", q: "Kochst du das Essen? — Ja, ich koche ___.", answers: ["es", "Ja, ich koche es."] },
+    { type: "reply", tag: "Reagieren", prompt: "Kannst du bitte den Tisch decken?", options: ["Klar, mache ich!", "Danke, gleichfalls!", "Gute Besserung!"], answer: 0 },
+    { type: "reply", tag: "Reagieren", prompt: "Wer ist diese Woche mit dem Bad dran?", options: ["Ich. Ich putze es morgen.", "Ich putze ihn morgen.", "Das Bad ist dran."], answer: 0 },
+    { type: "order", tag: "Bilden Sie den Satz", en: "Please don't forget the rubbish!", words: ["Vergiss", "bitte", "den", "Müll", "nicht!"] },
+    { type: "order", tag: "Bilden Sie den Satz", en: "Please switch off the computer!", words: ["Mach", "bitte", "den", "Computer", "aus!"] },
+    { type: "mcq", tag: "Wortschatz", q: "Was macht man mit dem Bügeleisen?", options: ["bügeln", "spülen", "staubsaugen"], answer: 0 },
+    { type: "mcq", tag: "Wortschatz", q: "Was passt nicht?", options: ["der Kühlschrank", "spülen", "putzen", "bügeln"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What should the children do?", say: "Kinder, deckt bitte den Tisch und wascht euch die Hände. Das Essen ist gleich fertig!", options: ["set the table and wash their hands", "tidy their rooms", "take out the rubbish"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What does the man not want to do?", say: "Ich koche gern und ich spüle auch, aber bügeln? Nein, das mache ich nie!", options: ["iron", "cook", "wash up"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "📋 WG-Besprechung", brief: "You live in a shared flat. Agree with a flatmate who does which chores this week.", memo: ["Wer ist dran?", "Ich mache …, du machst …", "Kannst du bitte …?", "Einverstanden."], partner: "f3", you: "m1",
+      turns: [
+        { them: "Die Küche ist schmutzig. Wer ist diese Woche dran?", themEn: "The kitchen's dirty. Whose turn is it this week?", hint: "You and Paul. Suggest you clean the cooker.", you: "Paul und ich. Ich putze den Herd.", youEn: "Paul and me. I'll clean the cooker." },
+        { them: "Gut. Und das Geschirr?", themEn: "Good. And the dishes?", hint: "Paul washes them.", you: "Paul spült es.", youEn: "Paul washes them." },
+        { them: "Und der Müll? Er ist voll.", themEn: "And the rubbish? It's full.", hint: "Ask her politely to take it out.", you: "Kannst du ihn bitte rausbringen?", youEn: "Can you take it out, please?" },
+        { them: "Okay, mache ich.", themEn: "OK, will do.", hint: "Thank her.", you: "Danke, das ist lieb!", youEn: "Thanks, that's sweet!" }
+      ] },
+    { title: "👩‍👧 Samstagmorgen", brief: "You're a parent. Your child is playing on the tablet. Ask them to help.", memo: ["Mach … aus!", "Räum … auf!", "Hilf mir …!", "sofort / gleich"], partner: "k2", you: "f5",
+      turns: [
+        { them: "Was ist, Mama?", themEn: "What is it, Mum?", hint: "Tell her to switch off the tablet.", you: "Mach bitte das Tablet aus!", youEn: "Please switch off the tablet!" },
+        { them: "Gleich!", themEn: "In a minute!", hint: "Not in a minute: now! Tidy your room!", you: "Nicht gleich, sofort! Räum dein Zimmer auf!", youEn: "Not in a minute, right now! Tidy your room!" },
+        { them: "Okay … und dann?", themEn: "OK … and then?", hint: "Then help me in the kitchen.", you: "Dann hilf mir in der Küche!", youEn: "Then help me in the kitchen!" }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Unser Putzplan", intro: "Make a cleaning rota for a (real or imaginary) shared flat or family, and write the instructions.",
+      steps: [["Vorbereitung", ["List all the chores: bathroom, kitchen, hoovering, rubbish, plants…", "List the people."]], ["Durchführung", ["Make a table: who does what on which day.", "Add 3 house rules in the ihr-imperative: [[Spült das Geschirr sofort!]] · [[Seid nach 22 Uhr leise!]]"]], ["Präsentation", ["Present your rota.", "Role-play a flat meeting: someone forgot their chore!"]]],
+      phrases: ["Am Montag ist … dran.", "… putzt / spült / saugt Staub.", "Vergesst … nicht!", "Seid …!"],
+      model: { type: "card", style: "receipt", caption: "📋 Tomás's WG rota · tap a line", title: "PUTZPLAN · WG LINDENSTRASSE", sub: "KW 14", rows: [["🛁 Bad", "Jana", "Jana putzt diese Woche das Bad."], ["🍳 Küche", "Tomás + Paul", "Tomás und Paul putzen die Küche."], ["🌀 Staubsaugen", "Mia", "Mia saugt Staub."], ["🗑️ Müll", "Paul (Di + Fr)", "Paul bringt am Dienstag und am Freitag den Müll raus."], ["🌻 Blumen", "Tomás", "Tomás gießt die Blumen."]], foot: "Spült euer Geschirr sofort! 🍽️" } }
+  ],
+  pruefung: {
+    skill: "Sprechen, Teil 3", title: "Goethe A1 speaking part 3: making a request",
+    about: "In <b>Sprechen Teil 3</b> you get a card with a <b>picture</b> (e.g. a window, a pen, a coffee). You make a <b>request</b> to your partner, and they react. Then you swap.",
+    tips: ["Make a polite request: [[Kannst du / Können Sie bitte …?]] or a polite imperative: [[Mach bitte das Fenster zu!]]", "React naturally: [[Ja, gern.]] · [[Klar!]] · [[Hier, bitte.]] · [[Tut mir leid, …]]", "Use the right verb: a window → [[aufmachen / zumachen]], a light → [[anmachen / ausmachen]]."],
+    docs: [{ type: "card", style: "label", caption: "🃏 Picture cards", title: "BITTEN", sub: "What would you say?", rows: [["🪟", "das Fenster"], ["💡", "das Licht"], ["✏️", "ein Kuli"], ["☕", "ein Kaffee"], ["📖", "das Buch"]] }],
+    items: [
+      { type: "mcq", q: "🪟 (it's cold):", options: ["Kannst du bitte das Fenster zumachen?", "Kannst du das Fenster?", "Fenster bitte zumachen du?"], answer: 0 },
+      { type: "mcq", q: "💡 (it's dark):", options: ["Mach bitte das Licht an!", "Mach bitte das Licht aus!", "Licht, bitte."], answer: 0 },
+      { type: "mcq", q: "✏️:", options: ["Kannst du mir bitte einen Kuli geben?", "Kannst du mich einen Kuli geben?", "Gib Kuli!"], answer: 0 },
+      { type: "mcq", q: "Partner's reaction to « Kannst du mir das Buch geben? »:", options: ["Ja, gern. Hier, bitte.", "Ja, ich gebe dich.", "Gern geschehen."], answer: 0 }
+    ]
+  },
+  spiel: {
+    title: "Wer macht was? · chore match",
+    intro: "Which chore matches the object?",
+    items: [
+      { type: "mcq", q: "🍽️ das Geschirr", options: ["spülen", "bügeln", "gießen"], answer: 0 },
+      { type: "mcq", q: "🌻 die Blumen", options: ["gießen", "spülen", "staubsaugen"], answer: 0 },
+      { type: "mcq", q: "👔 die Hemden", options: ["bügeln", "decken", "gießen"], answer: 0 },
+      { type: "mcq", q: "🍴 den Tisch", options: ["decken", "waschen", "bügeln"], answer: 0 },
+      { type: "mcq", q: "🗑️ den Müll", options: ["rausbringen", "aufräumen", "spülen"], answer: 0 },
+      { type: "mcq", q: "🧺 die Wäsche", options: ["waschen", "decken", "gießen"], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "bars", title: "📊 Who does the housework? Hours per week (illustrative)", unit: " h", items: [
+      { fr: "Frauen mit Vollzeitjob", en: "women working full-time", v: 16, pic: "👩" }, { fr: "Männer mit Vollzeitjob", en: "men working full-time", v: 10, pic: "👨" },
+      { fr: "Studierende in einer WG", en: "students in a shared flat", v: 6, pic: "🎓" }, { fr: "Kinder (10–14 Jahre)", en: "children (10–14)", v: 3, pic: "🧒" }
+    ], source: "Rounded, illustrative figures; real numbers vary by study, but women still do more unpaid housework on average.", note: "Discuss: [[Wer macht bei euch den Haushalt?]]" }
+  ],
+  culture: [
+    { icon: "♻️", kind: "Landeskunde", t: "Mülltrennung", d: "Germans sort their rubbish carefully: <b>Papier</b> (blue bin), <b>Verpackungen</b> (yellow bin / bag: plastic and cans), <b>Bio</b> (brown: food waste), <b>Restmüll</b> (grey / black) and glass by colour in street containers. Bottles often have a deposit (<b>Pfand</b>): bring them back to the shop!" },
+    { icon: "🤫", kind: "Landeskunde", t: "Sonntagsruhe", d: "On Sundays and public holidays, noisy work is frowned upon (and partly forbidden): no hoovering, drilling or washing machine in many buildings. Recycling bottles at the glass container on a Sunday? Also a no-go!" },
+    { icon: "🧽", kind: "Übrigens", t: "Kehrwoche", d: "In Swabia (around Stuttgart) the famous <b>Kehrwoche</b> is a rota system: each household takes turns cleaning the stairs and the pavement. A sign (<b>das Kehrwochenschild</b>) hangs on the door of whoever's turn it is." },
+    { icon: "🇨🇭", kind: "D-A-CH", t: "Die Waschküche", d: "In many Swiss apartment buildings there's a shared laundry room (<b>Waschküche</b>) with a strict timetable: each flat has its own washing day. Missing your slot can cause neighbourly drama!" },
+    { icon: "🙃", kind: "Klischee?", t: "« Germans clean all the time. »", d: "Order and cleanliness are valued, but surveys show that Germans don't spend more time cleaning than other Europeans. The <b>Mülltrennung</b> though: that's taken very seriously!" }
+  ],
+  tips: [
+    { icon: "✂️", t: "du-imperative = du-form − st", d: "[[du kommst]] → [[Komm!]] · [[du hilfst]] → [[Hilf!]] · but [[du fährst]] → [[Fahr!]] (no ä)." },
+    { icon: "🙏", t: "Add bitte, mal, doch", d: "A bare imperative can sound bossy: [[Hilf mir bitte mal!]] is much friendlier." },
+    { icon: "🔁", t: "Only er changes", d: "Akkusativ pronouns: only [[er]] → [[ihn]] is really new (plus [[mich]], [[dich]])." }
+  ],
+  mistakes: [
+    ["Du räum dein Zimmer auf!", "Räum dein Zimmer auf!", "no du in the imperative"],
+    ["Hilfst mir!", "Hilf mir!", "drop -st"],
+    ["Helf mir!", "Hilf mir!", "e → i stays"],
+    ["Fähr langsam!", "Fahr langsam!", "no umlaut"],
+    ["Bist leise!", "Sei leise!", "sein → sei"],
+    ["Ich bringe ihm raus. (den Müll)", "Ich bringe ihn raus.", "Akkusativ: ihn"],
+    ["Mama weckt mir.", "Mama weckt mich.", "wecken + Akkusativ"],
+    ["Mach aus den Computer!", "Mach den Computer aus!", "prefix at the end"]
+  ]
+});
+</script><script>// Lektion 21 · Hier darf man nicht parken! (Menschen A1, Modul 7, book pp. 115–118: Regeln)
+// Topic: rules in traffic, at home, at work and for the environment · giving your opinion · a newspaper column
+// Grammar: the modal verbs dürfen and müssen · man + modal verb
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l21", rubrique: 7, num: 21,
+  title: "You can't park here!",
+  titleFr: "Hier darf man nicht parken!",
+  pages: "Book pp. 115–118 · Regeln",
+  opener: { fr: "Entschuldigung, hier dürfen Sie nicht parken! — Oh! Wo muss ich denn parken? — Da vorne ist ein Parkhaus.", en: "Excuse me, you can't park here! — Oh! Where do I have to park, then? — There's a multi-storey car park just ahead." },
+  hero: { scene: "route", people: { "Polizistin": "f7", "Emre": "m3" } },
+  situations: [
+    ["🚦", "Im Verkehr", "traffic: [[Bei Rot muss man stehen.]] · [[Hier darf man nicht parken.]] · [[Man muss einen Helm tragen.]]"],
+    ["♻️", "Umwelt", "the environment: [[Man muss den Müll trennen.]] · [[Man darf keine Flaschen in den Restmüll werfen.]]"],
+    ["🏢", "Hausordnung", "house rules: [[Nach 22 Uhr muss man leise sein.]] · [[Rauchen ist verboten.]]"],
+    ["💬", "Meinung sagen", "your opinion: [[Ich finde, …]] · [[Ich glaube, …]] · [[Das finde ich richtig / falsch.]]"],
+    ["🧩", "dürfen / müssen", "[[ich darf]], [[du darfst]] · [[ich muss]], [[du musst]] + infinitive at the end"]
+  ],
+  goals: [
+    "Talk about rules in traffic, at home, at work and in public places",
+    "Use [[dürfen]] (may / be allowed) and [[nicht dürfen]] (must not): [[Hier darf man rauchen.]] · [[Hier darf man nicht rauchen.]]",
+    "Use [[müssen]] (must / have to) and [[nicht müssen]] (don't have to): [[Ich muss arbeiten.]] · [[Du musst nicht kommen.]]",
+    "Make general rules with [[man]]: [[Man darf …]] · [[Man muss …]]",
+    "Understand signs: [[verboten]], [[erlaubt]], [[Pflicht]], [[Bitte nicht …!]]",
+    "Give and justify your opinion: [[Ich finde die Regel gut / blöd, …]] · [[Das stimmt (nicht).]]"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "rules and signs · permission and prohibition · giving opinions"],
+    ["🧩", "Grammatik", "Modalverben dürfen und müssen · man · nicht dürfen ≠ nicht müssen"],
+    ["🗂️", "Wortschatz", "traffic · environment · rules · opinion words"],
+    ["🔊", "Aussprache", "ü vs u in müssen / muss · the short u"],
+    ["⭐", "The phrase to learn first", "[[Hier darf man nicht parken. — Oh! Wo muss ich denn parken?]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "You can't park here", titleFr: "In der Stadt · Hier dürfen Sie nicht parken!",
+      note: "Emre borrows his father's car and parks in the wrong place. Listen to [[dürfen]] and [[müssen]] in a polite conflict.",
+      scene: "route", people: { "Polizistin": "f7", "Emre": "m3" },
+      lines: [
+        ["Polizistin", "Guten Tag! Ist das Ihr Auto? Hier dürfen Sie nicht parken.", "Hello! Is this your car? You can't park here."],
+        ["Emre", "Oh, Entschuldigung! Ich muss nur schnell ein Paket abholen. Zwei Minuten!", "Oh, sorry! I just have to pick up a parcel quickly. Two minutes!"],
+        ["Polizistin", "Das ist eine Feuerwehrzufahrt. Hier darf man nie parken, auch nicht zwei Minuten.", "This is a fire brigade access. You can never park here, not even for two minutes."],
+        ["Emre", "Verstehe. Wo darf ich denn parken?", "I see. Where am I allowed to park, then?"],
+        ["Polizistin", "Da vorne ist ein Parkhaus. Diesmal müssen Sie nichts bezahlen, aber fahren Sie bitte sofort weg.", "There's a car park just ahead. This time you don't have to pay anything, but please drive away immediately."],
+        ["Emre", "Vielen Dank! Ich fahre sofort.", "Thank you very much! I'm going right away."]
+      ],
+      glossary: [["parken", "to park"], ["Hier dürfen Sie nicht …", "You're not allowed to … here"], ["Ich muss …", "I have to …"], ["die Feuerwehrzufahrt", "the fire brigade access"], ["das Parkhaus", "the multi-storey car park"], ["bezahlen", "to pay"]]
+    },
+    {
+      id: "d2", n: 2, title: "Red means stop", titleFr: "An der Ampel · Bei Rot musst du stehen!",
+      note: "Yuki walks Selin home from school. Listen to rules for children with [[du]]: [[Du musst …]] · [[Du darfst nicht …]]",
+      scene: "rue", people: { "Selin": "k2", "Yuki": "f2" },
+      lines: [
+        ["Selin", "Komm, schnell! Es kommt kein Auto!", "Come on, quick! There's no car coming!"],
+        ["Yuki", "Stopp, Selin! Die Ampel ist rot. Bei Rot musst du stehen.", "Stop, Selin! The light is red. On red you have to stand still."],
+        ["Selin", "Aber die Straße ist leer!", "But the street is empty!"],
+        ["Yuki", "Egal. Du darfst nicht bei Rot gehen. Da sind auch kleine Kinder, sie sehen uns.", "Doesn't matter. You mustn't cross on red. There are little children over there, they're watching us."],
+        ["Selin", "Okay. Bei Rot stehen, bei Grün gehen. Das habe ich in der Schule gelernt.", "OK. Stand on red, go on green. I learned that at school."],
+        ["Yuki", "Genau! So, jetzt ist es grün. Jetzt dürfen wir gehen.", "Exactly! There, now it's green. Now we can go."]
+      ],
+      glossary: [["die Ampel", "the traffic light"], ["Bei Rot musst du stehen.", "On red you have to stop."], ["leer", "empty"], ["Egal.", "Doesn't matter."], ["Du darfst nicht …", "You mustn't …"], ["Jetzt dürfen wir gehen.", "Now we're allowed to go."]]
+    },
+    {
+      id: "d3", n: 3, title: "The house rules", titleFr: "Im Treppenhaus · Die Hausordnung",
+      note: "Amaka meets the caretaker Herr Bauer after her party. Listen to house rules and to [[muss nicht]] (= don't have to).",
+      scene: "maison", people: { "Herr Bauer": "m4", "Amaka": "f4" },
+      lines: [
+        ["Herr Bauer", "Frau Okafor, gestern Nacht war es sehr laut bei Ihnen. Nach zweiundzwanzig Uhr muss man im Haus leise sein.", "Ms Okafor, it was very loud at your place last night. After ten p.m. you have to be quiet in the building."],
+        ["Amaka", "Oh, das tut mir leid. Das war meine Einweihungsparty. Ich wusste das nicht.", "Oh, I'm sorry. That was my housewarming party. I didn't know."],
+        ["Herr Bauer", "Steht alles in der Hausordnung. Und die Fahrräder dürfen nicht im Flur stehen. Sie müssen in den Keller.", "It's all in the house rules. And the bikes can't stay in the hallway. They have to go in the cellar."],
+        ["Amaka", "Muss ich auch das Treppenhaus putzen?", "Do I have to clean the stairwell too?"],
+        ["Herr Bauer", "Nein, das müssen Sie nicht. Das macht eine Firma. Aber Sie müssen den Müll trennen!", "No, you don't have to. A company does that. But you do have to sort your rubbish!"],
+        ["Amaka", "Natürlich. Und nächstes Mal lade ich Sie zur Party ein!", "Of course. And next time I'll invite you to the party!"]
+      ],
+      glossary: [["leise ↔ laut", "quiet ↔ loud"], ["die Hausordnung", "the house rules"], ["Das müssen Sie nicht.", "You don't have to."], ["das Treppenhaus", "the stairwell"], ["den Müll trennen", "to sort the rubbish"], ["einladen", "to invite"]]
+    },
+    {
+      id: "d4", n: 4, title: "What do you think?", titleFr: "Im Kurs · Was meinen Sie?",
+      note: "Frau Lorenz reads a newspaper column about a city rule. Listen to giving opinions: [[Ich finde, …]] · [[Ich glaube, …]] · [[Das stimmt nicht.]]",
+      scene: "classe", staff: "Frau Lorenz", people: { "Frau Lorenz": "f3", "Tomás": "m1", "Lisa": "f1", "Emre": "m3" },
+      lines: [
+        ["Frau Lorenz", "In der Zeitung steht: Im Stadtzentrum dürfen bald keine Autos mehr fahren. Was meinen Sie?", "It says in the paper: soon no cars will be allowed in the city centre. What do you think?"],
+        ["Lisa", "Ich finde das super! Dann ist die Luft besser und es ist ruhiger.", "I think that's great! Then the air is better and it's quieter."],
+        ["Emre", "Ich finde das nicht gut. Mein Vater hat einen Laden im Zentrum. Die Kunden müssen doch parken können!", "I don't think that's good. My father has a shop in the centre. The customers need to be able to park!"],
+        ["Tomás", "Ich glaube, man muss gute Busse und Bahnen haben. Dann braucht man kein Auto.", "I think you need good buses and trains. Then you don't need a car."],
+        ["Emre", "Das stimmt, aber für ältere Menschen ist das schwer.", "That's true, but for older people it's difficult."],
+        ["Frau Lorenz", "Sehr gut, eine richtige Diskussion! Schreiben Sie bis Freitag Ihre Meinung in einem kurzen Text.", "Very good, a real discussion! Write your opinion in a short text by Friday."]
+      ],
+      glossary: [["In der Zeitung steht …", "It says in the newspaper …"], ["Was meinen Sie?", "What do you think?"], ["Ich finde, …", "I think …"], ["die Luft", "the air"], ["der Kunde / die Kundin", "the customer"], ["Das stimmt.", "That's true."]]
+    },
+    {
+      id: "d5", n: 5, title: "First day at work", titleFr: "In der Firma · Was darf ich, was muss ich?",
+      note: "Amaka's friend Chidi starts a new job. His colleague Jonas explains the rules. Listen to [[dürfen]], [[müssen]] and [[man]].",
+      scene: "bureau", people: { "Jonas": "m5", "Chidi": "m7" },
+      lines: [
+        ["Chidi", "Darf ich dich etwas fragen? Wann muss ich morgens hier sein?", "May I ask you something? When do I have to be here in the mornings?"],
+        ["Jonas", "Wir haben Gleitzeit. Du musst nicht um acht kommen. Aber von zehn bis drei musst du da sein.", "We have flexitime. You don't have to come at eight. But you have to be here from ten to three."],
+        ["Chidi", "Und darf ich auch von zu Hause arbeiten?", "And am I allowed to work from home too?"],
+        ["Jonas", "Ja, zwei Tage pro Woche darfst du im Homeoffice arbeiten.", "Yes, you can work from home two days a week."],
+        ["Chidi", "Super. Und kann man hier irgendwo rauchen?", "Great. And can you smoke anywhere here?"],
+        ["Jonas", "Im Gebäude darf man nicht rauchen. Nur draußen im Hof. Aber du rauchst doch nicht, oder?", "You can't smoke in the building. Only outside in the courtyard. But you don't smoke, do you?"],
+        ["Chidi", "Nein! Ich will nur alle Regeln kennen.", "No! I just want to know all the rules."]
+      ],
+      glossary: [["Darf ich …?", "May I …?"], ["die Gleitzeit", "flexitime"], ["Du musst nicht …", "You don't have to …"], ["das Homeoffice", "working from home"], ["das Gebäude", "the building"], ["draußen", "outside"]]
+    }
+  ],
+
+  vocab: [
+    { t: "die Regel", pl: "die Regeln", g: "f", en: "the rule", pic: "📜", cat: "Regeln" },
+    { t: "das Verbot", pl: "die Verbote", g: "n", en: "the ban", pic: "🚫", cat: "Regeln" },
+    { t: "verboten", en: "forbidden", pic: "⛔", cat: "Regeln", note: "[[Rauchen verboten!]]" },
+    { t: "erlaubt", en: "allowed", pic: "✅", cat: "Regeln" },
+    { t: "die Pflicht", pl: "die Pflichten", g: "f", en: "the obligation", pic: "☑️", cat: "Regeln", note: "[[Helmpflicht]] = helmet compulsory" },
+    { t: "die Hausordnung", pl: "die Hausordnungen", g: "f", en: "the house rules", pic: "🏢", cat: "Regeln" },
+    { t: "das Schild", pl: "die Schilder", g: "n", en: "the sign", pic: "🪧", cat: "Regeln" },
+    { t: "die Strafe", pl: "die Strafen", g: "f", en: "the fine, punishment", pic: "💶", cat: "Regeln" },
+    { t: "der Verkehr", g: "m", en: "the traffic", pic: "🚗", cat: "Verkehr" },
+    { t: "die Ampel", pl: "die Ampeln", g: "f", en: "the traffic light", pic: "🚦", cat: "Verkehr" },
+    { t: "der Fußgänger", pl: "die Fußgänger", g: "m", en: "the pedestrian", pic: "🚶", cat: "Verkehr", note: "[[die Fußgängerzone]]" },
+    { t: "der Radfahrer", pl: "die Radfahrer", g: "m", en: "the cyclist", pic: "🚴", cat: "Verkehr" },
+    { t: "der Helm", pl: "die Helme", g: "m", en: "the helmet", pic: "⛑️", cat: "Verkehr" },
+    { t: "der Parkplatz", pl: "die Parkplätze", g: "m", en: "the parking space", pic: "🅿️", cat: "Verkehr" },
+    { t: "das Parkhaus", pl: "die Parkhäuser", g: "n", en: "the multi-storey car park", pic: "🏬", cat: "Verkehr" },
+    { t: "die Geschwindigkeit", pl: "die Geschwindigkeiten", g: "f", en: "the speed", pic: "🏎️", cat: "Verkehr" },
+    { t: "die Polizei", g: "f", en: "the police", pic: "👮", cat: "Verkehr" },
+    { t: "die Umwelt", g: "f", en: "the environment", pic: "🌍", cat: "Umwelt" },
+    { t: "der Müll", g: "m", en: "the rubbish", pic: "🗑️", cat: "Umwelt", note: "[[den Müll trennen]]" },
+    { t: "die Flasche", pl: "die Flaschen", g: "f", en: "the bottle", pic: "🍾", cat: "Umwelt" },
+    { t: "das Pfand", g: "n", en: "the deposit (bottles)", pic: "🔄", cat: "Umwelt" },
+    { t: "die Luft", g: "f", en: "the air", pic: "💨", cat: "Umwelt" },
+    { t: "die Energie", g: "f", en: "energy", pic: "⚡", cat: "Umwelt", note: "[[Energie sparen]]" },
+    { t: "dürfen", en: "may, be allowed to", pic: "✅", cat: "Verben", note: "[[ich darf]], [[du darfst]], [[er darf]]" },
+    { t: "müssen", en: "must, have to", pic: "❗", cat: "Verben", note: "[[ich muss]], [[du musst]], [[er muss]]" },
+    { t: "parken", en: "to park", pic: "🅿️", cat: "Verben" },
+    { t: "rauchen", en: "to smoke", pic: "🚬", cat: "Verben" },
+    { t: "trennen", en: "to separate, sort", pic: "♻️", cat: "Verben" },
+    { t: "werfen", en: "to throw", pic: "🤾", cat: "Verben", note: "[[du wirfst]] (e → i)" },
+    { t: "sparen", en: "to save", pic: "🐷", cat: "Verben" },
+    { t: "meinen", en: "to think, mean", pic: "💭", cat: "Meinung", note: "[[Was meinst du?]]" },
+    { t: "glauben", en: "to believe, think", pic: "🤔", cat: "Meinung", note: "[[Ich glaube, …]]" },
+    { t: "die Meinung", pl: "die Meinungen", g: "f", en: "the opinion", pic: "🗣️", cat: "Meinung", note: "[[meiner Meinung nach]]" },
+    { t: "richtig", en: "right, correct", pic: "👍", cat: "Meinung", note: "↔ [[falsch]]" },
+    { t: "blöd", en: "stupid", pic: "🙄", cat: "Meinung" },
+    { t: "leise", en: "quiet", pic: "🤫", cat: "Meinung", note: "↔ [[laut]]" },
+    { t: "Das stimmt.", en: "That's true.", pic: "✔️", cat: "Meinung", note: "↔ [[Das stimmt nicht.]]" }
+  ],
+
+  grammar: [
+    {
+      id: "g-duerfen-muessen",
+      title: "[[dürfen]] and [[müssen]]: [[Hier darf man parken.]] · [[Man muss bezahlen.]]",
+      body: [
+        "[[dürfen]] = may, be allowed to (permission): [[Darf ich hier rauchen?]] · [[Kinder dürfen nicht allein über die Straße gehen.]]",
+        "[[müssen]] = must, have to (obligation, necessity): [[Ich muss jetzt gehen.]] · [[Man muss den Müll trennen.]]",
+        "Like all modal verbs: vowel change in the singular, no ending in [[ich]] / [[er]], infinitive at the end: [[Du <b>darfst</b> bei Rot nicht <b>gehen</b>.]] With [[man]] (one, people in general) the verb is the er-form: [[Man darf …]] · [[Man muss …]]"
+      ],
+      info: [
+        { type: "conj", title: "✅ dürfen · ❗ müssen · tap a form · quiz me", verbs: [
+          { inf: "dürfen", en: "may, be allowed to", forms: ["ich |darf", "du |darfst", "er |darf", "wir |dürfen", "ihr |dürft", "sie |dürfen"] },
+          { inf: "müssen", en: "must, have to", forms: ["ich |muss", "du |musst", "er |muss", "wir |müssen", "ihr |müsst", "sie |müssen"] }
+        ], note: "All six modal verbs now: [[können]], [[möchte]], [[wollen]], [[sollen]], [[dürfen]], [[müssen]]: ich / er always the same, no -t." },
+        { type: "signs", title: "🪧 Signs · tap to hear the rule", items: [
+          { pic: "🅿️", type: "no", fr: "Hier darf man nicht parken.", en: "No parking here." }, { pic: "🚬", type: "no", fr: "Hier darf man nicht rauchen.", en: "No smoking here." },
+          { pic: "🐕", type: "no", fr: "Hunde dürfen hier nicht rein.", en: "No dogs allowed." }, { pic: "📱", type: "no", fr: "Man darf hier nicht telefonieren.", en: "No phone calls here." },
+          { pic: "⛑️", type: "ok", fr: "Hier muss man einen Helm tragen.", en: "Helmets must be worn here." }, { pic: "😷", type: "ok", fr: "Hier muss man eine Maske tragen.", en: "Masks must be worn here." },
+          { pic: "🚲", type: "ok", fr: "Hier dürfen Radfahrer fahren.", en: "Cyclists allowed here." }, { pic: "🚶", type: "ok", fr: "Hier müssen Fußgänger gehen.", en: "Pedestrians must walk here." }
+        ], note: "Red circle with a bar = <b>Verbot</b> → [[nicht dürfen]]. Blue circle = <b>Gebot / Pflicht</b> → [[müssen]] (or permission → [[dürfen]])." }
+      ],
+      widget: {
+        type: "combo", label: "Rules with man · pick a place and a rule",
+        rows: [{ k: "bib", label: "📚 in der Bibliothek" }, { k: "zug", label: "🚆 im Zug" }, { k: "park", label: "🌳 im Park" }],
+        cols: [{ k: "laut", label: "🔊 laut sprechen" }, { k: "essen", label: "🍕 essen" }, { k: "ticket", label: "🎫 ein Ticket haben" }],
+        out: {
+          "bib|laut": ["In der Bibliothek darf man nicht laut sprechen.", "You mustn't talk loudly in the library."], "bib|essen": ["In der Bibliothek darf man nicht essen.", "You mustn't eat in the library."], "bib|ticket": ["Man muss einen Bibliotheksausweis haben.", "You must have a library card."],
+          "zug|laut": ["Im Ruhebereich darf man nicht laut sprechen.", "In the quiet zone you mustn't talk loudly."], "zug|essen": ["Im Zug darf man essen.", "You can eat on the train."], "zug|ticket": ["Im Zug muss man ein Ticket haben.", "On the train you must have a ticket."],
+          "park|laut": ["Im Park darf man laut sein, aber nicht nachts.", "You can be loud in the park, but not at night."], "park|essen": ["Im Park darf man picknicken.", "You can have a picnic in the park."], "park|ticket": ["Im Park muss man kein Ticket haben.", "You don't need a ticket in the park.", "kein … müssen = don't have to"]
+        }
+      }
+    },
+    {
+      id: "g-nicht",
+      title: "Careful! [[nicht dürfen]] (mustn't) ≠ [[nicht müssen]] (don't have to)",
+      body: [
+        "[[nicht dürfen]] = it's <b>forbidden</b>: [[Du darfst hier nicht rauchen.]] (= You <b>mustn't</b> smoke here.)",
+        "[[nicht müssen]] = it's <b>not necessary</b>: [[Du musst morgen nicht kommen.]] (= You <b>don't have to</b> come tomorrow, but you can.) Also [[kein … müssen]]: [[Man muss kein Ticket kaufen.]]",
+        "This is the classic trap for English speakers, because English ‘must not’ looks like [[muss nicht]] but means [[darf nicht]]!"
+      ],
+      info: [
+        { type: "scale", title: "🌡️ From forbidden to compulsory", colors: ["#d0263d", "#2f6db5"], items: [
+          { v: 4, fr: "Man darf nicht parken.", en: "Parking is forbidden.", pic: "⛔" }, { v: 30, fr: "Man muss nicht parken.", en: "You don't have to park.", pic: "🤷" },
+          { v: 55, fr: "Man darf parken.", en: "Parking is allowed.", pic: "✅" }, { v: 82, fr: "Man soll hier parken.", en: "You're supposed to park here.", pic: "☝️" }, { v: 97, fr: "Man muss hier parken.", en: "You have to park here.", pic: "❗" }
+        ], ends: ["verboten", "Pflicht"] },
+        { type: "compare", title: "⚠️ The English trap", cols: [
+          { head: "darf nicht", en: "= must not (forbidden)", color: "#d0263d", pic: "⛔", lines: [["Du darfst nicht bei Rot gehen.", "You mustn't cross on red."], ["Kinder dürfen keinen Alkohol trinken.", "Children mustn't drink alcohol."]] },
+          { head: "muss nicht", en: "= don't have to", color: "#1f8a4c", pic: "🤷", lines: [["Du musst nicht um acht kommen.", "You don't have to come at eight."], ["Sie müssen das Treppenhaus nicht putzen.", "You don't have to clean the stairs."]] }
+        ] }
+      ],
+      widget: {
+        type: "sort", label: "Forbidden (darf nicht) or not necessary (muss nicht)?",
+        cols: [{ k: "d", label: "⛔ darf nicht", color: "#d0263d" }, { k: "m", label: "🤷 muss nicht", color: "#1f8a4c" }],
+        items: [{ t: "Im Kino ___ man nicht telefonieren.", k: "d" }, { t: "Am Sonntag ___ ich nicht arbeiten. Super!", k: "m" }, { t: "Bei Rot ___ man nicht gehen.", k: "d" }, { t: "Das Museum ist gratis. Man ___ nicht bezahlen.", k: "m" }, { t: "Kinder ___ nicht Auto fahren.", k: "d" }, { t: "Du ___ nicht kommen, aber du kannst.", k: "m" }]
+      }
+    },
+    {
+      id: "g-meinung",
+      title: "Giving your opinion: [[Ich finde, …]] · [[Ich glaube, …]] · [[Meiner Meinung nach …]]",
+      body: [
+        "[[Ich finde / glaube / meine, …]] + comma + a normal sentence (verb in position 2): [[Ich finde, die Regel ist gut.]] · [[Ich glaube, man braucht mehr Radwege.]]",
+        "Short opinions: [[Das finde ich gut / richtig / blöd / falsch.]] · [[Ich finde das super!]] [[Meiner Meinung nach]] counts as position 1: [[Meiner Meinung nach ist das falsch.]]",
+        "Agree and disagree: [[Das stimmt.]] · [[Da hast du recht.]] · [[Genau!]] / [[Das stimmt nicht.]] · [[Das sehe ich anders.]] · [[Ja, aber …]] Ask: [[Was meinst du?]] · [[Wie findest du das?]]"
+      ],
+      info: [
+        { type: "flow", title: "🗺️ Conversation map · a discussion", lanes: ["Lisa", "Emre"], av: ["f1", "m3"], steps: [
+          { s: 0, fr: "Ich finde, im Zentrum sollen keine Autos fahren.", en: "I think no cars should drive in the centre." },
+          { s: 1, fr: "Das sehe ich anders. Die Geschäfte brauchen Kunden.", en: "I see it differently. The shops need customers." },
+          { s: 0, fr: "Ja, aber die Kunden können mit dem Bus kommen.", en: "Yes, but customers can come by bus." },
+          { s: 1, fr: "Da hast du recht. Aber man muss mehr Busse haben.", en: "You're right there. But you need more buses.", alt: ["Das stimmt nicht.", "Genau!"] },
+          { s: 0, fr: "Genau! Das finde ich auch.", en: "Exactly! I think so too." }
+        ] },
+        { type: "scale", title: "👍 Agree ↔ disagree", colors: ["#1f8a4c", "#d0263d"], items: [
+          { v: 4, fr: "Genau! Das finde ich auch.", en: "Exactly! I think so too.", pic: "🙌" }, { v: 28, fr: "Da hast du recht.", en: "You're right.", pic: "👍" },
+          { v: 52, fr: "Ja, aber …", en: "Yes, but …", pic: "🤔" }, { v: 76, fr: "Das sehe ich anders.", en: "I see it differently.", pic: "🙅" }, { v: 96, fr: "Das stimmt nicht!", en: "That's not true!", pic: "👎" }
+        ], ends: ["zustimmen", "widersprechen"] }
+      ],
+      widget: {
+        type: "combo", label: "Your opinion on a rule · pick a rule and an opinion",
+        rows: [{ k: "auto", label: "🚗 keine Autos im Zentrum" }, { k: "helm", label: "⛑️ Helmpflicht für Radfahrer" }, { k: "laut", label: "🤫 ab 22 Uhr leise sein" }],
+        cols: [{ k: "gut", label: "👍 gut" }, { k: "schlecht", label: "👎 nicht gut" }, { k: "aber", label: "🤔 ja, aber …" }],
+        out: {
+          "auto|gut": ["Ich finde, das ist eine gute Regel. Die Luft ist dann besser.", "I think it's a good rule. The air is better then."], "auto|schlecht": ["Ich finde das nicht gut. Viele Menschen brauchen ein Auto.", "I don't think it's good. Many people need a car."], "auto|aber": ["Ja, aber man muss dann mehr Busse haben.", "Yes, but then you need more buses."],
+          "helm|gut": ["Ich glaube, ein Helm ist wichtig. Er schützt den Kopf.", "I think a helmet is important. It protects your head."], "helm|schlecht": ["Meiner Meinung nach muss das jeder selbst entscheiden.", "In my opinion everyone should decide for themselves.", "Meiner Meinung nach + verb!"], "helm|aber": ["Ja, aber für Kinder finde ich das richtig.", "Yes, but for children I think it's right."],
+          "laut|gut": ["Das finde ich richtig. Die Nachbarn müssen schlafen.", "I think that's right. The neighbours have to sleep."], "laut|schlecht": ["Das finde ich blöd. Am Wochenende will man auch feiern!", "I think that's stupid. At the weekend you want to party too!"], "laut|aber": ["Ja, aber am Samstag darf es auch mal später sein.", "Yes, but on Saturdays it can be later sometimes."]
+        }
+      }
+    }
+  ],
+
+  expressions: [
+    { fn: "Über Regeln sprechen", fnEn: "talking about rules", icon: "📜", items: [
+      ["Hier darf man (nicht) …", "You can('t) … here.", "std", true],
+      ["Man muss …", "You have to …", "std", true],
+      ["Darf ich hier …?", "May I … here?", "std", true],
+      ["Das ist verboten / erlaubt.", "That's forbidden / allowed.", "std"],
+      ["Das müssen Sie nicht.", "You don't have to.", "sie"]
+    ] },
+    { fn: "Die Meinung sagen", fnEn: "giving your opinion", icon: "💬", items: [
+      ["Ich finde / glaube / meine, …", "I think / believe …", "std", true],
+      ["Meiner Meinung nach ist das …", "In my opinion that's …", "std"],
+      ["Das finde ich gut / richtig / blöd.", "I think that's good / right / stupid.", "std", true],
+      ["Was meinst du? / Was meinen Sie?", "What do you think?", "std", true]
+    ] },
+    { fn: "Zustimmen und widersprechen", fnEn: "agreeing and disagreeing", icon: "⚖️", items: [
+      ["Das stimmt. / Da hast du recht.", "That's true. / You're right.", "std", true],
+      ["Genau! Das finde ich auch.", "Exactly! I think so too.", "std"],
+      ["Ja, aber …", "Yes, but …", "std", true],
+      ["Das sehe ich anders. / Das stimmt nicht.", "I see it differently. / That's not true.", "std", true]
+    ] }
+  ],
+
+  sounds: {
+    intro: "[[müssen]] has <b>ü</b> (rounded lips!) in the infinitive and plural, but <b>u</b> in the singular: [[ich muss]], [[du musst]] → [[wir müssen]]. Same pattern for [[dürfen]]: [[ich darf]] → [[wir dürfen]].",
+    letters: [
+      { l: "ü (short)", name: "[ʏ] · müssen", tip: "Say ‘i’ (as in ‘bit’) with rounded lips: [[müssen]], [[ihr müsst]], [[dürfen]], [[ihr dürft]].", ex: ["müssen", "ihr müsst", "dürfen", "ihr dürft"] },
+      { l: "u (short)", name: "[ʊ] · muss", tip: "Short u as in ‘put’: [[ich muss]], [[du musst]], [[die Luft]].", ex: ["ich muss", "du musst", "die Luft", "der Bus"] },
+      { l: "a / ü", name: "darf / dürfen", tip: "Singular a, plural ü: [[ich darf]] · [[wir dürfen]].", ex: ["ich darf", "du darfst", "wir dürfen", "sie dürfen"] }
+    ],
+    pairs: [
+      { a: ["ich muss", "I must"], b: ["wir müssen", "we must"], note: "u / ü" },
+      { a: ["Du darfst nicht gehen.", "You mustn't go."], b: ["Du musst nicht gehen.", "You don't have to go."], note: "darf / muss" },
+      { a: ["laut", "loud"], b: ["leise", "quiet"], note: "" },
+      { a: ["erlaubt", "allowed"], b: ["verboten", "forbidden"], note: "" },
+      { a: ["Das stimmt.", "That's true."], b: ["Das stimmt nicht.", "That's not true."], note: "" }
+    ]
+  },
+  classify: {
+    label: "👂 erlaubt oder verboten?", q: "Listen: is it allowed or forbidden?",
+    options: ["✅ erlaubt", "⛔ verboten"],
+    items: [{ say: "Hier darf man parken.", a: 0 }, { say: "Hier darf man nicht rauchen.", a: 1 }, { say: "Hunde dürfen mitkommen.", a: 0 }, { say: "Fotografieren ist verboten.", a: 1 }, { say: "Du darfst bei Rot nicht gehen.", a: 1 }, { say: "Im Park darf man grillen.", a: 0 }, { say: "Essen und Trinken verboten!", a: 1 }, { say: "Ihr dürft jetzt spielen.", a: 0 }]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Emre darf zwei Minuten vor der Feuerwehrzufahrt parken.", ok: false, explain: "« Hier darf man nie parken, auch nicht zwei Minuten. »" },
+    { type: "mcq", tag: "Dialog 1", q: "Was muss Emre bezahlen?", options: ["nichts", "zwanzig Euro", "das Parkhaus"], answer: 0 },
+    { type: "tf", tag: "Dialog 2", s: "Selin will bei Rot über die Straße gehen.", ok: true },
+    { type: "mcq", tag: "Dialog 3", q: "Wo müssen die Fahrräder stehen?", options: ["im Keller", "im Flur", "im Hof"], answer: 0 },
+    { type: "tf", tag: "Dialog 3", s: "Amaka muss das Treppenhaus putzen.", ok: false, explain: "« Nein, das müssen Sie nicht. Das macht eine Firma. »" },
+    { type: "mcq", tag: "Dialog 4", q: "Wer findet die Regel nicht gut?", options: ["Emre", "Lisa", "Tomás"], answer: 0 },
+    { type: "mcq", tag: "Dialog 5", q: "Wie oft darf Chidi im Homeoffice arbeiten?", options: ["zwei Tage pro Woche", "jeden Tag", "nie"], answer: 0 },
+    { type: "fill", tag: "dürfen", sentence: "Hier ___ man nicht rauchen.", options: ["darf", "dürft", "darfst"], answer: 0 },
+    { type: "fill", tag: "dürfen", sentence: "___ ich das Fenster aufmachen?", options: ["Darf", "Darfe", "Dürfe"], answer: 0 },
+    { type: "fill", tag: "dürfen", sentence: "Kinder ___ nicht allein Auto fahren.", options: ["dürfen", "darfen", "darf"], answer: 0 },
+    { type: "fill", tag: "müssen", sentence: "Ich ___ jetzt nach Hause gehen.", options: ["muss", "musse", "müsse"], answer: 0 },
+    { type: "fill", tag: "müssen", sentence: "___ du morgen arbeiten?", options: ["Musst", "Müsst", "Muss"], answer: 0 },
+    { type: "fill", tag: "müssen", sentence: "Ihr ___ den Müll trennen.", options: ["müsst", "müssen", "musst"], answer: 0 },
+    { type: "fill", tag: "darf / muss nicht", sentence: "Das Museum ist gratis. Man ___ nicht bezahlen.", options: ["muss", "darf", "will"], answer: 0 },
+    { type: "fill", tag: "darf / muss nicht", sentence: "Achtung! Hier ___ man nicht schwimmen. Es ist gefährlich.", options: ["darf", "muss", "möchte"], answer: 0 },
+    { type: "fill", tag: "Meinung", sentence: "Ich finde, die Regel ___ gut.", options: ["ist", "gut ist", "sein"], answer: 0 },
+    { type: "type", tag: "müssen", q: "Make a sentence: man / den Müll trennen / müssen", answers: ["Man muss den Müll trennen."] },
+    { type: "type", tag: "dürfen", q: "Translate: You mustn't park here. (man)", answers: ["Hier darf man nicht parken.", "Man darf hier nicht parken."] },
+    { type: "reply", tag: "Meinung", prompt: "Ich finde, Rauchen soll überall verboten sein.", options: ["Da hast du recht.", "Das darfst du recht.", "Ich muss recht."], answer: 0 },
+    { type: "reply", tag: "Regeln", prompt: "Darf ich hier mit meinem Hund rein?", options: ["Nein, leider nicht. Hunde sind hier verboten.", "Nein, Sie müssen nicht.", "Ja, Sie dürfen nicht."], answer: 0 },
+    { type: "reply", tag: "Regeln", prompt: "Muss ich morgen um acht kommen?", options: ["Nein, du musst nicht. Um zehn ist auch okay.", "Nein, du darfst nicht.", "Ja, du darfst nicht."], answer: 0 },
+    { type: "order", tag: "Bilden Sie den Satz", en: "On red you have to stop.", words: ["Bei", "Rot", "muss", "man", "stehen."] },
+    { type: "order", tag: "Bilden Sie den Satz", en: "In my opinion, that's wrong.", words: ["Meiner", "Meinung", "nach", "ist", "das", "falsch."] },
+    { type: "mcq", tag: "Wortschatz", q: "Ein rotes Schild mit einem Strich heißt …", options: ["verboten", "erlaubt", "Pflicht"], answer: 0 },
+    { type: "mcq", tag: "Wortschatz", q: "« You don't have to come. » = …", options: ["Du musst nicht kommen.", "Du darfst nicht kommen.", "Du sollst nicht kommen."], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What is not allowed at the swimming pool?", say: "Liebe Badegäste, im Schwimmbad darf man nicht rennen und nicht vom Beckenrand springen.", options: ["running and jumping from the edge", "swimming", "eating"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What must the guests do?", say: "Bitte beachten Sie: Alle Gäste müssen bis zehn Uhr das Zimmer verlassen.", options: ["leave the room by ten", "pay by ten", "have breakfast by ten"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "🏢 Neu im Haus", brief: "You've just moved in. Ask the caretaker about the house rules.", memo: ["Darf ich …?", "Muss ich …?", "Wo darf man …?"], partner: "m4", you: "f2",
+      turns: [
+        { them: "Willkommen im Haus! Haben Sie Fragen?", themEn: "Welcome to the building! Any questions?", hint: "Ask if you can leave your bike in the hallway.", you: "Ja. Darf ich mein Fahrrad im Flur abstellen?", youEn: "Yes. Can I leave my bike in the hallway?" },
+        { them: "Nein, leider nicht. Fahrräder müssen in den Keller.", themEn: "No, unfortunately not. Bikes have to go in the cellar.", hint: "Ask if you have to clean the stairs.", you: "Muss ich auch das Treppenhaus putzen?", youEn: "Do I have to clean the stairs too?" },
+        { them: "Nein, das müssen Sie nicht. Aber ab 22 Uhr muss man leise sein.", themEn: "No, you don't have to. But from 10 p.m. you have to be quiet.", hint: "Say: no problem, thank him.", you: "Kein Problem. Vielen Dank!", youEn: "No problem. Thanks a lot!" }
+      ] },
+    { title: "💬 Deine Meinung?", brief: "Discuss a new rule: « No mobile phones in the classroom ». Give and react to opinions.", memo: ["Ich finde, …", "Da hast du recht.", "Das sehe ich anders.", "Ja, aber …"], partner: "m1", you: "f1",
+      turns: [
+        { them: "Ab Montag dürfen wir im Kurs keine Handys benutzen. Was meinst du?", themEn: "From Monday we can't use phones in class. What do you think?", hint: "You think it's a good rule.", you: "Ich finde, das ist eine gute Regel.", youEn: "I think it's a good rule." },
+        { them: "Warum?", themEn: "Why?", hint: "You can concentrate better.", you: "Man kann sich besser konzentrieren.", youEn: "You can concentrate better." },
+        { them: "Ja, aber ich brauche das Wörterbuch auf dem Handy!", themEn: "Yes, but I need the dictionary on my phone!", hint: "You're right there, but you can use a book.", you: "Da hast du recht. Aber man kann auch ein Wörterbuch aus Papier benutzen.", youEn: "You're right. But you can also use a paper dictionary." }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Regeln für unseren Kurs", intro: "Write a list of rules for your German class (or a dream school) and discuss them.",
+      steps: [["Vorbereitung", ["In groups, collect rules: what is allowed, forbidden, necessary in class?", "Think of funny rules too!"]], ["Durchführung", ["Write 8 rules with [[dürfen]], [[nicht dürfen]], [[müssen]], [[nicht müssen]].", "Draw a sign for 2 of them."]], ["Präsentation", ["Present the rules. The class votes on each: [[Ich finde die Regel gut / blöd, …]]", "Make a final list: the class constitution!"]]],
+      phrases: ["Im Kurs muss man …", "Man darf (nicht) …", "Man muss nicht …", "Ich finde, …"],
+      model: { type: "card", style: "chalk", caption: "📋 Our class rules · tap a rule", title: "KURSREGELN · A1.2", sub: "von allen beschlossen", rows: [["1", "Man muss pünktlich sein.", "Man muss pünktlich sein."], ["2", "Man darf Fehler machen!", "Man darf Fehler machen!"], ["3", "Im Kurs darf man nicht telefonieren.", "Im Kurs darf man nicht telefonieren."], ["4", "Man muss nicht immer Hausaufgaben machen, aber es hilft.", "Man muss nicht immer Hausaufgaben machen, aber es hilft."], ["5", "Freitags muss jemand Kuchen mitbringen. 🍰", "Freitags muss jemand Kuchen mitbringen."]], foot: "Wir sprechen nur Deutsch! 🇩🇪" } }
+  ],
+  pruefung: {
+    skill: "Lesen, Teil 3", title: "Goethe A1 reading part 3: rules and signs",
+    about: "Many <b>Lesen Teil 3</b> texts are rules: at a swimming pool, a park, a library or a building. Statements check what you <b>may</b> or <b>must</b> do.",
+    tips: ["Watch the difference between [[nicht dürfen]] (forbidden) and [[nicht müssen]] (not necessary).", "Look for: [[verboten]], [[nicht erlaubt]], [[Bitte nicht …]], [[nur]], [[Pflicht]].", "Signs often use infinitives or nouns: [[Rauchen verboten]], [[Nicht füttern!]]"],
+    docs: [{ type: "card", style: "board", caption: "🪧 A sign at the city park", title: "PARKORDNUNG", sub: "Stadtpark Leipzig", rows: [["Hunde", "nur an der Leine"], ["Grillen", "nur auf der Grillwiese, nicht nach 22 Uhr"], ["Radfahren", "auf den Hauptwegen erlaubt"], ["Enten füttern", "bitte nicht!"], ["Müll", "bitte in die Mülleimer"]] }],
+    items: [
+      { type: "tf", s: "Hunde dürfen im Park frei laufen.", ok: false, explain: "nur an der Leine" },
+      { type: "tf", s: "Man darf überall im Park grillen.", ok: false, explain: "nur auf der Grillwiese" },
+      { type: "tf", s: "Man darf auf den Hauptwegen Fahrrad fahren.", ok: true },
+      { type: "tf", s: "Man soll die Enten nicht füttern.", ok: true },
+      { type: "tf", s: "Um 23 Uhr darf man noch grillen.", ok: false, explain: "nicht nach 22 Uhr" }
+    ]
+  },
+  spiel: {
+    title: "Schilder-Rätsel · what does the sign mean?",
+    intro: "Choose the sentence that matches the sign.",
+    items: [
+      { type: "mcq", q: "🚭", options: ["Hier darf man nicht rauchen.", "Hier muss man rauchen.", "Hier muss man nicht rauchen."], answer: 0 },
+      { type: "mcq", q: "⛑️ (blue)", options: ["Hier muss man einen Helm tragen.", "Hier darf man keinen Helm tragen.", "Hier muss man keinen Helm tragen."], answer: 0 },
+      { type: "mcq", q: "🐕 with a red bar", options: ["Hunde dürfen nicht rein.", "Hunde müssen rein.", "Hunde dürfen rein."], answer: 0 },
+      { type: "mcq", q: "🚲 (blue)", options: ["Hier dürfen Radfahrer fahren.", "Hier dürfen keine Radfahrer fahren.", "Radfahrer müssen hier parken."], answer: 0 },
+      { type: "mcq", q: "📵", options: ["Man darf hier nicht telefonieren.", "Man muss hier telefonieren.", "Man muss nicht telefonieren."], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "signs", title: "♻️ Mülltrennung in Deutschland · tap a bin", items: [
+      { pic: "📰", type: "ok", fr: "Papiertonne (blau): Zeitungen, Kartons", en: "paper bin (blue)" },
+      { pic: "🥫", type: "ok", fr: "Gelbe Tonne: Plastik, Dosen, Verpackungen", en: "yellow bin: packaging" },
+      { pic: "🍌", type: "ok", fr: "Biotonne (braun): Obst, Gemüse, Essensreste", en: "organic bin (brown)" },
+      { pic: "🗑️", type: "ok", fr: "Restmüll (grau oder schwarz): alles andere", en: "general waste" },
+      { pic: "🍾", type: "ok", fr: "Glascontainer: weiß, grün, braun", en: "bottle bank by colour" },
+      { pic: "🔄", type: "ok", fr: "Pfandflaschen: zurück in den Supermarkt", en: "deposit bottles: back to the shop" }
+    ], note: "Rules differ a little from town to town: check your local <b>Abfallkalender</b>." }
+  ],
+  culture: [
+    { icon: "🚦", kind: "Landeskunde", t: "Bei Rot stehen", d: "Crossing on red isn't a crime, but it costs a small fine in Germany, and many people wait anyway, especially when children are around: adults are expected to be a good example (<b>Vorbild</b>)." },
+    { icon: "🛣️", kind: "Landeskunde", t: "Die Autobahn", d: "Famous for having no general speed limit on many sections (there's a <b>Richtgeschwindigkeit</b>, a recommended 130 km/h). Austria and Switzerland have limits (130 and 120 km/h) and you need a <b>Vignette</b> (toll sticker or digital toll)." },
+    { icon: "🤫", kind: "Übrigens", t: "Ruhezeiten", d: "Many house rules set quiet hours: <b>Nachtruhe</b> from 10 p.m. to 6 or 7 a.m., and often a <b>Mittagsruhe</b> and Sunday rest. Noisy parties? Tell your neighbours in advance with a note in the stairwell: they'll usually be fine!" },
+    { icon: "🇨🇭", kind: "D-A-CH", t: "Regeln in der Schweiz", d: "Switzerland is known for strict everyday rules: rubbish bags you must pay for (<b>Gebührensäcke</b>), quiet Sundays, and in some buildings no flushing the toilet late at night (a myth? partly!)." },
+    { icon: "🙃", kind: "Klischee?", t: "« Germans love rules. »", d: "There are many rules, and people do often follow them: but Germans also love to <b>discuss</b> them. Debates about speed limits, smoking bans or shop opening hours can go on for years!" }
+  ],
+  tips: [
+    { icon: "⚠️", t: "must not = darf nicht", d: "English ‘must not’ → German [[darf nicht]]. German [[muss nicht]] = don't have to." },
+    { icon: "👤", t: "man = everybody", d: "Rules use [[man]] + er-form: [[Man darf …]] · [[Man muss …]]" },
+    { icon: "💬", t: "Ich finde, + verb in 2nd position", d: "[[Ich finde, die Regel ist gut.]] (Not: … die Regel gut ist.)" }
+  ],
+  mistakes: [
+    ["Ich darfe hier parken.", "Ich darf hier parken.", "ich darf (no ending)"],
+    ["Er musst arbeiten.", "Er muss arbeiten.", "er muss"],
+    ["Ich muss arbeiten heute.", "Ich muss heute arbeiten.", "infinitive at the end"],
+    ["You mustn't smoke → Du musst nicht rauchen.", "Du darfst nicht rauchen.", "mustn't = darf nicht"],
+    ["Man müssen den Müll trennen.", "Man muss den Müll trennen.", "man + er-form"],
+    ["Ich finde, die Regel gut ist.", "Ich finde, die Regel ist gut.", "main clause word order"],
+    ["Ich bin recht.", "Ich habe recht. / Du hast recht.", "recht haben"],
+    ["Meiner Meinung nach das ist falsch.", "Meiner Meinung nach ist das falsch.", "verb in position 2"]
   ]
 });
 </script><script>// Wiederholung: one page to search and revise the whole course (vocabulary, grammar, expressions, common mistakes).
