@@ -2639,7 +2639,7 @@ window.TEST = {
   const G = { m: "masculine · der", f: "feminine · die", n: "neuter · das", pl: "plural · die" };
   const fr = (txt, cls = "", g = "") => `<span class="fr ${cls} ${g ? "g-" + g : ""}" lang="de">${esc(txt)}</span>`;
   // [[Text]] · [[Text|shown]] · [[m:der Tisch]] (gender-coloured) inside prose → tappable German
-  const tz = (html) => String(html).replace(/\[\[(?:(m|f|n|pl):)?([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, g, say, show) => `<b class="say ${g ? "g-" + g : ""}" lang="de" data-say="${esc(say)}">${show || say}</b>`).replace(/~~([^~]+)~~/g, "<s>$1</s>");
+  const tz = (html) => String(html).replace(/\[\[(?:(m|f|n|pl):)?([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, g, say, show) => `<b class="say ${g ? "g-" + g : ""}" lang="de" data-say="${esc(say.replace(/<[^>]+>/g, ""))}">${show || say}</b>`).replace(/~~([^~]+)~~/g, "<s>$1</s>");
   const low = (s) => s.toLocaleLowerCase("de");
   const norm = (s) => low(String(s)).replace(/[’‘`´]/g, "'").replace(/[.,!?¿;:"“”«»()…\–—]/g, " ").replace(/\s*'\s*/g, "'").replace(/\s+/g, " ").trim();
   const bare = (s) => norm(s).replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ae/g, "a").replace(/oe/g, "o").replace(/ue/g, "u");

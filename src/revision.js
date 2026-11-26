@@ -6,7 +6,7 @@
   let S = {}; try { S = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { S = {}; }
   const W = S.words || {};
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const tz = h => String(h).replace(/\[\[(?:(m|f|n|pl):)?([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, g, say, show) => `<b class="say ${g ? "g-" + g : ""}" lang="de" data-say="${esc(say)}">${show || say}</b>`).replace(/~~([^~]+)~~/g, "<s>$1</s>");
+  const tz = h => String(h).replace(/\[\[(?:(m|f|n|pl):)?([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, g, say, show) => `<b class="say ${g ? "g-" + g : ""}" lang="de" data-say="${esc(say.replace(/<[^>]+>/g, ""))}">${show || say}</b>`).replace(/~~([^~]+)~~/g, "<s>$1</s>");
   const strip = h => String(h).replace(/<[^>]+>/g, "").replace(/\[\[(?:(?:m|f|pl):)?([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, a, b) => b || a);
   const bare = s => String(s).toLocaleLowerCase("de").replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ae/g, "a").replace(/oe/g, "o").replace(/ue/g, "u").replace(/[’']/g, "'");
   const G = { m: "der", f: "die", n: "das", pl: "Pl." };
