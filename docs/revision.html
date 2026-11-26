@@ -5550,7 +5550,7 @@ LESSONS.push({
     letters: [
       { l: "-er", name: "[ɐ] · Winter", tip: "Don't roll the r at the end: [[der Winter]] sounds like ‘Winta’. Same in [[Oktober]], [[Sommer]], [[Feuer]].", ex: ["der Winter", "der Sommer", "der Oktober", "das Feuerwerk"] },
       { l: "Juni / Juli", name: "n / l", tip: "Easy to confuse! On the phone people say [[Juno]] and [[Julei]] to be clear.", ex: ["im Juni", "im Juli", "Juno", "Julei"] },
-      { l: "ei · ie", name: "[aɪ] · [iː]", tip: "[[ei]] = ‘eye’: [[Mai]] (spelt ai!), [[geblieben]]? No: there it's [[ie]] = ‘ee’. [[bleiben]] (ei) → [[geblieben]] (ie).", ex: ["bleiben", "geblieben", "schreiben", "geschrieben"] }
+      { l: "ei · ie", name: "[aɪ] · [iː]", tip: "<b>ei</b> (and <b>ai</b> in [[Mai]]) = ‘eye’; <b>ie</b> = long ‘ee’. Many participles switch: [[bleiben]] (ei) → [[geblieben]] (ie), [[schreiben]] → [[geschrieben]].", ex: ["bleiben", "geblieben", "schreiben", "geschrieben"] }
     ],
     pairs: [
       { a: ["im Juni", "in June"], b: ["im Juli", "in July"], note: "n / l" },
@@ -5670,6 +5670,1183 @@ LESSONS.push({
     ["in Mai", "im Mai", "im + month"],
     ["am Sommer", "im Sommer", "im + season"],
     ["in 2024 war ich in Wien", "2024 war ich in Wien.", "year: no preposition"]
+  ]
+});
+</script><script>// Lektion 13 · Wie komme ich zum Bahnhof? (Menschen A1, Modul 5, book pp. 75–78: Wege beschreiben)
+// Topic: places and institutions in town · asking the way and giving directions · asking for help
+// Grammar: local prepositions + Dativ (Wo? — in, an, auf, neben, vor, hinter, über, unter, zwischen) · zu / bei / von + Dativ
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l13", rubrique: 5, num: 13,
+  title: "How do I get to the station?",
+  titleFr: "Wie komme ich zum Bahnhof?",
+  pages: "Book pp. 75–78 · Wege beschreiben",
+  opener: { fr: "Entschuldigung, wie komme ich zum Hotel? — Gehen Sie geradeaus und dann die zweite Straße links.", en: "Excuse me, how do I get to the hotel? — Go straight on and then take the second street on the left." },
+  hero: { scene: "ville", people: { "Emre": "m3", "Herr Schulz": "m4", "Frau Schulz": "f6" } },
+  situations: [
+    ["🏙️", "In der Stadt", "places: [[der Bahnhof]], [[die Post]], [[die Bank]], [[das Rathaus]], [[das Museum]], [[die Apotheke]], [[das Krankenhaus]]…"],
+    ["🧭", "Nach dem Weg fragen", "[[Entschuldigung, wie komme ich zum Bahnhof?]] · [[Wo ist hier eine Apotheke?]]"],
+    ["➡️", "Den Weg beschreiben", "[[Gehen Sie geradeaus.]] · [[Nehmen Sie die erste Straße rechts.]] · [[Es ist auf der linken Seite.]]"],
+    ["📍", "Wo ist …?", "position: [[neben der Post]], [[vor dem Bahnhof]], [[zwischen der Bank und dem Café]]"],
+    ["🧩", "Präpositionen + Dativ", "[[der]] → [[dem]], [[die]] → [[der]], [[das]] → [[dem]] · [[zu dem]] = [[zum]], [[zu der]] = [[zur]]"]
+  ],
+  goals: [
+    "Name places and institutions in town with their articles",
+    "Ask the way politely: [[Entschuldigung, wie komme ich zum Rathaus?]] · [[Ist das weit?]]",
+    "Give and understand directions: [[geradeaus]], [[links]], [[rechts]], [[die erste / zweite Straße]], [[bis zur Ampel]], [[über die Kreuzung]]",
+    "Say where something is with prepositions + <b>Dativ</b>: [[Die Bank ist neben dem Kino.]] · [[Das Café ist an der Ecke.]]",
+    "Use [[zum]] / [[zur]] for destinations: [[zum Bahnhof]], [[zur Post]]",
+    "Ask for help and thank someone: [[Können Sie mir helfen?]] · [[Vielen Dank! — Gern geschehen.]]"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "asking the way · giving directions · asking for help"],
+    ["🧩", "Grammatik", "Wo? + Dativ: in, an, auf, neben, vor, hinter, über, unter, zwischen · zum / zur · beim · vom"],
+    ["🗂️", "Wortschatz", "places in town · directions · street words"],
+    ["🔊", "Aussprache", "the ending -m vs -n: dem / den · the ch in rechts, nächste"],
+    ["⭐", "The phrase to learn first", "[[Entschuldigung, wie komme ich zum Bahnhof? — Immer geradeaus, dann links. — Vielen Dank!]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "Where's the hotel?", titleFr: "Am Bahnhof · Wie kommen wir zum Hotel?",
+      note: "An older couple from Hamburg asks Emre the way. Listen to the directions and to [[zum]] (zu + dem).",
+      scene: "ville", people: { "Herr Schulz": "m4", "Emre": "m3", "Frau Schulz": "f6" },
+      lines: [
+        ["Herr Schulz", "Entschuldigung, können Sie uns helfen? Wie kommen wir zum Hotel Parkblick?", "Excuse me, can you help us? How do we get to the Hotel Parkblick?"],
+        ["Emre", "Zum Hotel Parkblick? Gehen Sie hier die Hauptstraße immer geradeaus.", "To the Hotel Parkblick? Go straight along the main street here."],
+        ["Frau Schulz", "Immer geradeaus. Und dann?", "Straight on. And then?"],
+        ["Emre", "Dann nehmen Sie die zweite Straße links, die Schillerstraße. Gehen Sie bis zur Goethestraße.", "Then take the second street on the left, Schillerstraße. Go as far as Goethestraße."],
+        ["Herr Schulz", "Ist das weit?", "Is it far?"],
+        ["Emre", "Nein, nur zehn Minuten zu Fuß. Das Hotel ist auf der rechten Seite, gegenüber vom Rathaus.", "No, only ten minutes on foot. The hotel is on the right, opposite the town hall."],
+        ["Frau Schulz", "Vielen Dank!", "Thank you very much!"],
+        ["Emre", "Gern geschehen! Einen schönen Aufenthalt!", "You're welcome! Enjoy your stay!"]
+      ],
+      glossary: [["Wie komme ich zum …?", "How do I get to the …?"], ["geradeaus", "straight on"], ["die zweite Straße links", "the second street on the left"], ["bis zur …", "as far as the …"], ["gegenüber vom Rathaus", "opposite the town hall"], ["Gern geschehen!", "You're welcome!"]]
+    },
+    {
+      id: "d2", n: 2, title: "Is there a pharmacy near here?", titleFr: "In der Stadt · Wo ist hier eine Apotheke?",
+      note: "Yuki has a headache and needs a pharmacy. Listen to the prepositions with the Dativ: [[an der Ecke]], [[neben dem Supermarkt]].",
+      scene: "rue", people: { "Yuki": "f2", "Passantin": "f5" },
+      lines: [
+        ["Yuki", "Entschuldigung, ist hier in der Nähe eine Apotheke?", "Excuse me, is there a pharmacy near here?"],
+        ["Passantin", "Ja, gleich da vorne, an der Ecke. Neben dem Supermarkt.", "Yes, just up ahead, on the corner. Next to the supermarket."],
+        ["Yuki", "Neben dem Supermarkt … Und muss ich über die Straße?", "Next to the supermarket … And do I have to cross the road?"],
+        ["Passantin", "Ja, gehen Sie hier an der Ampel über die Straße. Dann sehen Sie sie schon.", "Yes, cross the road here at the traffic lights. Then you'll see it."],
+        ["Yuki", "Ist sie jetzt geöffnet?", "Is it open now?"],
+        ["Passantin", "Ich glaube, bis acht Uhr. Gute Besserung!", "I think until eight. Get well soon!"]
+      ],
+      glossary: [["in der Nähe", "nearby"], ["an der Ecke", "on the corner"], ["neben dem Supermarkt", "next to the supermarket"], ["die Ampel", "the traffic lights"], ["über die Straße gehen", "to cross the road"]]
+    },
+    {
+      id: "d3", n: 3, title: "At the tourist information", titleFr: "In der Touristeninformation · Haben Sie einen Stadtplan?",
+      note: "Tomás's parents visit Leipzig. Tomás asks at the tourist office. Listen to [[im]] (in dem), [[am]] (an dem), [[zur]] and [[vom]].",
+      scene: "kiosque", staff: "Mitarbeiterin", people: { "Mitarbeiterin": "f7", "Tomás": "m1" },
+      lines: [
+        ["Tomás", "Guten Tag! Haben Sie einen Stadtplan für meine Eltern? Auf Spanisch?", "Hello! Do you have a city map for my parents? In Spanish?"],
+        ["Mitarbeiterin", "Ja, hier, bitte. Der Plan ist kostenlos.", "Yes, here you are. The map is free."],
+        ["Tomás", "Danke. Wo ist das Bach-Museum?", "Thanks. Where's the Bach Museum?"],
+        ["Mitarbeiterin", "Am Thomaskirchhof, direkt gegenüber von der Thomaskirche. Schauen Sie, hier auf dem Plan.", "On the Thomaskirchhof, directly opposite St Thomas Church. Look, here on the map."],
+        ["Tomás", "Und wie kommen wir vom Museum zur Oper?", "And how do we get from the museum to the opera?"],
+        ["Mitarbeiterin", "Zu Fuß. Gehen Sie über den Markt und dann immer geradeaus bis zum Augustusplatz. Die Oper ist auf dem Platz.", "On foot. Walk across the market square and then straight on to Augustusplatz. The opera house is on the square."]
+      ],
+      glossary: [["der Stadtplan", "the city map"], ["kostenlos", "free (of charge)"], ["gegenüber von", "opposite"], ["vom Museum zur Oper", "from the museum to the opera"], ["der Platz", "the square"]]
+    },
+    {
+      id: "d4", n: 4, title: "How do I find your flat?", titleFr: "Am Telefon · Wie finde ich dich?",
+      note: "Malte is coming to Amaka's for the first time. Listen to where things are: [[vor dem Haus]], [[zwischen der Bäckerei und dem Café]], [[im dritten Stock]].",
+      scene: "rue", people: { "Malte": "m2", "Amaka": "f4" }, phone: ["Malte", "Amaka"],
+      lines: [
+        ["Malte", "Amaka, ich bin an der Haltestelle Lindenstraße. Wie komme ich zu dir?", "Amaka, I'm at the Lindenstraße stop. How do I get to your place?"],
+        ["Amaka", "Siehst du die Bäckerei? Geh an der Bäckerei vorbei und dann die nächste Straße rechts.", "Can you see the bakery? Go past the bakery and then take the next street on the right."],
+        ["Malte", "Okay, ich bin jetzt in der Lindenstraße. Welche Hausnummer?", "OK, I'm in Lindenstraße now. Which house number?"],
+        ["Amaka", "Nummer zwölf. Das Haus ist zwischen der Bäckerei und dem Café. Vor dem Haus steht ein grünes Fahrrad.", "Number twelve. The building is between the bakery and the café. There's a green bike in front of the building."],
+        ["Malte", "Ah, ich sehe es! Und wo wohnst du?", "Ah, I can see it! And where do you live?"],
+        ["Amaka", "Im dritten Stock, links. Klingel bei Okafor!", "On the third floor, on the left. Ring the bell marked Okafor!"]
+      ],
+      glossary: [["Wie komme ich zu dir?", "How do I get to your place?"], ["an … vorbei", "past …"], ["zwischen … und …", "between … and …"], ["vor dem Haus", "in front of the building"], ["im dritten Stock", "on the third floor"], ["klingeln", "to ring (the bell)"]]
+    },
+    {
+      id: "d5", n: 5, title: "Where are my keys?", titleFr: "Zu Hause · Wo ist mein Schlüssel?",
+      note: "Lisa is late and can't find her keys. Listen to prepositions with furniture: [[auf dem Tisch]], [[unter dem Sofa]], [[in der Tasche]].",
+      scene: "appartement", people: { "Lisa": "f1", "Jonas": "m5" },
+      lines: [
+        ["Lisa", "Jonas, wo ist mein Schlüssel? Ich muss los!", "Jonas, where's my key? I have to go!"],
+        ["Jonas", "Liegt er nicht auf dem Tisch?", "Isn't it on the table?"],
+        ["Lisa", "Nein, auf dem Tisch ist nur die Zeitung. Und in der Tasche ist er auch nicht.", "No, there's only the newspaper on the table. And it's not in my bag either."],
+        ["Jonas", "Hast du unter dem Sofa geschaut? Da ist doch immer alles!", "Have you looked under the sofa? Everything always ends up there!"],
+        ["Lisa", "Nein … Ah, hier! Er ist hinter dem Kissen. Danke!", "No … Ah, here! It's behind the cushion. Thanks!"],
+        ["Jonas", "Und deine Brille? Die ist über dir, auf dem Kopf!", "And your glasses? They're above you, on your head!"]
+      ],
+      glossary: [["der Schlüssel", "the key"], ["auf dem Tisch", "on the table"], ["unter dem Sofa", "under the sofa"], ["hinter dem Kissen", "behind the cushion"], ["über", "above"]]
+    }
+  ],
+
+  vocab: [
+    { t: "der Bahnhof", pl: "die Bahnhöfe", g: "m", en: "the station", pic: "🚉", cat: "Orte", note: "[[zum Bahnhof]]" },
+    { t: "die Post", g: "f", en: "the post office", pic: "📮", cat: "Orte", note: "[[zur Post]]" },
+    { t: "die Bank", pl: "die Banken", g: "f", en: "the bank", pic: "🏦", cat: "Orte", note: "careful: [[die Bank]] (bench) pl. [[die Bänke]]" },
+    { t: "das Rathaus", pl: "die Rathäuser", g: "n", en: "the town hall", pic: "🏛️", cat: "Orte" },
+    { t: "das Museum", pl: "die Museen", g: "n", en: "the museum", pic: "🖼️", cat: "Orte" },
+    { t: "die Apotheke", pl: "die Apotheken", g: "f", en: "the pharmacy", pic: "💊", cat: "Orte" },
+    { t: "das Krankenhaus", pl: "die Krankenhäuser", g: "n", en: "the hospital", pic: "🏥", cat: "Orte" },
+    { t: "die Polizei", g: "f", en: "the police", pic: "🚓", cat: "Orte" },
+    { t: "das Hotel", pl: "die Hotels", g: "n", en: "the hotel", pic: "🏨", cat: "Orte" },
+    { t: "die Kirche", pl: "die Kirchen", g: "f", en: "the church", pic: "⛪", cat: "Orte" },
+    { t: "die Schule", pl: "die Schulen", g: "f", en: "the school", pic: "🏫", cat: "Orte" },
+    { t: "der Supermarkt", pl: "die Supermärkte", g: "m", en: "the supermarket", pic: "🛒", cat: "Orte" },
+    { t: "die Bäckerei", pl: "die Bäckereien", g: "f", en: "the bakery", pic: "🥨", cat: "Orte" },
+    { t: "das Kino", pl: "die Kinos", g: "n", en: "the cinema", pic: "🎬", cat: "Orte" },
+    { t: "der Park", pl: "die Parks", g: "m", en: "the park", pic: "🌳", cat: "Orte" },
+    { t: "die Touristeninformation", pl: "die Touristeninformationen", g: "f", en: "the tourist office", pic: "ℹ️", cat: "Orte" },
+    { t: "die Straße", pl: "die Straßen", g: "f", en: "the street, road", pic: "🛣️", cat: "Auf der Straße" },
+    { t: "der Platz", pl: "die Plätze", g: "m", en: "the square", pic: "⛲", cat: "Auf der Straße" },
+    { t: "die Ecke", pl: "die Ecken", g: "f", en: "the corner", pic: "📐", cat: "Auf der Straße", note: "[[an der Ecke]]" },
+    { t: "die Ampel", pl: "die Ampeln", g: "f", en: "the traffic lights", pic: "🚦", cat: "Auf der Straße" },
+    { t: "die Kreuzung", pl: "die Kreuzungen", g: "f", en: "the crossroads", pic: "✚", cat: "Auf der Straße" },
+    { t: "die Brücke", pl: "die Brücken", g: "f", en: "the bridge", pic: "🌉", cat: "Auf der Straße" },
+    { t: "der Stadtplan", pl: "die Stadtpläne", g: "m", en: "the city map", pic: "🗺️", cat: "Auf der Straße" },
+    { t: "der Weg", pl: "die Wege", g: "m", en: "the way, path", pic: "🧭", cat: "Auf der Straße" },
+    { t: "geradeaus", en: "straight on", pic: "⬆️", cat: "Richtungen" },
+    { t: "links", en: "(on the) left", pic: "⬅️", cat: "Richtungen", note: "[[auf der linken Seite]]" },
+    { t: "rechts", en: "(on the) right", pic: "➡️", cat: "Richtungen", note: "[[die erste Straße rechts]]" },
+    { t: "weit", en: "far", pic: "🔭", cat: "Richtungen", note: "[[Ist das weit?]]" },
+    { t: "in der Nähe", en: "nearby", pic: "📍", cat: "Richtungen" },
+    { t: "gegenüber", en: "opposite", pic: "↔️", cat: "Richtungen", note: "[[gegenüber vom Rathaus]]" },
+    { t: "der Schlüssel", pl: "die Schlüssel", g: "m", en: "the key", pic: "🔑", cat: "Zu Hause" },
+    { t: "das Kissen", pl: "die Kissen", g: "n", en: "the cushion, pillow", pic: "🛋️", cat: "Zu Hause" },
+    { t: "der Stock", pl: "die Stockwerke", g: "m", en: "the floor, storey", pic: "🏢", cat: "Zu Hause", note: "[[im zweiten Stock]]" },
+    { t: "helfen", en: "to help", pic: "🤝", cat: "Verben", note: "[[du hilfst]] · [[Können Sie mir helfen?]]" },
+    { t: "suchen", en: "to look for", pic: "🔍", cat: "Verben" },
+    { t: "finden", en: "to find", pic: "🎯", cat: "Verben" }
+  ],
+
+  grammar: [
+    {
+      id: "g-weg",
+      title: "Asking the way and giving directions",
+      body: [
+        "Ask politely: [[Entschuldigung, wie komme ich zum Bahnhof?]] · [[Wo ist hier eine Apotheke?]] · [[Gibt es hier in der Nähe eine Bank?]] · [[Ist das weit?]]",
+        "Give directions with the <b>Sie</b> imperative (verb first, then [[Sie]]): [[Gehen Sie geradeaus.]] · [[Nehmen Sie die erste Straße links.]] · [[Gehen Sie über die Kreuzung.]] To a friend: [[Geh geradeaus.]] · [[Nimm die zweite Straße rechts.]]",
+        "Say where it is: [[Es ist auf der linken / rechten Seite.]] · [[an der Ecke]] · [[gegenüber vom Rathaus]] · [[bis zur Ampel]] · [[an … vorbei]]."
+      ],
+      info: [
+        { type: "map", title: "🗺️ Stadtplan · tap a place · then play « Wo bin ich? »", map: {
+          streets: [{ p: [[0, 138], [400, 138]], name: "Hauptstraße", dx: -120, dy: 13, w: 14 }, { p: [[156, 0], [156, 260]], name: "Bahnhofstraße", dy: 82 }, { p: [[156, 46], [400, 46]], name: "Goethestraße" }, { p: [[312, 46], [312, 260]], name: "Schillerstraße", dy: 70 }, { p: [[156, 230], [312, 230]], name: "Parkweg" }],
+          parks: [[164, 190, 140, 32]],
+          places: [
+            { id: "bahnhof", name: "Bahnhof", pic: "🚉", x: 26, y: 186, say: "der Bahnhof" },
+            { id: "supermarkt", name: "Supermarkt", pic: "🛒", x: 100, y: 102, say: "der Supermarkt" },
+            { id: "schule", name: "Schule", pic: "🏫", x: 100, y: 176, say: "die Schule" },
+            { id: "post", name: "Post", pic: "📮", x: 182, y: 104, say: "die Post" },
+            { id: "rathaus", name: "Rathaus", pic: "🏛️", x: 264, y: 78, say: "das Rathaus" },
+            { id: "hotel", name: "Hotel", pic: "🏨", x: 350, y: 78, say: "das Hotel" },
+            { id: "apotheke", name: "Apotheke", pic: "💊", x: 284, y: 168, say: "die Apotheke" },
+            { id: "museum", name: "Museum", pic: "🖼️", x: 352, y: 198, say: "das Museum" }
+          ],
+          here: [30, 138],
+          route: [[30, 138], [312, 138], [312, 46], [338, 46]]
+        },
+          steps: [
+            { mini: "toutdroit", fr: "Gehen Sie die Hauptstraße immer geradeaus.", en: "Go straight along the main street." },
+            { mini: "gauche", fr: "Nehmen Sie die zweite Straße links, die Schillerstraße.", en: "Take the second street on the left, Schillerstraße." },
+            { mini: "toutdroit", fr: "Gehen Sie bis zur Goethestraße.", en: "Go as far as Goethestraße." },
+            { mini: "droite", fr: "Das Hotel ist auf der rechten Seite, gegenüber vom Rathaus.", en: "The hotel is on the right, opposite the town hall." }
+          ],
+          quiz: [
+            { say: "Gehen Sie geradeaus und nehmen Sie die erste Straße links. Es ist gleich auf der rechten Seite.", answer: "post", en: "Straight on, first left, right away on the right." },
+            { say: "Nehmen Sie die zweite Straße rechts. Es ist auf der linken Seite, vor dem Parkweg.", answer: "museum", en: "Second right; on the left, before Parkweg." },
+            { say: "Gehen Sie immer geradeaus bis zur Schillerstraße. Es ist an der Ecke, auf der rechten Seite.", answer: "apotheke", en: "Straight on to Schillerstraße; on the corner, on the right." },
+            { say: "Nehmen Sie die zweite Straße links und gehen Sie bis zur Goethestraße. Es ist gegenüber vom Rathaus.", answer: "hotel", en: "Second left to Goethestraße; opposite the town hall." },
+            { say: "Gehen Sie geradeaus. Er ist auf der linken Seite, vor der ersten Kreuzung.", answer: "supermarkt", en: "Straight on; on the left, before the first crossroads." },
+            { say: "Gehen Sie geradeaus. Sie ist auf der rechten Seite, vor der ersten Kreuzung.", answer: "schule", en: "Straight on; on the right, before the first crossroads." }
+          ],
+          note: "You start at the red dot (<b>Sie sind hier</b>), walking east (→). Remember: <b>links</b> and <b>rechts</b> depend on which way you're walking!" }
+      ],
+      widget: {
+        type: "sort", label: "Asking or answering?",
+        cols: [{ k: "q", label: "🙋 asking the way", color: "#2f6db5" }, { k: "a", label: "🧭 giving directions", color: "#0f7b6c" }],
+        items: [{ t: "Wie komme ich zur Post?", k: "q" }, { t: "Nehmen Sie die erste Straße rechts.", k: "a" }, { t: "Ist das weit?", k: "q" }, { t: "Es ist an der Ecke.", k: "a" }, { t: "Gibt es hier eine Bank?", k: "q" }, { t: "Gehen Sie über die Kreuzung.", k: "a" }, { t: "Immer geradeaus, dann links.", k: "a" }, { t: "Wo ist hier eine Apotheke?", k: "q" }]
+      }
+    },
+    {
+      id: "g-wo-dativ",
+      title: "Wo? + Dativ: [[in]], [[an]], [[auf]], [[neben]], [[vor]], [[hinter]], [[über]], [[unter]], [[zwischen]]",
+      body: [
+        "To say <b>where</b> something is (question [[Wo?]]), these nine prepositions take the <b>Dativ</b>: [[Das Café ist neben der Bank.]] · [[Der Schlüssel liegt unter dem Sofa.]]",
+        "Dativ articles: <b>der → dem</b>, <b>die → der</b>, <b>das → dem</b>, plural <b>die → den</b> (+ <b>-n</b> on the noun): [[vor dem Bahnhof]], [[an der Ampel]], [[neben dem Kino]], [[zwischen den Häusern]]. Same with ein / kein: [[neben einem Café]], [[in einer Straße]].",
+        "Short forms: [[in dem]] → [[im]] ([[im Park]]), [[an dem]] → [[am]] ([[am Bahnhof]]). Use [[an]] for edges and vertical things ([[an der Ecke]], [[an der Wand]]), [[auf]] for on top / open spaces ([[auf dem Tisch]], [[auf dem Platz]]), [[in]] for inside ([[in der Tasche]])."
+      ],
+      info: [
+        { type: "minis", title: "📦 Where's the ball? · tap a picture", items: [
+          { mini: "dans", fr: "in der Kiste", en: "in the box" }, { mini: "sur", fr: "auf dem Tisch", en: "on the table" }, { mini: "sous", fr: "unter dem Tisch", en: "under the table" },
+          { mini: "devant", fr: "vor dem Haus", en: "in front of the house" }, { mini: "derriere", fr: "hinter dem Haus", en: "behind the house" }, { mini: "acote", fr: "neben dem Haus", en: "next to the house" }
+        ] },
+        { type: "gender", title: "🎨 Dativ: the article changes", cols: [
+          { g: "m", badge: "der → dem", head: "maskulin", items: [["vor dem Bahnhof", "in front of the station"], ["neben dem Supermarkt", "next to the supermarket"], ["am Platz", "on the square (an + dem)"]] },
+          { g: "f", badge: "die → der", head: "feminin", items: [["an der Ecke", "on the corner"], ["neben der Post", "next to the post office"], ["in der Tasche", "in the bag"]] },
+          { g: "n", badge: "das → dem", head: "neutral", items: [["im Kino", "in the cinema (in + dem)"], ["hinter dem Rathaus", "behind the town hall"], ["auf dem Sofa", "on the sofa"]] },
+          { g: "pl", badge: "die → den …n", head: "Plural", items: [["zwischen den Häusern", "between the houses"], ["in den Straßen", "in the streets"]], note: "plural noun + <b>-n</b>" }
+        ] }
+      ],
+      widget: {
+        type: "artikel", label: "Wo ist der Ball? · pick an article and a place (Dativ)", kinds: ["def", "ein"], cases: ["dat"], frames: { dat: "Der Ball ist neben {x}." },
+        nouns: [{ t: "Tisch", g: "m", pl: "Tische", pic: "🪑", en: "table" }, { t: "Sofa", g: "n", pl: "Sofas", pic: "🛋️", en: "sofa" }, { t: "Tasche", g: "f", pl: "Taschen", pic: "👜", en: "bag" }, { t: "Bahnhof", g: "m", pl: "Bahnhöfe", pic: "🚉", en: "station" }, { t: "Kirche", g: "f", pl: "Kirchen", pic: "⛪", en: "church" }, { t: "Haus", g: "n", pl: "Häuser", pic: "🏠", en: "house" }]
+      }
+    },
+    {
+      id: "g-zum",
+      title: "Where to? [[zum Bahnhof]] · [[zur Post]] · from where? [[vom Museum]] · at: [[beim Arzt]]",
+      body: [
+        "[[zu]] (to), [[von]] (from) and [[bei]] (at someone's / near) <b>always</b> take the Dativ, whatever the question.",
+        "They melt with the article: [[zu dem]] → <b>[[zum]]</b>, [[zu der]] → <b>[[zur]]</b>, [[von dem]] → <b>[[vom]]</b>, [[bei dem]] → <b>[[beim]]</b>: [[Wie komme ich zum Rathaus?]] · [[Ich gehe zur Bank.]] · [[vom Bahnhof zum Hotel]] · [[Ich bin beim Arzt.]]",
+        "With people: [[zu]] / [[bei]] + person: [[Ich gehe zu Amaka.]] (to her place) · [[Ich bin bei Amaka.]] (at her place) · [[Komm zu mir!]]"
+      ],
+      info: [
+        { type: "merge", title: "🧩 Preposition + article = one word", rows: [
+          { a: "zu", b: "dem", r: "zum", g: "m", ex: "zum Bahnhof", en: "to the station" },
+          { a: "zu", b: "der", r: "zur", g: "f", ex: "zur Post", en: "to the post office" },
+          { a: "zu", b: "dem", r: "zum", g: "n", ex: "zum Museum", en: "to the museum" },
+          { a: "von", b: "dem", r: "vom", g: "n", ex: "vom Rathaus", en: "from the town hall" },
+          { a: "bei", b: "dem", r: "beim", g: "m", ex: "beim Bäcker", en: "at the baker's" },
+          { a: "in", b: "dem", r: "im", g: "m", ex: "im Park", en: "in the park" },
+          { a: "an", b: "dem", r: "am", g: "m", ex: "am Bahnhof", en: "at the station" }
+        ], note: "zu + <b>die</b> Post? No: zu needs the <b>Dativ</b> → zu <b>der</b> → <b>zur</b> Post." }
+      ],
+      widget: {
+        type: "contract", label: "Präposition + Artikel · pick a preposition and a place",
+        preps: [{ p: "zu", frame: "Wie komme ich", end: "?", en: "zu + Dativ: where to" }, { p: "von", frame: "Ich komme gerade", end: ".", en: "von + Dativ: where from" }, { p: "in", frame: "Ich warte", end: ".", en: "in + Dativ: where (inside)" }, { p: "an", frame: "Wir treffen uns", end: ".", en: "an + Dativ: where (at)" }, { p: "neben", frame: "Das Café ist", end: ".", en: "neben + Dativ: next to (no short form)" }],
+        nouns: [{ t: "Bahnhof", g: "m", pic: "🚉" }, { t: "Post", g: "f", pic: "📮" }, { t: "Museum", g: "n", pic: "🖼️" }, { t: "Kirche", g: "f", pic: "⛪" }, { t: "Park", g: "m", pic: "🌳" }, { t: "Rathaus", g: "n", pic: "🏛️" }]
+      }
+    }
+  ],
+
+  expressions: [
+    { fn: "Nach dem Weg fragen", fnEn: "asking the way", icon: "🙋", items: [
+      ["Entschuldigung, wie komme ich zum / zur …?", "Excuse me, how do I get to the …?", "std", true],
+      ["Wo ist hier ein / eine …?", "Where's a … around here?", "std", true],
+      ["Gibt es hier in der Nähe ein / eine …?", "Is there a … nearby?", "std"],
+      ["Ist das weit?", "Is it far?", "std", true],
+      ["Können Sie mir bitte helfen?", "Can you help me, please?", "sie", true]
+    ] },
+    { fn: "Den Weg beschreiben", fnEn: "giving directions", icon: "🧭", items: [
+      ["Gehen Sie (immer) geradeaus.", "Go (straight) on.", "sie", true],
+      ["Nehmen Sie die erste / zweite Straße links / rechts.", "Take the first / second street on the left / right.", "sie", true],
+      ["Gehen Sie bis zur Ampel / Kreuzung.", "Go as far as the lights / crossroads.", "sie"],
+      ["Gehen Sie über die Straße / an der Kirche vorbei.", "Cross the road / Go past the church.", "sie"],
+      ["Es ist auf der linken / rechten Seite.", "It's on the left / right.", "std", true],
+      ["Das ist nicht weit. Nur fünf Minuten zu Fuß.", "It's not far. Only five minutes on foot.", "std"]
+    ] },
+    { fn: "Danken und reagieren", fnEn: "thanking", icon: "🙏", items: [
+      ["Vielen Dank! / Danke schön!", "Thank you very much!", "std", true],
+      ["Gern geschehen! / Bitte schön!", "You're welcome!", "std", true],
+      ["Tut mir leid, ich bin nicht von hier.", "Sorry, I'm not from here.", "std", true]
+    ] }
+  ],
+
+  sounds: {
+    intro: "In the Dativ, the endings <b>-m</b> and <b>-n</b> make all the difference: [[dem]] (Dativ) vs [[den]] (Akkusativ masc.). Close your lips for <b>m</b>! And <b>ch</b> after e / i is soft: [[rechts]], [[nächste]], [[Kirche]].",
+    letters: [
+      { l: "-m · -n", name: "dem / den", tip: "For <b>m</b> the lips close; for <b>n</b> the tongue touches behind the teeth: [[vor dem Haus]] · [[über den Platz]].", ex: ["vor dem Bahnhof", "neben dem Kino", "einem", "den"] },
+      { l: "ch", name: "[ç] · rechts", tip: "After e, i, ä, ü, ei, eu and consonants: a soft hiss, like a cat: [[rechts]], [[nächste]], [[die Kirche]], [[gleich]].", ex: ["rechts", "die nächste Straße", "die Kirche", "gleich"] },
+      { l: "z / tz", name: "[ts] · Kreuzung", tip: "Remember z = ts: [[die Kreuzung]], [[zur Post]], [[der Platz]], [[zwischen]].", ex: ["die Kreuzung", "zur Post", "der Platz", "zwischen"] }
+    ],
+    pairs: [
+      { a: ["vor dem Haus", "in front of the house"], b: ["vor den Häusern", "in front of the houses"], note: "dem / den" },
+      { a: ["zum Bahnhof", "to the station"], b: ["zur Post", "to the post office"], note: "zum / zur" },
+      { a: ["links", "left"], b: ["rechts", "right"], note: "nk / ch" },
+      { a: ["die Ecke", "the corner"], b: ["die Ampel", "the traffic lights"], note: "" },
+      { a: ["im Park", "in the park"], b: ["am Park", "by the park"], note: "im / am" }
+    ]
+  },
+  classify: {
+    label: "👂 links oder rechts?", q: "Listen to the direction: left or right?",
+    options: ["⬅️ links", "➡️ rechts"],
+    items: [{ say: "Nehmen Sie die erste Straße links.", a: 0 }, { say: "Das Hotel ist auf der rechten Seite.", a: 1 }, { say: "Gehen Sie dann rechts.", a: 1 }, { say: "Die Post ist auf der linken Seite.", a: 0 }, { say: "Die zweite Straße rechts.", a: 1 }, { say: "Biegen Sie links ab.", a: 0 }, { say: "Rechts sehen Sie das Rathaus.", a: 1 }, { say: "Links neben der Bank.", a: 0 }]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Das Hotel ist gegenüber vom Rathaus.", ok: true },
+    { type: "mcq", tag: "Dialog 1", q: "Wie weit ist das Hotel?", options: ["zehn Minuten zu Fuß", "zwei Kilometer", "zehn Minuten mit dem Bus"], answer: 0 },
+    { type: "tf", tag: "Dialog 2", s: "Die Apotheke ist neben dem Supermarkt.", ok: true },
+    { type: "mcq", tag: "Dialog 3", q: "Wo ist die Oper?", options: ["auf dem Augustusplatz", "am Thomaskirchhof", "neben dem Bahnhof"], answer: 0 },
+    { type: "tf", tag: "Dialog 4", s: "Amaka wohnt im dritten Stock.", ok: true },
+    { type: "mcq", tag: "Dialog 4", q: "Was steht vor dem Haus?", options: ["ein grünes Fahrrad", "ein Auto", "eine Bank"], answer: 0 },
+    { type: "tf", tag: "Dialog 5", s: "Der Schlüssel ist unter dem Sofa.", ok: false, explain: "Er ist hinter dem Kissen." },
+    { type: "fill", tag: "Dativ", sentence: "Das Café ist neben ___ Bank.", options: ["der", "die", "dem"], answer: 0 },
+    { type: "fill", tag: "Dativ", sentence: "Der Bus hält vor ___ Bahnhof.", options: ["dem", "den", "der"], answer: 0 },
+    { type: "fill", tag: "Dativ", sentence: "Die Brille liegt auf ___ Tisch.", options: ["dem", "der", "das"], answer: 0 },
+    { type: "fill", tag: "Dativ", sentence: "Wir treffen uns ___ Park.", options: ["im", "in", "ins"], answer: 0 },
+    { type: "fill", tag: "zum / zur", sentence: "Wie komme ich ___ Post?", options: ["zur", "zum", "zu die"], answer: 0 },
+    { type: "fill", tag: "zum / zur", sentence: "Wie komme ich ___ Bahnhof?", options: ["zum", "zur", "zu den"], answer: 0 },
+    { type: "fill", tag: "zum / zur", sentence: "Ich gehe heute ___ Museum.", options: ["zum", "zur", "zu das"], answer: 0 },
+    { type: "fill", tag: "Weg", sentence: "Nehmen Sie die ___ Straße rechts.", options: ["erste", "eins", "erst"], answer: 0 },
+    { type: "fill", tag: "Weg", sentence: "Das Kino ist auf der ___ Seite.", options: ["linken", "links", "linke"], answer: 0 },
+    { type: "type", tag: "Dativ", q: "zwischen + die Bank + das Kino → zwischen ___", answers: ["zwischen der Bank und dem Kino", "der Bank und dem Kino"] },
+    { type: "type", tag: "zum / zur", q: "Wie komme ich zu + die Apotheke?", answers: ["zur Apotheke", "Wie komme ich zur Apotheke?"] },
+    { type: "reply", tag: "Weg", prompt: "Entschuldigung, wo ist hier eine Bank?", options: ["Gleich da vorne, an der Ecke.", "Gern geschehen.", "Ich habe keine Bank."], answer: 0 },
+    { type: "reply", tag: "Weg", prompt: "Vielen Dank für Ihre Hilfe!", options: ["Gern geschehen!", "Geradeaus!", "Gute Besserung!"], answer: 0 },
+    { type: "reply", tag: "Weg", prompt: "Wie komme ich zum Rathaus?", options: ["Tut mir leid, ich bin nicht von hier.", "Ich komme aus dem Rathaus.", "Das Rathaus ist alt."], answer: 0 },
+    { type: "order", tag: "Bilden Sie den Satz", en: "Take the second street on the left.", words: ["Nehmen", "Sie", "die", "zweite", "Straße", "links."] },
+    { type: "order", tag: "Bilden Sie den Satz", en: "The pharmacy is next to the post office.", words: ["Die", "Apotheke", "ist", "neben", "der", "Post."] },
+    { type: "mcq", tag: "Wortschatz", q: "Wo kaufen Sie Medikamente?", options: ["in der Apotheke", "in der Bäckerei", "im Rathaus"], answer: 0 },
+    { type: "mcq", tag: "Wortschatz", q: "Plural: das Museum → die …", options: ["Museen", "Museums", "Museumen"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "Where is the bank?", say: "Die Bank ist gegenüber vom Kino, neben der Bäckerei.", options: ["opposite the cinema, next to the bakery", "next to the cinema, opposite the bakery", "behind the bakery"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "Which street?", say: "Gehen Sie bis zur Ampel und nehmen Sie dann die dritte Straße rechts.", options: ["the third on the right", "the third on the left", "the second on the right"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "🧭 Touristen fragen", brief: "A tourist asks you the way to the station. Use the map in the Grammatik tab: the station is straight on, second street on the right, then on the left.", memo: ["Gehen Sie geradeaus.", "Nehmen Sie die … Straße …", "auf der linken / rechten Seite", "Gern geschehen!"], partner: "m4", you: "f4",
+      turns: [
+        { them: "Entschuldigung, wie komme ich zum Bahnhof?", themEn: "Excuse me, how do I get to the station?", hint: "Go straight on, then the second street on the right.", you: "Gehen Sie geradeaus und dann die zweite Straße rechts.", youEn: "Go straight on and then take the second street on the right." },
+        { them: "Die zweite Straße rechts. Und dann?", themEn: "The second street on the right. And then?", hint: "The station is on the left.", you: "Dann ist der Bahnhof auf der linken Seite.", youEn: "Then the station is on the left." },
+        { them: "Ist das weit?", themEn: "Is it far?", hint: "No, only 5 minutes on foot.", you: "Nein, nur fünf Minuten zu Fuß.", youEn: "No, only five minutes on foot." },
+        { them: "Vielen Dank!", themEn: "Thank you very much!", hint: "You're welcome.", you: "Gern geschehen!", youEn: "You're welcome!" }
+      ] },
+    { title: "📞 Wie finde ich dich?", brief: "A friend is coming to your flat for the first time and phones from the bus stop.", memo: ["Geh …", "zwischen … und …", "im … Stock"], partner: "m2", you: "f2",
+      turns: [
+        { them: "Ich bin an der Haltestelle. Wie komme ich zu dir?", themEn: "I'm at the bus stop. How do I get to your place?", hint: "Go past the supermarket, then first left.", you: "Geh am Supermarkt vorbei und dann die erste Straße links.", youEn: "Go past the supermarket and then the first street on the left." },
+        { them: "Okay. Welches Haus?", themEn: "OK. Which building?", hint: "Number 5, between the bakery and the bank.", you: "Nummer fünf, zwischen der Bäckerei und der Bank.", youEn: "Number five, between the bakery and the bank." },
+        { them: "Und welcher Stock?", themEn: "And which floor?", hint: "Second floor, on the right.", you: "Im zweiten Stock, rechts.", youEn: "On the second floor, on the right." }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Ein Stadtplan für neue Kursteilnehmer", intro: "Make a simple map of the area around your school, home or workplace for a new student.",
+      steps: [["Vorbereitung", ["Draw the streets near your course or home.", "Mark 6 useful places: Bäckerei, Apotheke, Bank, Haltestelle, Supermarkt, Café…"]], ["Durchführung", ["Write where each place is: [[Die Apotheke ist neben der Bank.]]", "Write directions from the course to 2 places: [[Geh geradeaus, dann …]]"]], ["Präsentation", ["Partner game: read your directions aloud, your partner follows on your map and says where they arrive.", "Swap maps!"]]],
+      phrases: ["… ist neben / vor / hinter / gegenüber von …", "Geh / Gehen Sie geradeaus.", "Nimm / Nehmen Sie die erste Straße …", "Es ist auf der … Seite."],
+      model: { type: "card", style: "label", caption: "🪧 Emre's tips for new students · tap a line", title: "RUND UM DIE SPRACHSCHULE", sub: "Lindenstraße 4", rows: [["🥨 Bäckerei", "gegenüber, sehr gut!", "Die Bäckerei ist direkt gegenüber. Sie ist sehr gut!"], ["💊 Apotheke", "an der Ecke", "Die Apotheke ist an der Ecke."], ["🏦 Bank", "neben der Apotheke", "Die Bank ist neben der Apotheke."], ["🚋 Haltestelle", "vor dem Supermarkt", "Die Haltestelle ist vor dem Supermarkt."], ["☕ Café Mokka", "zwischen Bank und Kino", "Das Café Mokka ist zwischen der Bank und dem Kino."]], foot: "Viel Spaß in Leipzig! 🗺️" } }
+  ],
+  pruefung: {
+    skill: "Lesen, Teil 3", title: "Goethe A1 reading part 3: signs in town",
+    about: "In <b>Lesen Teil 3</b> you read short signs (in a building, a station, a shop) and decide <b>richtig</b> or <b>falsch</b>. Signs in buildings often tell you <b>where</b> something is: [[im Erdgeschoss]], [[im 1. Stock]], [[links]], [[rechts]], [[gegenüber]].",
+    tips: ["[[EG]] = Erdgeschoss (ground floor), [[1. OG]] = 1st floor, [[UG]] = basement.", "Compare the place in the statement with the place on the sign word by word.", "[[geschlossen]] / [[wegen Umbau geschlossen]] = closed."],
+    docs: [{ type: "card", style: "board", caption: "🏢 A sign at the entrance of the Rathaus", title: "RATHAUS · WEGWEISER", sub: "Bitte beachten Sie die Öffnungszeiten", rows: [["EG", "Information · Bürgerbüro (rechts)"], ["1. OG", "Standesamt · Ausländerbehörde"], ["2. OG", "Bürgermeister · Kasse"], ["UG", "Toiletten · Archiv"], ["Cafeteria", "wegen Umbau geschlossen"]] }],
+    items: [
+      { type: "tf", s: "Das Bürgerbüro ist im Erdgeschoss.", ok: true },
+      { type: "tf", s: "Die Ausländerbehörde ist im zweiten Stock.", ok: false, explain: "1. OG = erster Stock" },
+      { type: "tf", s: "Die Toiletten sind im Untergeschoss.", ok: true },
+      { type: "tf", s: "Man kann heute in der Cafeteria Kaffee trinken.", ok: false, explain: "wegen Umbau geschlossen" },
+      { type: "tf", s: "Die Information ist links.", ok: false, explain: "Bürgerbüro rechts; the Information is in the EG" }
+    ]
+  },
+  spiel: {
+    title: "Wo ist die Katze? · preposition puzzle",
+    intro: "Choose the right preposition + Dativ.",
+    items: [
+      { type: "mcq", q: "🐈 is on top of the table:", options: ["auf dem Tisch", "unter dem Tisch", "an den Tisch"], answer: 0 },
+      { type: "mcq", q: "🐈 is between the sofa and the lamp:", options: ["zwischen dem Sofa und der Lampe", "zwischen das Sofa und die Lampe", "neben dem Sofa und der Lampe"], answer: 0 },
+      { type: "mcq", q: "🐈 is in the box:", options: ["in der Kiste", "in die Kiste", "im Kiste"], answer: 0 },
+      { type: "mcq", q: "🐈 is behind the door:", options: ["hinter der Tür", "hinter die Tür", "vor der Tür"], answer: 0 },
+      { type: "mcq", q: "🐈 is in front of the house:", options: ["vor dem Haus", "vor das Haus", "hinter dem Haus"], answer: 0 },
+      { type: "mcq", q: "🐈 is under the bed:", options: ["unter dem Bett", "unter das Bett", "über dem Bett"], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "signs", title: "🪧 Street signs you'll see · tap a sign", items: [
+      { pic: "🚶", type: "ok", fr: "Fußgängerzone", en: "pedestrian zone" }, { pic: "🚲", type: "ok", fr: "Radweg", en: "cycle path" },
+      { pic: "🚗", type: "no", fr: "Durchfahrt verboten", en: "no entry for vehicles" }, { pic: "🅿️", type: "ok", fr: "Parkplatz", en: "car park" },
+      { pic: "🚏", type: "ok", fr: "Haltestelle", en: "bus / tram stop" }, { pic: "🚬", type: "no", fr: "Rauchen verboten", en: "no smoking" }
+    ], note: "Most town centres in Germany have a car-free <b>Fußgängerzone</b> with shops and cafés." }
+  ],
+  culture: [
+    { icon: "🏛️", kind: "Landeskunde", t: "Das Rathaus und der Marktplatz", d: "In the centre of most German towns there's a <b>Marktplatz</b> (market square) with the <b>Rathaus</b> (town hall), often hundreds of years old. Markets are held there several times a week. Leipzig's old town hall is now a city history museum." },
+    { icon: "🏢", kind: "Landeskunde", t: "Ämter", d: "As a newcomer you'll visit the <b>Bürgerbüro</b> or <b>Bürgeramt</b> (to register your address: <b>sich anmelden</b>, within two weeks), and maybe the <b>Ausländerbehörde</b>. Book a <b>Termin</b> online before you go!" },
+    { icon: "🚦", kind: "Übrigens", t: "Die Ampel", d: "Germans tend to wait for the green man (<b>das Ampelmännchen</b>) even when the street is empty, especially when children are watching. In the east, the traditional GDR <b>Ampelmännchen</b> with his hat has become a cult symbol." },
+    { icon: "🇨🇭", kind: "D-A-CH", t: "Stockwerke", d: "Careful with floors: the ground floor is <b>das Erdgeschoss</b> (EG; in Austria also <b>Parterre</b>), so <b>der erste Stock</b> is one floor up, like in British English." },
+    { icon: "🙃", kind: "Klischee?", t: "« Germans never cross on red. »", d: "Many do wait, but in big cities like Berlin plenty of people cross on red when the road is clear. It can cost a small fine (<b>Bußgeld</b>), though!" }
+  ],
+  tips: [
+    { icon: "📍", t: "Wo? → Dativ", d: "For position (Wo?) after in, an, auf, neben, vor, hinter, über, unter, zwischen: Dativ: [[der → dem]], [[die → der]], [[das → dem]]." },
+    { icon: "🎯", t: "zum / zur", d: "zu always takes the Dativ: [[zum Bahnhof]] (der/das), [[zur Post]] (die)." },
+    { icon: "🧭", t: "Whose left?", d: "Directions depend on the walker: always think: [[I'm walking this way, so links is …]]" }
+  ],
+  mistakes: [
+    ["Wie komme ich zu der Bahnhof?", "Wie komme ich zum Bahnhof?", "zu + dem → zum"],
+    ["Ich gehe zu die Post.", "Ich gehe zur Post.", "zu + der → zur"],
+    ["Das Café ist neben die Bank.", "Das Café ist neben der Bank.", "Wo? → Dativ"],
+    ["Der Schlüssel ist auf den Tisch.", "Der Schlüssel ist auf dem Tisch.", "Dativ masc.: dem"],
+    ["in dem Park", "im Park", "in + dem = im"],
+    ["Das Hotel ist auf die rechte Seite.", "Das Hotel ist auf der rechten Seite.", "fixed: auf der rechten Seite"],
+    ["Nehmen Sie die Straße zwei links.", "Nehmen Sie die zweite Straße links.", "ordinal: die zweite"],
+    ["Gehen geradeaus!", "Gehen Sie geradeaus!", "Sie imperative needs Sie"]
+  ]
+});
+</script><script>// Lektion 14 · Wie findest du die Wohnung? (Menschen A1, Modul 5, book pp. 79–82: Wohnen)
+// Topic: flats and houses · describing and rating a home · flat adverts · an e-mail about a new home
+// Grammar: possessive articles sein / ihr (and the whole set) · Genitiv -s with names (Lisas Wohnung)
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l14", rubrique: 5, num: 14,
+  title: "What do you think of the flat?",
+  titleFr: "Wie findest du die Wohnung?",
+  pages: "Book pp. 79–82 · Wohnen",
+  opener: { fr: "Wie findest du Jonas' Wohnung? — Sie ist hell und gemütlich, aber sein Balkon ist sehr klein.", en: "What do you think of Jonas's flat? — It's bright and cosy, but his balcony is very small." },
+  hero: { scene: "appartement", people: { "Jonas": "m5", "Lisa": "f1" } },
+  situations: [
+    ["🏠", "Wohnungen und Häuser", "[[die Wohnung]], [[das Haus]], [[das Zimmer]], [[die Küche]], [[das Bad]], [[der Balkon]], [[der Garten]]…"],
+    ["⭐", "Bewerten", "rating: [[Wie findest du …?]] · [[Ich finde die Wohnung schön / zu teuer.]]"],
+    ["📰", "Wohnungsanzeigen", "flat ads: [[3 Zi., 75 m², Miete 690 € + NK]]"],
+    ["👫", "Sein oder ihr?", "[[Das ist Jonas. Das ist sein Balkon.]] · [[Das ist Lisa. Das ist ihre Küche.]]"],
+    ["🧩", "Genitiv bei Namen", "[[Ottos Haus]] · [[Lisas Wohnung]] · [[Jonas' Zimmer]]"]
+  ],
+  goals: [
+    "Name rooms and parts of a home: [[das Wohnzimmer]], [[das Schlafzimmer]], [[der Flur]], [[der Balkon]], [[der Keller]]…",
+    "Describe and rate a home: [[Die Küche ist hell.]] · [[Wie findest du das Bad? — Ich finde es zu klein.]]",
+    "Read flat adverts and their abbreviations: [[Zi.]], [[m²]], [[NK]], [[Kaution]], [[ab sofort]]",
+    "Use the possessive articles [[sein]] (his / its) and [[ihr]] (her / their): [[sein Balkon]], [[ihre Wohnung]], [[ihr Garten]]",
+    "Show ownership with a name + -s: [[Ottos Haus]], [[Lisas Zimmer]] (after -s / -x / -z: [[Jonas' Wohnung]])",
+    "Write a short e-mail about your new home"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "describing and rating a home · flat ads · e-mail"],
+    ["🧩", "Grammatik", "Possessivartikel sein / ihr (+ unser, euer, Ihr) · Ottos Haus"],
+    ["🗂️", "Wortschatz", "rooms · types of homes · adjectives for homes"],
+    ["🔊", "Aussprache", "the long and short ü / u: Küche, Flur · sein / ihr"],
+    ["⭐", "The phrase to learn first", "[[Wie findest du die Wohnung? — Ich finde sie schön, aber zu teuer.]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "Jonas's new flat", titleFr: "Bei Jonas · Wie findest du meine Wohnung?",
+      note: "Jonas shows Lisa his new flat. Listen to [[Wie findest du …?]] and to adjectives: [[hell]], [[gemütlich]], [[klein]], [[ruhig]].",
+      scene: "appartement", people: { "Jonas": "m5", "Lisa": "f1" },
+      lines: [
+        ["Jonas", "Komm rein! Das ist meine neue Wohnung. Wie findest du sie?", "Come in! This is my new flat. What do you think of it?"],
+        ["Lisa", "Wow, das Wohnzimmer ist aber hell! Und so groß!", "Wow, the living room is really bright! And so big!"],
+        ["Jonas", "Ja, es hat zwei Fenster. Hier ist die Küche. Sie ist leider sehr klein.", "Yes, it has two windows. Here's the kitchen. Unfortunately it's very small."],
+        ["Lisa", "Ach, das macht nichts. Du kochst ja nicht so oft. Und hast du einen Balkon?", "Oh, never mind. You don't cook that often anyway. And have you got a balcony?"],
+        ["Jonas", "Ja, hier, vom Schlafzimmer. Er ist klein, aber sehr ruhig. Er geht nach hinten, zum Hof.", "Yes, here, off the bedroom. It's small but very quiet. It faces the back, the courtyard."],
+        ["Lisa", "Ich finde die Wohnung toll! Richtig gemütlich.", "I think the flat's great! Really cosy."]
+      ],
+      glossary: [["Wie findest du …?", "What do you think of …?"], ["hell", "bright"], ["leider", "unfortunately"], ["Das macht nichts.", "Never mind."], ["ruhig", "quiet"], ["gemütlich", "cosy"]]
+    },
+    {
+      id: "d2", n: 2, title: "Viewing a flat", titleFr: "Wohnungsbesichtigung · Wie hoch ist die Miete?",
+      note: "Amaka and Yuki look at a bigger flat. Listen to rent words: [[die Miete]], [[die Nebenkosten]], [[die Kaution]], and to [[ihr]] (= their).",
+      scene: "appartement", staff: "Herr Krüger", people: { "Herr Krüger": "m6", "Amaka": "f4", "Yuki": "f2" },
+      lines: [
+        ["Herr Krüger", "Guten Tag! Kommen Sie rein. Die Wohnung hat drei Zimmer, Küche, Bad und einen Balkon.", "Hello! Come in. The flat has three rooms, a kitchen, a bathroom and a balcony."],
+        ["Amaka", "Wie groß ist die Wohnung?", "How big is the flat?"],
+        ["Herr Krüger", "Achtzig Quadratmeter. Die Zimmer sind alle hell, und das Bad ist neu.", "Eighty square metres. The rooms are all bright, and the bathroom is new."],
+        ["Yuki", "Und wie hoch ist die Miete?", "And how much is the rent?"],
+        ["Herr Krüger", "Siebenhundertzwanzig Euro kalt, plus hundertachtzig Euro Nebenkosten.", "Seven hundred and twenty euros without bills, plus a hundred and eighty euros for service charges."],
+        ["Amaka", "Hm, das ist nicht billig. Gibt es auch einen Keller?", "Hm, that's not cheap. Is there a cellar too?"],
+        ["Herr Krüger", "Ja, und die Mieter dürfen auch den Garten benutzen. Ihr Garten ist sehr schön!", "Yes, and the tenants can use the garden too. Their garden is very nice!"],
+        ["Yuki", "Wir überlegen es uns. Vielen Dank!", "We'll think about it. Thank you very much!"]
+      ],
+      glossary: [["die Miete", "the rent"], ["der Quadratmeter (m²)", "the square metre"], ["kalt / warm", "without / including heating and bills"], ["die Nebenkosten", "service charges, bills"], ["billig ↔ teuer", "cheap ↔ expensive"], ["der Keller", "the cellar"]]
+    },
+    {
+      id: "d3", n: 3, title: "Whose bike is this?", titleFr: "Im Hausflur · Ist das sein Fahrrad?",
+      note: "Malte helps Amaka carry boxes and meets a neighbour. Listen to [[sein]] (his) and [[ihr]] (her): the owner decides!",
+      scene: "maison", people: { "Malte": "m2", "Frau Kaya": "f5", "Amaka": "f4" },
+      lines: [
+        ["Malte", "Entschuldigung, wem gehört das Fahrrad hier im Flur? Wir können nicht durch.", "Excuse me, whose bike is this in the hallway? We can't get through."],
+        ["Frau Kaya", "Das ist Herrn Bauers Fahrrad. Sein Fahrrad steht immer hier.", "That's Mr Bauer's bike. His bike's always here."],
+        ["Amaka", "Und der Kinderwagen?", "And the pram?"],
+        ["Frau Kaya", "Das ist meiner. Oh, Entschuldigung! Ich stelle ihn in den Keller.", "That's mine. Oh, sorry! I'll put it in the cellar."],
+        ["Malte", "Kein Problem. Wohnen Sie auch hier im dritten Stock?", "No problem. Do you live on the third floor too?"],
+        ["Frau Kaya", "Nein, im zweiten. Meine Tochter Selin und ihr Hund wohnen mit mir. Herzlich willkommen im Haus!", "No, on the second. My daughter Selin and her dog live with me. A warm welcome to the building!"]
+      ],
+      glossary: [["Wem gehört …?", "Whose is …?"], ["der Flur", "the hallway"], ["Herrn Bauers Fahrrad", "Mr Bauer's bike"], ["sein Fahrrad", "his bike"], ["ihr Hund", "her dog"], ["Herzlich willkommen!", "Welcome!"]]
+    },
+    {
+      id: "d4", n: 4, title: "Tomás's shared flat", titleFr: "Im Kurs · Wie wohnst du?",
+      note: "Frau Lorenz asks the students how they live. Listen to types of homes: [[die WG]], [[das Hochhaus]], [[das Einfamilienhaus]], and to [[unser]].",
+      scene: "classe", staff: "Frau Lorenz", people: { "Frau Lorenz": "f3", "Tomás": "m1", "Emre": "m3" },
+      lines: [
+        ["Frau Lorenz", "Tomás, wie wohnen Sie?", "Tomás, how do you live?"],
+        ["Tomás", "Ich wohne in einer WG, mit drei Studenten. Jeder hat sein Zimmer, aber wir haben eine Küche und ein Bad zusammen.", "I live in a shared flat with three students. Everyone has their own room, but we share a kitchen and a bathroom."],
+        ["Frau Lorenz", "Und funktioniert das gut?", "And does that work well?"],
+        ["Tomás", "Meistens. Aber unser Bad ist oft besetzt! Und unsere Küche ist nie sauber.", "Mostly. But our bathroom is often occupied! And our kitchen is never clean."],
+        ["Emre", "Ich wohne mit meiner Familie in einem Hochhaus, im neunten Stock. Wir haben einen tollen Blick über die Stadt.", "I live with my family in a tower block, on the ninth floor. We have a great view over the city."],
+        ["Frau Lorenz", "Schön! Und gibt es einen Aufzug?", "Nice! And is there a lift?"],
+        ["Emre", "Ja, zum Glück! Aber er ist manchmal kaputt.", "Yes, luckily! But it's sometimes broken."]
+      ],
+      glossary: [["die WG (Wohngemeinschaft)", "the shared flat"], ["besetzt", "occupied"], ["sauber ↔ schmutzig", "clean ↔ dirty"], ["das Hochhaus", "the tower block"], ["der Blick", "the view"], ["der Aufzug", "the lift, elevator"]]
+    },
+    {
+      id: "d5", n: 5, title: "My dream house", titleFr: "Am Telefon · Mein Traumhaus",
+      note: "Tomás tells his mother about Otto, his teacher's friend, and his amazing house. Listen to [[Ottos Haus]] and the compound nouns.",
+      scene: "maison", people: { "Tomás": "m1", "Mamá": "f6" }, phone: ["Tomás", "Mamá"],
+      lines: [
+        ["Mamá", "Und, Tomás? Was hast du am Wochenende gemacht?", "So, Tomás? What did you do at the weekend?"],
+        ["Tomás", "Ich war bei Otto, einem Freund von Frau Lorenz. Ottos Haus ist ein Traum, Mama!", "I was at Otto's, a friend of Frau Lorenz's. Otto's house is a dream, Mum!"],
+        ["Mamá", "Wirklich? Wie ist es denn?", "Really? What's it like, then?"],
+        ["Tomás", "Es ist alt, aus Holz, mitten im Wald. Es hat einen großen Garten mit Obstbäumen und eine Terrasse.", "It's old, made of wood, in the middle of the forest. It has a big garden with fruit trees and a terrace."],
+        ["Mamá", "Und innen?", "And inside?"],
+        ["Tomás", "Das Wohnzimmer hat einen Kamin, und die Küche ist riesig. Mein Traumhaus!", "The living room has a fireplace, and the kitchen is huge. My dream house!"]
+      ],
+      glossary: [["Ottos Haus", "Otto's house"], ["der Traum", "the dream"], ["aus Holz", "made of wood"], ["mitten im Wald", "in the middle of the forest"], ["der Kamin", "the fireplace"], ["riesig", "huge"]]
+    }
+  ],
+
+  vocab: [
+    { t: "die Wohnung", pl: "die Wohnungen", g: "f", en: "the flat, apartment", pic: "🏢", cat: "Wohnen" },
+    { t: "das Haus", pl: "die Häuser", g: "n", en: "the house; building", pic: "🏠", cat: "Wohnen" },
+    { t: "das Hochhaus", pl: "die Hochhäuser", g: "n", en: "the tower block", pic: "🏙️", cat: "Wohnen" },
+    { t: "die WG", pl: "die WGs", g: "f", en: "the shared flat", pic: "👥", cat: "Wohnen", note: "= [[die Wohngemeinschaft]]" },
+    { t: "die Miete", pl: "die Mieten", g: "f", en: "the rent", pic: "💶", cat: "Wohnen" },
+    { t: "die Nebenkosten", g: "pl", en: "service charges, bills", pic: "🧾", cat: "Wohnen", note: "abbrev. [[NK]]" },
+    { t: "der Vermieter", pl: "die Vermieter", g: "m", en: "the landlord", pic: "🔑", cat: "Wohnen", note: "[[die Vermieterin]]" },
+    { t: "der Mieter", pl: "die Mieter", g: "m", en: "the tenant", pic: "🧍", cat: "Wohnen" },
+    { t: "der Nachbar", pl: "die Nachbarn", g: "m", en: "the neighbour", pic: "👋", cat: "Wohnen", note: "[[die Nachbarin]]" },
+    { t: "das Zimmer", pl: "die Zimmer", g: "n", en: "the room", pic: "🚪", cat: "Räume" },
+    { t: "das Wohnzimmer", pl: "die Wohnzimmer", g: "n", en: "the living room", pic: "🛋️", cat: "Räume" },
+    { t: "das Schlafzimmer", pl: "die Schlafzimmer", g: "n", en: "the bedroom", pic: "🛏️", cat: "Räume" },
+    { t: "das Kinderzimmer", pl: "die Kinderzimmer", g: "n", en: "the children's room", pic: "🧸", cat: "Räume" },
+    { t: "die Küche", pl: "die Küchen", g: "f", en: "the kitchen", pic: "🍳", cat: "Räume" },
+    { t: "das Bad", pl: "die Bäder", g: "n", en: "the bathroom", pic: "🛁", cat: "Räume", note: "also [[das Badezimmer]]" },
+    { t: "die Toilette", pl: "die Toiletten", g: "f", en: "the toilet", pic: "🚽", cat: "Räume", note: "also [[das WC]]" },
+    { t: "der Flur", pl: "die Flure", g: "m", en: "the hallway", pic: "🚶", cat: "Räume" },
+    { t: "der Balkon", pl: "die Balkone", g: "m", en: "the balcony", pic: "🌿", cat: "Räume" },
+    { t: "die Terrasse", pl: "die Terrassen", g: "f", en: "the terrace", pic: "☀️", cat: "Räume" },
+    { t: "der Garten", pl: "die Gärten", g: "m", en: "the garden", pic: "🌷", cat: "Räume" },
+    { t: "der Keller", pl: "die Keller", g: "m", en: "the cellar", pic: "📦", cat: "Räume" },
+    { t: "der Aufzug", pl: "die Aufzüge", g: "m", en: "the lift", pic: "🛗", cat: "Räume" },
+    { t: "das Fenster", pl: "die Fenster", g: "n", en: "the window", pic: "🪟", cat: "Räume" },
+    { t: "hell", en: "bright, light", pic: "☀️", cat: "Adjektive", note: "↔ [[dunkel]]" },
+    { t: "dunkel", en: "dark", pic: "🌑", cat: "Adjektive" },
+    { t: "ruhig", en: "quiet", pic: "🤫", cat: "Adjektive", note: "↔ [[laut]]" },
+    { t: "laut", en: "loud, noisy", pic: "📢", cat: "Adjektive" },
+    { t: "gemütlich", en: "cosy", pic: "🕯️", cat: "Adjektive" },
+    { t: "billig", en: "cheap", pic: "🏷️", cat: "Adjektive", note: "↔ [[teuer]]" },
+    { t: "teuer", en: "expensive", pic: "💰", cat: "Adjektive" },
+    { t: "sauber", en: "clean", pic: "✨", cat: "Adjektive", note: "↔ [[schmutzig]]" },
+    { t: "zentral", en: "central", pic: "📍", cat: "Adjektive" },
+    { t: "modern", en: "modern", pic: "🆕", cat: "Adjektive" },
+    { t: "finden", en: "to find; to think (opinion)", pic: "🤔", cat: "Verben", note: "[[Ich finde die Küche schön.]]" },
+    { t: "mieten", en: "to rent", pic: "📝", cat: "Verben" },
+    { t: "umziehen", en: "to move (house)", pic: "📦", cat: "Verben", note: "Perfekt: [[ist umgezogen]]" }
+  ],
+
+  grammar: [
+    {
+      id: "g-wohnung",
+      title: "Describing a home: rooms, size and opinion",
+      body: [
+        "Rooms are compound nouns: [[wohnen]] + [[das Zimmer]] = [[das Wohnzimmer]], [[schlafen]] + [[das Zimmer]] = [[das Schlafzimmer]]. Size in square metres: [[Die Wohnung hat 75 Quadratmeter.]] ([[75 m²]]).",
+        "Give your opinion with [[finden]] + noun (Akkusativ) + adjective: [[Ich finde die Küche zu klein.]] · [[Wie findest du den Balkon?]] Replace with a pronoun: [[Ich finde ihn super.]] (der → ihn), [[Ich finde sie schön.]] (die), [[Ich finde es zu teuer.]] (das).",
+        "Make adjectives stronger or weaker: [[sehr hell]] · [[ziemlich groß]] · [[nicht so ruhig]] · [[zu teuer]] (too: negative!)."
+      ],
+      info: [
+        { type: "floorplan", title: "🏠 Jonas's flat · tap a room or object · then play", plan: {
+          rooms: [{ x: 10, y: 10, w: 190, h: 130, name: "Wohnzimmer", m2: 22, c: "#fff8ee" }, { x: 200, y: 10, w: 140, h: 130, name: "Schlafzimmer", m2: 14, c: "#eef6ff" }, { x: 340, y: 10, w: 50, h: 130, name: "Balkon", c: "#e6f5d8" }, { x: 10, y: 140, w: 110, h: 110, name: "Küche", m2: 7, c: "#f4fbe9" }, { x: 120, y: 140, w: 170, h: 110, name: "Flur", m2: 8, c: "#f6f1e7" }, { x: 290, y: 140, w: 100, h: 110, name: "Bad", m2: 5, c: "#f0f0f6" }],
+          doors: [[95, 132, 34, 16], [230, 132, 34, 16], [112, 180, 16, 34], [282, 180, 16, 34], [333, 50, 14, 30], [190, 230, 40, 26]],
+          windows: [[40, 6, 50, 8], [120, 6, 50, 8], [240, 6, 50, 8], [20, 246, 60, 8]],
+          items: [{ id: "sofa", x: 60, y: 70, pic: "🛋️", name: "das Sofa", say: "das Sofa im Wohnzimmer" }, { id: "regal", x: 160, y: 50, pic: "📚", name: "das Regal" }, { id: "bett", x: 260, y: 70, pic: "🛏️", name: "das Bett", say: "das Bett im Schlafzimmer" }, { id: "pflanze", x: 365, y: 70, pic: "🪴", name: "die Pflanze", say: "die Pflanze auf dem Balkon" },
+            { id: "herd", x: 60, y: 190, pic: "🍳", name: "der Herd", say: "der Herd in der Küche" }, { id: "garderobe", x: 190, y: 180, pic: "🧥", name: "die Garderobe", say: "die Garderobe im Flur" }, { id: "dusche", x: 340, y: 190, pic: "🚿", name: "die Dusche", say: "die Dusche im Bad" }] },
+          quiz: [{ say: "Sie steht auf dem Balkon. Sie ist grün.", answer: "pflanze", en: "It's on the balcony. It's green." }, { say: "Er ist in der Küche. Man kocht da.", answer: "herd", en: "It's in the kitchen. You cook on it." }, { say: "Es steht im Schlafzimmer. Man schläft da.", answer: "bett", en: "It's in the bedroom. You sleep in it." }, { say: "Sie ist im Bad. Man duscht da.", answer: "dusche", en: "It's in the bathroom." }, { say: "Sie ist im Flur. Da hängen die Jacken.", answer: "garderobe", en: "It's in the hallway. Coats hang there." }, { say: "Es steht im Wohnzimmer, neben dem Fenster. Da stehen Bücher.", answer: "regal", en: "It's in the living room. Books are on it." }],
+          note: "2 Zimmer, Küche, Bad, Balkon · 56 m² · Remember: [[im]] Wohnzimmer (das), [[in der]] Küche (die), [[auf dem]] Balkon." },
+        { type: "scale", title: "🌡️ How strong? · zu means too (negative)", colors: ["#dcf2ee", "#d0263d"], items: [
+          { v: 6, fr: "nicht so groß", en: "not so big", pic: "🤏" }, { v: 30, fr: "ziemlich groß", en: "quite big", pic: "🙂" }, { v: 58, fr: "sehr groß", en: "very big", pic: "😃" }, { v: 82, fr: "wirklich riesig!", en: "really huge!", pic: "🤩" }, { v: 97, fr: "zu groß", en: "too big", pic: "😩" }
+        ], ends: ["schwach", "stark"] }
+      ],
+      widget: {
+        type: "combo", label: "Wie findest du …? · pick a room and an opinion",
+        rows: [{ k: "kueche", label: "🍳 die Küche" }, { k: "balkon", label: "🌿 der Balkon" }, { k: "bad", label: "🛁 das Bad" }],
+        cols: [{ k: "toll", label: "😍 toll" }, { k: "klein", label: "😕 zu klein" }, { k: "hell", label: "☀️ sehr hell" }],
+        out: {
+          "kueche|toll": ["Ich finde die Küche toll. Ich finde sie toll.", "I think the kitchen is great.", "die Küche → <b>sie</b>"], "kueche|klein": ["Ich finde die Küche zu klein.", "I think the kitchen is too small."], "kueche|hell": ["Ich finde die Küche sehr hell.", "I think the kitchen is very bright."],
+          "balkon|toll": ["Ich finde den Balkon toll. Ich finde ihn toll.", "I think the balcony is great.", "der → <b>den</b> / <b>ihn</b> (Akkusativ)"], "balkon|klein": ["Ich finde den Balkon zu klein.", "I think the balcony is too small."], "balkon|hell": ["Ich finde den Balkon sehr hell.", "I think the balcony is very bright."],
+          "bad|toll": ["Ich finde das Bad toll. Ich finde es toll.", "I think the bathroom is great.", "das Bad → <b>es</b>"], "bad|klein": ["Ich finde das Bad zu klein.", "I think the bathroom is too small."], "bad|hell": ["Ich finde das Bad sehr hell.", "I think the bathroom is very bright."]
+        }
+      }
+    },
+    {
+      id: "g-sein-ihr",
+      title: "Possessive articles: [[sein]] (his) and [[ihr]] (her / their)",
+      body: [
+        "You know [[mein]] and [[dein]] (Lektion 3). The <b>owner</b> decides which word: a man or a der/das noun → [[sein]]; a woman or a die noun → [[ihr]]; several people → [[ihr]] too: [[Jonas und sein Balkon]] · [[Lisa und ihr Balkon]] · [[Die Kinder und ihr Zimmer]].",
+        "The <b>thing</b> decides the ending (like [[ein]] / [[eine]]): [[sein Balkon]] (der), [[seine Küche]] (die), [[sein Bad]] (das), [[seine Zimmer]] (Pl.) · [[ihr Balkon]], [[ihre Küche]], [[ihr Bad]], [[ihre Zimmer]].",
+        "The whole family: [[mein]], [[dein]], [[sein]] / [[ihr]] / [[sein]], [[unser]], [[euer]], [[ihr]], [[Ihr]] (formal). In the Akkusativ the masculine gets <b>-en</b>: [[Ich finde seinen Balkon toll.]]"
+      ],
+      info: [
+        { type: "compare", title: "👨 sein or 👩 ihr? The owner decides", cols: [
+          { head: "Jonas → sein", en: "his", color: "#2f6db5", mini: null, pic: "👨", lines: [["sein Balkon", "his balcony"], ["seine Küche", "his kitchen"], ["sein Bad", "his bathroom"], ["seine Zimmer", "his rooms"]] },
+          { head: "Lisa → ihr", en: "her", color: "#d0263d", pic: "👩", lines: [["ihr Balkon", "her balcony"], ["ihre Küche", "her kitchen"], ["ihr Bad", "her bathroom"], ["ihre Zimmer", "her rooms"]] },
+          { head: "Amaka & Yuki → ihr", en: "their", color: "#7b4fb5", pic: "👩👩", lines: [["ihr Balkon", "their balcony"], ["ihre Küche", "their kitchen"], ["ihr Bad", "their bathroom"], ["ihre Zimmer", "their rooms"]] }
+        ], note: "English uses ‘its’ for things: [[Das Haus und sein Garten]] (das Haus → sein) · [[Die Stadt und ihr Rathaus]] (die Stadt → ihr)." },
+        { type: "pattern", title: "📋 All possessive articles · owner + ending", rows: [
+          ["ich →", { opts: ["mein"] }, "· du →", { opts: ["dein"] }, "· er / es →", { opts: ["sein"] }, "· sie →", { opts: ["ihr"] }],
+          ["wir →", { opts: ["unser"] }, "· ihr →", { opts: ["euer"] }, "· sie →", { opts: ["ihr"] }, "· Sie →", { opts: ["Ihr"] }],
+          ["+ ending:", { opts: ["sein Balkon (der)", "sein Bad (das)"], g: "m" }, { opts: ["seine Küche (die)", "seine Zimmer (Pl.)"], g: "f" }]
+        ], note: "[[euer]] loses its e with an ending: [[eure Wohnung]]." }
+      ],
+      widget: {
+        type: "combo", label: "Whose? · pick an owner and a thing",
+        rows: [{ k: "jonas", label: "👨 Jonas" }, { k: "lisa", label: "👩 Lisa" }, { k: "wir", label: "👫 wir" }, { k: "sie", label: "👩👩 Amaka & Yuki" }],
+        cols: [{ k: "balkon", label: "🌿 der Balkon" }, { k: "kueche", label: "🍳 die Küche" }, { k: "bad", label: "🛁 das Bad" }],
+        out: {
+          "jonas|balkon": ["Das ist sein Balkon.", "That's his balcony.", "Jonas → sein · der → –"], "jonas|kueche": ["Das ist seine Küche.", "That's his kitchen.", "die → seine"], "jonas|bad": ["Das ist sein Bad.", "That's his bathroom."],
+          "lisa|balkon": ["Das ist ihr Balkon.", "That's her balcony.", "Lisa → ihr"], "lisa|kueche": ["Das ist ihre Küche.", "That's her kitchen.", "die → ihre"], "lisa|bad": ["Das ist ihr Bad.", "That's her bathroom."],
+          "wir|balkon": ["Das ist unser Balkon.", "That's our balcony."], "wir|kueche": ["Das ist unsere Küche.", "That's our kitchen."], "wir|bad": ["Das ist unser Bad.", "That's our bathroom."],
+          "sie|balkon": ["Das ist ihr Balkon.", "That's their balcony.", "two women → ihr (their)"], "sie|kueche": ["Das ist ihre Küche.", "That's their kitchen."], "sie|bad": ["Das ist ihr Bad.", "That's their bathroom."]
+        }
+      }
+    },
+    {
+      id: "g-genitiv",
+      title: "Names + -s: [[Ottos Haus]] · [[Lisas Wohnung]] · [[Jonas' Zimmer]]",
+      body: [
+        "To say whose something is, add <b>-s</b> to a name (<b>no apostrophe</b>, unlike English!): [[Ottos Haus]], [[Lisas Balkon]], [[Amakas Geburtstag]], [[Deutschlands Hauptstadt]].",
+        "Names ending in <b>-s, -ß, -x, -z</b> just get an apostrophe: [[Jonas' Wohnung]], [[Max' Fahrrad]], [[Moritz' Zimmer]].",
+        "In everyday speech you'll also hear [[von]] + name: [[das Haus von Otto]], [[die Wohnung von Jonas]], and the question [[Wem gehört …?]] / [[Wessen …?]]."
+      ],
+      info: [
+        { type: "merge", title: "🧩 Name + s = owner", rows: [
+          { a: "Otto", b: "s", r: "Ottos", ex: "Ottos Haus", en: "Otto's house" },
+          { a: "Lisa", b: "s", r: "Lisas", ex: "Lisas Wohnung", en: "Lisa's flat" },
+          { a: "Amaka", b: "s", r: "Amakas", ex: "Amakas Geburtstag", en: "Amaka's birthday" },
+          { a: "Jonas", b: "'", r: "Jonas'", ex: "Jonas' Zimmer", en: "Jonas's room" },
+          { a: "Frau Kaya", b: "s", r: "Frau Kayas", ex: "Frau Kayas Hund", en: "Mrs Kaya's dog" }
+        ], note: "No apostrophe before the s: <b>Lisas</b>, not <i>Lisa's</i> (though you'll see it on shop signs!)." }
+      ],
+      widget: {
+        type: "sort", label: "Correct or wrong?",
+        cols: [{ k: "ok", label: "✅ richtig", color: "#1f8a4c" }, { k: "no", label: "❌ falsch", color: "#d0263d" }],
+        items: [{ t: "Ottos Haus", k: "ok" }, { t: "Otto's Haus", k: "no" }, { t: "Jonas' Wohnung", k: "ok" }, { t: "Jonass Wohnung", k: "no" }, { t: "das Haus von Otto", k: "ok" }, { t: "das Otto Haus", k: "no" }, { t: "Lisas Balkon", k: "ok" }, { t: "Balkon Lisa", k: "no" }]
+      }
+    }
+  ],
+
+  expressions: [
+    { fn: "Eine Wohnung beschreiben", fnEn: "describing a home", icon: "🏠", items: [
+      ["Die Wohnung hat drei Zimmer, Küche und Bad.", "The flat has three rooms, a kitchen and a bathroom.", "std", true],
+      ["Sie ist 75 Quadratmeter groß.", "It's 75 square metres.", "std"],
+      ["Das Wohnzimmer ist hell und ruhig.", "The living room is bright and quiet.", "std", true],
+      ["Es gibt einen Balkon / einen Garten.", "There's a balcony / a garden.", "std", true]
+    ] },
+    { fn: "Bewerten", fnEn: "giving an opinion", icon: "⭐", items: [
+      ["Wie findest du die Wohnung / den Balkon?", "What do you think of the flat / the balcony?", "du", true],
+      ["Wie finden Sie …?", "What do you think of …?", "sie"],
+      ["Ich finde sie toll / gemütlich / zu teuer.", "I think it's great / cosy / too expensive.", "std", true],
+      ["Das macht nichts.", "Never mind. / That doesn't matter.", "std"]
+    ] },
+    { fn: "Bei der Besichtigung", fnEn: "at a viewing", icon: "🔍", items: [
+      ["Wie hoch ist die Miete?", "How much is the rent?", "std", true],
+      ["Sind die Nebenkosten inklusive?", "Are the bills included?", "std"],
+      ["Ab wann ist die Wohnung frei?", "From when is the flat free?", "std", true],
+      ["Wir überlegen es uns.", "We'll think about it.", "std"]
+    ] }
+  ],
+
+  sounds: {
+    intro: "<b>ü</b> and <b>u</b> change meaning: [[die Küche]] (kitchen) vs [[der Kuchen]] (cake)! And listen to <b>sein</b> [zaɪn] (s like z) vs <b>ihr</b> [iːɐ] (long ee).",
+    letters: [
+      { l: "ü", name: "[ʏ] · Küche", tip: "Say ‘i’ and round your lips: [[die Küche]], [[die Tür]], [[der Aufzug]] → [[die Aufzüge]].", ex: ["die Küche", "die Tür", "die Aufzüge", "gemütlich"] },
+      { l: "s- + vowel", name: "[z] · sein", tip: "At the start before a vowel, s sounds like English z: [[sein]], [[sauber]], [[das Sofa]].", ex: ["sein Balkon", "sauber", "das Sofa", "seine Küche"] },
+      { l: "ihr", name: "[iːɐ]", tip: "Long ‘ee’ + a short ‘a’ sound: [[ihr]], [[ihre Wohnung]], [[Ihr Zimmer]].", ex: ["ihr", "ihre Küche", "Ihr Zimmer", "hier"] }
+    ],
+    pairs: [
+      { a: ["die Küche", "the kitchen"], b: ["der Kuchen", "the cake"], note: "ü / u" },
+      { a: ["sein Balkon", "his balcony"], b: ["ihr Balkon", "her balcony"], note: "sein / ihr" },
+      { a: ["seine Küche", "his kitchen"], b: ["sein Bad", "his bathroom"], note: "-e / –" },
+      { a: ["hell", "bright"], b: ["hält", "holds"], note: "" },
+      { a: ["Lisas Haus", "Lisa's house"], b: ["Lisa ist zu Haus", "Lisa is at home"], note: "-s" }
+    ]
+  },
+  classify: {
+    label: "👂 his or her?", q: "Listen: whose is it — his (sein) or her (ihr)?",
+    options: ["👨 his · sein", "👩 her · ihr"],
+    items: [{ say: "Das ist sein Zimmer.", a: 0 }, { say: "Das ist ihre Küche.", a: 1 }, { say: "Seine Wohnung ist groß.", a: 0 }, { say: "Ihr Balkon ist klein.", a: 1 }, { say: "Ich finde seinen Garten toll.", a: 0 }, { say: "Ihre Nachbarn sind nett.", a: 1 }, { say: "Sein Bad ist neu.", a: 0 }, { say: "Ihr Hund ist laut.", a: 1 }]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Jonas' Küche ist sehr groß.", ok: false, explain: "« Sie ist leider sehr klein. »" },
+    { type: "mcq", tag: "Dialog 1", q: "Wie ist der Balkon?", options: ["klein, aber ruhig", "groß und laut", "hell und groß"], answer: 0 },
+    { type: "tf", tag: "Dialog 2", s: "Die Wohnung hat achtzig Quadratmeter.", ok: true },
+    { type: "mcq", tag: "Dialog 2", q: "Wie hoch sind die Nebenkosten?", options: ["180 Euro", "720 Euro", "80 Euro"], answer: 0 },
+    { type: "tf", tag: "Dialog 3", s: "Das Fahrrad im Flur gehört Frau Kaya.", ok: false, explain: "Es ist Herrn Bauers Fahrrad." },
+    { type: "tf", tag: "Dialog 4", s: "Emre wohnt im neunten Stock.", ok: true },
+    { type: "mcq", tag: "Dialog 5", q: "Wo ist Ottos Haus?", options: ["mitten im Wald", "im Zentrum", "am Meer"], answer: 0 },
+    { type: "fill", tag: "sein / ihr", sentence: "Lisa wohnt in Leipzig. ___ Wohnung ist hell.", options: ["Ihre", "Seine", "Ihr"], answer: 0 },
+    { type: "fill", tag: "sein / ihr", sentence: "Jonas hat einen Balkon. ___ Balkon ist klein.", options: ["Sein", "Seine", "Ihr"], answer: 0 },
+    { type: "fill", tag: "sein / ihr", sentence: "Tomás findet ___ Küche schmutzig.", options: ["seine", "sein", "ihre"], answer: 0 },
+    { type: "fill", tag: "sein / ihr", sentence: "Amaka und Yuki suchen eine Wohnung. ___ Wohnung ist zu klein.", options: ["Ihre", "Seine", "Unsere"], answer: 0 },
+    { type: "fill", tag: "unser / euer", sentence: "Wir haben einen Garten. ___ Garten ist schön.", options: ["Unser", "Unsere", "Euer"], answer: 0 },
+    { type: "fill", tag: "Akkusativ", sentence: "Ich finde ___ Balkon super.", options: ["seinen", "sein", "seine"], answer: 0 },
+    { type: "fill", tag: "finden", sentence: "Wie findest du die Küche? — Ich finde ___ zu klein.", options: ["sie", "ihn", "es"], answer: 0 },
+    { type: "fill", tag: "finden", sentence: "Wie findest du das Bad? — Ich finde ___ modern.", options: ["es", "sie", "ihn"], answer: 0 },
+    { type: "type", tag: "Genitiv", q: "the flat of Lisa → ___ Wohnung", answers: ["Lisas", "Lisas Wohnung"] },
+    { type: "type", tag: "Genitiv", q: "the room of Jonas → ___ Zimmer", answers: ["Jonas'", "Jonas' Zimmer", "Jonas’", "Jonas’ Zimmer"] },
+    { type: "reply", tag: "Bewerten", prompt: "Wie findest du meine Wohnung?", options: ["Ich finde sie sehr gemütlich!", "Ich finde sie im dritten Stock.", "Sie findet mich toll."], answer: 0 },
+    { type: "reply", tag: "Besichtigung", prompt: "Die Miete ist 900 Euro warm.", options: ["Hm, das ist ziemlich teuer.", "Das macht nichts, gern geschehen.", "Ich bin warm."], answer: 0 },
+    { type: "order", tag: "Bilden Sie den Satz", en: "The flat has two rooms and a balcony.", words: ["Die", "Wohnung", "hat", "zwei", "Zimmer", "und", "einen", "Balkon."] },
+    { type: "order", tag: "Bilden Sie den Satz", en: "I think his kitchen is too small.", words: ["Ich", "finde", "seine", "Küche", "zu", "klein."] },
+    { type: "mcq", tag: "Wortschatz", q: "Wo schläft man?", options: ["im Schlafzimmer", "im Flur", "im Keller"], answer: 0 },
+    { type: "mcq", tag: "Wortschatz", q: "Das Gegenteil von « laut » ist …", options: ["ruhig", "hell", "billig"], answer: 0 },
+    { type: "mcq", tag: "Wortschatz", q: "Plural: der Garten → die …", options: ["Gärten", "Gartens", "Gartenen"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What's the problem with the flat?", say: "Die Wohnung ist hell und schön, aber sie ist sehr laut. Sie liegt an einer großen Straße.", options: ["It's noisy.", "It's dark.", "It's too small."], answer: 0 },
+    { type: "listen", tag: "Hören", q: "How much is the rent?", say: "Die Miete ist fünfhundertsechzig Euro, die Nebenkosten sind hundertzwanzig Euro.", options: ["560 €", "650 €", "120 €"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "🔍 Wohnungsbesichtigung", brief: "You're viewing a flat. Ask the landlord about it.", memo: ["Wie groß ist …?", "Wie hoch ist die Miete?", "Gibt es einen …?", "Ab wann …?"], partner: "m6", you: "f4",
+      turns: [
+        { them: "Guten Tag! Das ist die Wohnung. Bitte, kommen Sie rein.", themEn: "Hello! This is the flat. Please come in.", hint: "Ask how big the flat is.", you: "Guten Tag! Wie groß ist die Wohnung?", youEn: "Hello! How big is the flat?" },
+        { them: "Sechzig Quadratmeter, zwei Zimmer.", themEn: "Sixty square metres, two rooms.", hint: "Ask about the rent.", you: "Und wie hoch ist die Miete?", youEn: "And how much is the rent?" },
+        { them: "Sechshundert Euro warm.", themEn: "Six hundred euros including bills.", hint: "Ask if there's a balcony.", you: "Gibt es einen Balkon?", youEn: "Is there a balcony?" },
+        { them: "Nein, leider nicht. Aber es gibt einen Garten.", themEn: "No, unfortunately not. But there's a garden.", hint: "Ask from when the flat is free.", you: "Ab wann ist die Wohnung frei?", youEn: "From when is the flat free?" }
+      ] },
+    { title: "🏠 Wie findest du …?", brief: "A friend shows you their new flat. Give your opinion.", memo: ["Ich finde … toll / gemütlich / zu klein", "Das macht nichts."], partner: "m5", you: "m3",
+      turns: [
+        { them: "Das ist mein Wohnzimmer. Wie findest du es?", themEn: "This is my living room. What do you think of it?", hint: "Very bright and cosy.", you: "Ich finde es sehr hell und gemütlich!", youEn: "I think it's very bright and cosy!" },
+        { them: "Und hier ist die Küche. Sie ist ein bisschen klein.", themEn: "And here's the kitchen. It's a bit small.", hint: "Say it doesn't matter.", you: "Das macht nichts. Sie ist sehr modern.", youEn: "Never mind. It's very modern." },
+        { them: "Und der Balkon?", themEn: "And the balcony?", hint: "You think it's great.", you: "Ich finde ihn toll!", youEn: "I think it's great!" }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Wohnungsanzeigen", intro: "Write an advert for your own flat (or a dream flat) and compare flats in class.",
+      steps: [["Vorbereitung", ["Collect real or invented details: rooms, m², rent, Nebenkosten, balcony, floor, area.", "Learn the abbreviations: Zi., m², NK, EG, OG, ab sofort."]], ["Durchführung", ["Write an ad like the model (with abbreviations), then write it out in full sentences.", "Draw a small floor plan."]], ["Präsentation", ["Present your flat: [[Meine Wohnung hat … Zimmer. Sie ist … groß. Ich finde sie …]]", "The class votes for the best flat for a student, a family and a dog owner."]]],
+      phrases: ["Die Wohnung hat …", "Sie ist … m² groß.", "Die Miete ist …", "Ich finde …"],
+      model: { type: "card", style: "label", caption: "📰 A flat advert · tap a line to hear it in full", title: "SCHÖNE 3-ZI.-WHG. IN LEIPZIG-SÜD", sub: "ab sofort frei", rows: [["3 Zi., Kü., Bad, Balkon", "80 m²", "Drei Zimmer, Küche, Bad und Balkon, achtzig Quadratmeter"], ["2. OG, Aufzug", "", "im zweiten Obergeschoss, mit Aufzug"], ["Miete", "720 € + 180 € NK", "Die Miete ist siebenhundertzwanzig Euro plus hundertachtzig Euro Nebenkosten."], ["Kaution", "2 Monatsmieten", "Die Kaution ist zwei Monatsmieten."], ["Lage", "ruhig, zentral, nah am Park", "Die Wohnung liegt ruhig und zentral, nah am Park."]], foot: "Tel. 0341 / 55 66 77 · Herr Krüger" } }
+  ],
+  pruefung: {
+    skill: "Lesen, Teil 2", title: "Goethe A1 reading part 2: adverts and web pages",
+    about: "In <b>Lesen Teil 2</b> you read <b>two short adverts or web pages</b> and choose the one that fits a person's situation (a or b). For flats, check: <b>number of rooms, price, area, pets, date</b>.",
+    tips: ["Underline the key need in the task (e.g. ‘with a garden’, ‘under 600 €’).", "Look for the abbreviations: [[NK]], [[warm]], [[kalt]], [[ab sofort]], [[Haustiere erlaubt]].", "Watch out for [[nicht]] / [[kein]] / [[nur]] in the adverts."],
+    docs: [{ type: "card", style: "label", caption: "🏠 Two adverts", title: "WOHNUNGEN", sub: "a) und b)", rows: [["a) 2 Zi., 55 m²", "590 € warm, Balkon, keine Haustiere, ab 1. März"], ["b) 2 Zi., 60 m²", "650 € warm, Garten, Hunde erlaubt, ab sofort"]] }],
+    items: [
+      { type: "mcq", q: "Selin's mother has a dog. Which flat?", options: ["b", "a"], answer: 0, keepOrder: true, explain: "b: Hunde erlaubt" },
+      { type: "mcq", q: "Yuki wants to pay under 600 €. Which flat?", options: ["a", "b"], answer: 0, keepOrder: true, explain: "a: 590 € warm" },
+      { type: "mcq", q: "Tomás needs a flat now. Which one?", options: ["b", "a"], answer: 0, keepOrder: true, explain: "b: ab sofort" },
+      { type: "mcq", q: "Jonas wants a garden. Which one?", options: ["b", "a"], answer: 0, keepOrder: true }
+    ]
+  },
+  spiel: {
+    title: "Wem gehört das? · whose is it?",
+    intro: "Read the clue and choose the right possessive.",
+    items: [
+      { type: "mcq", q: "Lisa has a cat. It's ___ Katze.", options: ["ihre", "seine", "ihr"], answer: 0 },
+      { type: "mcq", q: "Emre has a car. It's ___ Auto.", options: ["sein", "seine", "ihr"], answer: 0 },
+      { type: "mcq", q: "The children have a room. It's ___ Zimmer.", options: ["ihr", "sein", "ihre"], answer: 0 },
+      { type: "mcq", q: "We have a garden. It's ___ Garten.", options: ["unser", "unsere", "euer"], answer: 0 },
+      { type: "mcq", q: "Otto has a house. It's ___ Haus.", options: ["Ottos", "Otto's", "Ottos'"], answer: 0 },
+      { type: "mcq", q: "Herr Bauer has a bike. It's ___ Fahrrad.", options: ["sein", "ihr", "seine"], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "bars", title: "📊 Renting or owning? Share of households that rent (approx.)", unit: " %", items: [
+      { fr: "die Schweiz", en: "Switzerland", v: 58, pic: "🇨🇭" }, { fr: "Deutschland", en: "Germany", v: 53, pic: "🇩🇪" }, { fr: "Österreich", en: "Austria", v: 45, pic: "🇦🇹" }, { fr: "EU-Durchschnitt", en: "EU average", v: 31, pic: "🇪🇺" }
+    ], source: "Rounded, approximate figures; exact values vary by survey and year.", note: "Germany and Switzerland are countries of renters: [[Die meisten Leute wohnen zur Miete.]]" }
+  ],
+  culture: [
+    { icon: "🏢", kind: "Landeskunde", t: "Zur Miete wohnen", d: "In Germany and Switzerland, more than half of all households rent. Flats often come <b>without a kitchen</b>: tenants bring their own and take it with them when they move! Rent is given <b>kalt</b> (without heating and bills) or <b>warm</b> (with)." },
+    { icon: "👥", kind: "Landeskunde", t: "Die WG", d: "Students and young professionals often live in a <b>WG</b> (Wohngemeinschaft). There's usually a <b>Putzplan</b> (cleaning rota) on the fridge. To get a room, you go to a <b>WG-Casting</b>: an interview with the flatmates!" },
+    { icon: "🤫", kind: "Übrigens", t: "Die Hausordnung", d: "Many buildings have house rules: <b>Ruhezeit</b> (quiet time, often 10 p.m.–6 a.m. and on Sundays), when to clean the stairs, how to sort the rubbish. Neighbours take them seriously!" },
+    { icon: "🇦🇹", kind: "D-A-CH", t: "Wien und der Gemeindebau", d: "In Vienna, a very large share of people live in city-owned or subsidised flats (<b>Gemeindebau</b>), which keeps rents relatively low. Switzerland says <b>die Wohnung</b> too, but rooms are counted with the kitchen differently: a <b>3,5-Zimmer-Wohnung</b> is common!" },
+    { icon: "🙃", kind: "Klischee?", t: "« Every German owns a house with a garden. »", d: "No: Germany has one of the lowest home-ownership rates in Europe. In big cities like Berlin, Leipzig or Munich most people rent a flat in a <b>Mehrfamilienhaus</b>." }
+  ],
+  tips: [
+    { icon: "👫", t: "Owner → word, thing → ending", d: "Owner: he → [[sein]], she / they → [[ihr]]. Thing: die / plural → add -e: [[seine Küche]], [[ihre Zimmer]]." },
+    { icon: "✍️", t: "No apostrophe", d: "[[Lisas Wohnung]], not Lisa's. Only after s / x / z: [[Jonas' Zimmer]]." },
+    { icon: "🔑", t: "kalt or warm?", d: "In ads, [[Miete kalt]] excludes heating and bills; [[warm]] includes them." }
+  ],
+  mistakes: [
+    ["Lisa und sein Balkon", "Lisa und ihr Balkon", "owner female → ihr"],
+    ["Jonas und ihre Küche", "Jonas und seine Küche", "owner male → sein"],
+    ["Das ist seine Bad.", "Das ist sein Bad.", "das Bad → sein"],
+    ["Lisa's Wohnung", "Lisas Wohnung", "no apostrophe"],
+    ["Ich finde der Balkon toll.", "Ich finde den Balkon toll.", "finden + Akkusativ"],
+    ["Wie findest du die Küche? — Ich finde es klein.", "Ich finde sie klein.", "die Küche → sie"],
+    ["Die Wohnung hat 60 Meter.", "Die Wohnung hat 60 Quadratmeter.", "m² = Quadratmeter"],
+    ["euere Wohnung", "eure Wohnung", "euer + -e → eure"]
+  ]
+});
+</script><script>// Lektion 15 · Mein Viertel gefällt mir! (Menschen A1, Modul 5, book pp. 83–86: In der Stadt)
+// Topic: your neighbourhood · rating a place · asking about facilities · a blog about a district
+// Grammar: verbs with the Dativ (gefallen, gehören, helfen, danken, schmecken, passen) · personal pronouns in the Dativ (mir, dir, ihm…)
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l15", rubrique: 5, num: 15,
+  title: "I like my neighbourhood!",
+  titleFr: "Mein Viertel gefällt mir!",
+  pages: "Book pp. 83–86 · In der Stadt",
+  opener: { fr: "Wie gefällt dir dein neues Viertel? — Es gefällt mir sehr gut! Hier ist immer etwas los.", en: "How do you like your new neighbourhood? — I like it a lot! There's always something going on here." },
+  hero: { scene: "rue", people: { "Amaka": "f4", "Emre": "m3", "Yuki": "f2" } },
+  situations: [
+    ["🏘️", "Mein Viertel", "your area: [[das Viertel]], [[der Stadtteil]], [[das Zentrum]], [[am Stadtrand]], [[auf dem Land]]"],
+    ["🏊", "Einrichtungen", "facilities: [[das Schwimmbad]], [[die Bibliothek]], [[der Spielplatz]], [[das Fitnessstudio]], [[der Markt]]"],
+    ["👍", "Bewerten", "[[Das Viertel gefällt mir.]] · [[Hier ist immer etwas los.]] · [[Mir gefällt es hier nicht.]]"],
+    ["❓", "Nach Einrichtungen fragen", "[[Gibt es hier ein Schwimmbad?]] · [[Wo kann man hier gut essen?]]"],
+    ["🧩", "Dativ-Verben", "[[gefallen]], [[gehören]], [[helfen]], [[danken]], [[schmecken]], [[passen]] + [[mir]], [[dir]], [[ihm]], [[ihr]]…"]
+  ],
+  goals: [
+    "Name facilities in town: [[die Bibliothek]], [[das Schwimmbad]], [[der Spielplatz]], [[das Theater]], [[die Kneipe]]…",
+    "Ask what there is in an area: [[Gibt es hier in der Nähe einen Markt?]] · [[Was kann man hier machen?]]",
+    "Say what you like and don't like about a place: [[Der Park gefällt mir.]] · [[Die Straßen gefallen mir nicht.]]",
+    "Use verbs with the Dativ: [[Das gehört mir.]] · [[Kannst du mir helfen?]] · [[Das schmeckt ihm.]] · [[Passt dir Freitag?]]",
+    "Use the Dativ pronouns [[mir]], [[dir]], [[ihm]], [[ihr]], [[uns]], [[euch]], [[ihnen]], [[Ihnen]]",
+    "Read a short blog post about a district"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "rating a place · asking about facilities · talking about your neighbourhood"],
+    ["🧩", "Grammatik", "Verben mit Dativ · Personalpronomen im Dativ"],
+    ["🗂️", "Wortschatz", "facilities and places · city vs countryside · adjectives for places"],
+    ["🔊", "Aussprache", "long vowels in mir, dir, ihr · ihm (m) vs ihn (n) · gefällt / gefallen"],
+    ["⭐", "The phrase to learn first", "[[Wie gefällt dir dein Viertel? — Es gefällt mir sehr gut!]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "How do you like it here?", titleFr: "Auf dem Markt · Wie gefällt dir Plagwitz?",
+      note: "Amaka has moved to a new district. She meets Emre at the market. Listen to [[gefällt dir]] / [[gefällt mir]]: the thing you like is the subject!",
+      scene: "marche", people: { "Emre": "m3", "Amaka": "f4" },
+      lines: [
+        ["Emre", "Hallo Amaka! Du wohnst jetzt in Plagwitz, oder? Wie gefällt dir das Viertel?", "Hi Amaka! You live in Plagwitz now, don't you? How do you like the area?"],
+        ["Amaka", "Es gefällt mir super! Hier ist immer etwas los: Cafés, Galerien, Konzerte …", "I love it! There's always something going on here: cafés, galleries, concerts …"],
+        ["Emre", "Und der Kanal! Am Wasser ist es im Sommer wunderschön.", "And the canal! By the water it's beautiful in summer."],
+        ["Amaka", "Ja, die Kanäle gefallen mir am besten. Und der Markt hier am Samstag.", "Yes, I like the canals best. And the market here on Saturdays."],
+        ["Emre", "Gibt es auch etwas, was dir nicht gefällt?", "Is there anything you don't like?"],
+        ["Amaka", "Hm, die Mieten! Sie sind in den letzten Jahren sehr teuer geworden.", "Hm, the rents! They've become very expensive in the last few years."]
+      ],
+      glossary: [["das Viertel", "the neighbourhood, district"], ["Wie gefällt dir …?", "How do you like …?"], ["Es gefällt mir.", "I like it."], ["Hier ist immer etwas los.", "There's always something going on here."], ["der Kanal", "the canal"]]
+    },
+    {
+      id: "d2", n: 2, title: "Is there a swimming pool here?", titleFr: "Im Bürgerbüro · Gibt es hier ein Schwimmbad?",
+      note: "Frau Kaya has just moved in with her daughter Selin. She asks about facilities. Listen to [[Gibt es hier …?]] and to [[Ihnen]] (formal Dativ).",
+      scene: "bureau", staff: "Mitarbeiter", people: { "Mitarbeiter": "m6", "Frau Kaya": "f5", "Selin": "k2" },
+      lines: [
+        ["Frau Kaya", "Guten Tag! Wir sind neu in Leipzig. Können Sie uns ein paar Informationen geben?", "Hello! We're new in Leipzig. Can you give us some information?"],
+        ["Mitarbeiter", "Gern. Hier ist eine Broschüre für Neubürger. Was suchen Sie denn?", "Of course. Here's a brochure for new residents. What are you looking for?"],
+        ["Selin", "Gibt es hier ein Schwimmbad?", "Is there a swimming pool here?"],
+        ["Mitarbeiter", "Ja, ganz in der Nähe, in der Schwimmhalle Nord. Und im Sommer gibt es auch Seen.", "Yes, very close by, the Nord swimming hall. And in summer there are lakes too."],
+        ["Frau Kaya", "Und eine Bibliothek? Meine Tochter liest sehr gern.", "And a library? My daughter loves reading."],
+        ["Mitarbeiter", "Die Stadtbibliothek ist im Zentrum. Der Ausweis für Kinder ist kostenlos. Hilft Ihnen das?", "The city library is in the centre. A card for children is free. Does that help you?"],
+        ["Frau Kaya", "Ja, sehr! Vielen Dank.", "Yes, a lot! Thank you very much."],
+        ["Mitarbeiter", "Gern geschehen. Ich wünsche Ihnen eine gute Zeit in Leipzig!", "You're welcome. I wish you a good time in Leipzig!"]
+      ],
+      glossary: [["Gibt es hier …?", "Is there … here?"], ["die Broschüre", "the brochure"], ["das Schwimmbad / die Schwimmhalle", "the swimming pool"], ["die Bibliothek", "the library"], ["der Ausweis", "the card, ID"], ["Hilft Ihnen das?", "Does that help you?"]]
+    },
+    {
+      id: "d3", n: 3, title: "Whose is this?", titleFr: "Im Park · Gehört der Ball dir?",
+      note: "A ball lands at Yuki's feet. Listen to [[gehören]] + Dativ: [[Gehört der Ball dir?]] · [[Er gehört ihm.]]",
+      scene: "jardin", people: { "Yuki": "f2", "Selin": "k2", "Jonas": "m5" },
+      lines: [
+        ["Yuki", "Oh, ein Ball! Gehört der Ball dir?", "Oh, a ball! Is this ball yours?"],
+        ["Selin", "Nein, er gehört mir nicht. Ich glaube, er gehört ihm, dem Mann da.", "No, it's not mine. I think it belongs to him, that man over there."],
+        ["Jonas", "Ja, der gehört mir! Danke! Oh, hallo Yuki!", "Yes, it's mine! Thanks! Oh, hi Yuki!"],
+        ["Yuki", "Jonas! Spielst du hier oft Fußball?", "Jonas! Do you often play football here?"],
+        ["Jonas", "Jeden Sonntag mit Kollegen. Der Park gefällt uns sehr. Möchtest du mitspielen?", "Every Sunday with colleagues. We really like the park. Would you like to join in?"],
+        ["Yuki", "Fußball? Nein danke, das ist nichts für mich. Aber ich schaue euch gern zu!", "Football? No thanks, that's not my thing. But I'm happy to watch you!"]
+      ],
+      glossary: [["gehören + Dativ", "to belong to"], ["Gehört das dir?", "Is that yours?"], ["ihm", "(to) him"], ["uns", "(to) us"], ["zuschauen", "to watch"]]
+    },
+    {
+      id: "d4", n: 4, title: "City or countryside?", titleFr: "Im Café · Stadt oder Land?",
+      note: "Lisa grew up in a village. She and Tomás compare city and country life. Listen to the pros and cons and to [[gefallen]] in the plural: [[gefallen]].",
+      scene: "cafe", people: { "Lisa": "f1", "Tomás": "m1" },
+      lines: [
+        ["Tomás", "Lisa, du kommst doch vom Land, oder? Was ist besser: Stadt oder Land?", "Lisa, you're from the countryside, aren't you? What's better: city or country?"],
+        ["Lisa", "Ich bin in einem Dorf mit dreihundert Einwohnern groß geworden. Die Natur dort gefällt mir sehr.", "I grew up in a village with three hundred inhabitants. I really like the nature there."],
+        ["Tomás", "Und was gefällt dir nicht?", "And what don't you like?"],
+        ["Lisa", "Es gibt keinen Supermarkt, kein Kino, und der Bus fährt nur zweimal am Tag!", "There's no supermarket, no cinema, and the bus only runs twice a day!"],
+        ["Tomás", "Oh, das ist nichts für mich. Mir gefallen große Städte: die Museen, die Restaurants, die Leute …", "Oh, that's not for me. I like big cities: the museums, the restaurants, the people …"],
+        ["Lisa", "Aber die Stadt ist laut und hektisch! Am Wochenende fahre ich gern zu meinen Eltern. Da ist es so ruhig.", "But the city is noisy and hectic! At weekends I like going to my parents'. It's so quiet there."]
+      ],
+      glossary: [["vom Land", "from the countryside"], ["das Dorf", "the village"], ["der Einwohner", "the inhabitant"], ["die Natur", "nature"], ["hektisch", "hectic"]]
+    },
+    {
+      id: "d5", n: 5, title: "Can you help me?", titleFr: "Im Treppenhaus · Kannst du mir helfen?",
+      note: "Malte brings Amaka a plant for her new flat. Listen to [[helfen]], [[danken]], [[passen]] and [[schenken]] with the Dativ.",
+      scene: "maison", people: { "Malte": "m2", "Amaka": "f4" },
+      lines: [
+        ["Malte", "Amaka, kannst du mir mal helfen? Die Pflanze ist ganz schön schwer!", "Amaka, can you give me a hand? The plant's really heavy!"],
+        ["Amaka", "Oh, eine Pflanze! Für mich?", "Oh, a plant! For me?"],
+        ["Malte", "Ja, ich schenke dir eine Pflanze für deine neue Wohnung. Gefällt sie dir?", "Yes, I'm giving you a plant for your new flat. Do you like it?"],
+        ["Amaka", "Sie gefällt mir sehr! Ich danke dir. Sie passt super auf den Balkon.", "I love it! Thank you. It'll fit perfectly on the balcony."],
+        ["Malte", "Gern. Und wann ist die Einweihungsparty? Passt dir Samstag?", "You're welcome. And when's the housewarming party? Does Saturday suit you?"],
+        ["Amaka", "Samstag passt mir gut! Ich schreibe euch allen eine Nachricht.", "Saturday suits me fine! I'll send you all a message."]
+      ],
+      glossary: [["Kannst du mir helfen?", "Can you help me?"], ["schwer", "heavy"], ["schenken", "to give (as a present)"], ["Ich danke dir.", "Thank you."], ["Passt dir Samstag?", "Does Saturday suit you?"], ["die Einweihungsparty", "the housewarming party"]]
+    }
+  ],
+
+  vocab: [
+    { t: "das Viertel", pl: "die Viertel", g: "n", en: "the neighbourhood, quarter", pic: "🏘️", cat: "Die Stadt" },
+    { t: "der Stadtteil", pl: "die Stadtteile", g: "m", en: "the district", pic: "🗺️", cat: "Die Stadt" },
+    { t: "das Zentrum", pl: "die Zentren", g: "n", en: "the centre", pic: "🎯", cat: "Die Stadt", note: "[[im Zentrum]]" },
+    { t: "der Stadtrand", g: "m", en: "the outskirts", pic: "🏡", cat: "Die Stadt", note: "[[am Stadtrand]]" },
+    { t: "das Dorf", pl: "die Dörfer", g: "n", en: "the village", pic: "🛖", cat: "Die Stadt" },
+    { t: "das Land", g: "n", en: "the countryside", pic: "🌾", cat: "Die Stadt", note: "[[auf dem Land]] · also = country" },
+    { t: "der Einwohner", pl: "die Einwohner", g: "m", en: "the inhabitant", pic: "🧑‍🤝‍🧑", cat: "Die Stadt", note: "[[die Einwohnerin]]" },
+    { t: "die Bibliothek", pl: "die Bibliotheken", g: "f", en: "the library", pic: "📚", cat: "Einrichtungen" },
+    { t: "das Schwimmbad", pl: "die Schwimmbäder", g: "n", en: "the swimming pool", pic: "🏊", cat: "Einrichtungen" },
+    { t: "der Spielplatz", pl: "die Spielplätze", g: "m", en: "the playground", pic: "🛝", cat: "Einrichtungen" },
+    { t: "das Fitnessstudio", pl: "die Fitnessstudios", g: "n", en: "the gym", pic: "🏋️", cat: "Einrichtungen" },
+    { t: "der Markt", pl: "die Märkte", g: "m", en: "the market", pic: "🧺", cat: "Einrichtungen" },
+    { t: "das Theater", pl: "die Theater", g: "n", en: "the theatre", pic: "🎭", cat: "Einrichtungen" },
+    { t: "die Kneipe", pl: "die Kneipen", g: "f", en: "the pub, bar", pic: "🍻", cat: "Einrichtungen" },
+    { t: "das Restaurant", pl: "die Restaurants", g: "n", en: "the restaurant", pic: "🍽️", cat: "Einrichtungen" },
+    { t: "das Café", pl: "die Cafés", g: "n", en: "the café", pic: "☕", cat: "Einrichtungen" },
+    { t: "die Galerie", pl: "die Galerien", g: "f", en: "the gallery", pic: "🖼️", cat: "Einrichtungen" },
+    { t: "der Kindergarten", pl: "die Kindergärten", g: "m", en: "the nursery school", pic: "🧸", cat: "Einrichtungen", note: "also [[die Kita]]" },
+    { t: "das Einkaufszentrum", pl: "die Einkaufszentren", g: "n", en: "the shopping centre", pic: "🛍️", cat: "Einrichtungen" },
+    { t: "der See", pl: "die Seen", g: "m", en: "the lake", pic: "🏞️", cat: "Natur", note: "≠ [[die See]] (the sea)" },
+    { t: "der Fluss", pl: "die Flüsse", g: "m", en: "the river", pic: "🌊", cat: "Natur" },
+    { t: "der Wald", pl: "die Wälder", g: "m", en: "the forest", pic: "🌲", cat: "Natur" },
+    { t: "die Natur", g: "f", en: "nature", pic: "🍃", cat: "Natur" },
+    { t: "die Pflanze", pl: "die Pflanzen", g: "f", en: "the plant", pic: "🪴", cat: "Natur" },
+    { t: "gefallen", en: "to please (= to like)", pic: "👍", cat: "Dativ-Verben", note: "[[Das gefällt mir.]] · [[es gefällt]] (a → ä)" },
+    { t: "gehören", en: "to belong to", pic: "🏷️", cat: "Dativ-Verben", note: "[[Das gehört mir.]]" },
+    { t: "helfen", en: "to help", pic: "🤝", cat: "Dativ-Verben", note: "[[Ich helfe dir.]] · [[du hilfst]]" },
+    { t: "danken", en: "to thank", pic: "🙏", cat: "Dativ-Verben", note: "[[Ich danke Ihnen.]]" },
+    { t: "passen", en: "to suit; to fit", pic: "🧩", cat: "Dativ-Verben", note: "[[Passt dir Montag?]]" },
+    { t: "schmecken", en: "to taste (good)", pic: "😋", cat: "Dativ-Verben", note: "[[Schmeckt es dir?]]" },
+    { t: "schenken", en: "to give (as a gift)", pic: "🎁", cat: "Dativ-Verben", note: "[[Ich schenke dir ein Buch.]]" },
+    { t: "hektisch", en: "hectic", pic: "🌀", cat: "Adjektive" },
+    { t: "schön", en: "beautiful, nice", pic: "🌺", cat: "Adjektive" },
+    { t: "langweilig", en: "boring", pic: "🥱", cat: "Adjektive" },
+    { t: "interessant", en: "interesting", pic: "🤩", cat: "Adjektive" },
+    { t: "sicher", en: "safe", pic: "🛡️", cat: "Adjektive" }
+  ],
+
+  grammar: [
+    {
+      id: "g-gefallen",
+      title: "[[gefallen]]: [[Das Viertel gefällt mir.]] = I like the neighbourhood",
+      body: [
+        "[[gefallen]] works ‘backwards’: the thing you like is the <b>subject</b> and the person is in the <b>Dativ</b>: [[Der Park gefällt mir.]] (lit. ‘The park pleases me.’)",
+        "So the verb agrees with the <b>thing</b>: one thing → [[gefällt]] · several things → [[gefallen]]: [[Die Cafés gefallen mir.]] Question: [[Wie gefällt dir …?]] · [[Gefällt Ihnen Leipzig?]]",
+        "[[gefallen]] is for things you see and experience (a town, a flat, clothes, a film). For food use [[schmecken]] ([[Der Kuchen schmeckt mir.]]); for things you like in general you can still say [[Ich mag …]]."
+      ],
+      info: [
+        { type: "sk", title: "🔄 Who likes what? The thing is the subject", head: { p1: "Position 1", v: "Verb · Pos. 2", mf: "Dativ (person)", end: "…" }, rows: [
+          { parts: [["Der Park", "p1"], ["gefällt", "v"], ["mir", "mf"]], en: "I like the park." },
+          { parts: [["Die Cafés", "p1"], ["gefallen", "v"], ["uns", "mf"], ["sehr.", "end"]], en: "We like the cafés a lot." },
+          { parts: [["Wie", "p1"], ["gefällt", "v"], ["dir", "mf"], ["Leipzig?", "end"]], en: "How do you like Leipzig?" },
+          { parts: [["Mir", "p1"], ["gefällt", "v"], ["die Natur", "mf"], ["am besten.", "end"]], en: "I like nature best." }
+        ], note: "Position 1 can also be the Dativ: [[Mir gefällt …]] (stressing ‘me’)." },
+        { type: "scale", title: "👍 How much do you like it?", colors: ["#d0263d", "#1f8a4c"], items: [
+          { v: 4, fr: "Das gefällt mir gar nicht.", en: "I don't like it at all.", pic: "😖" }, { v: 28, fr: "Das gefällt mir nicht so.", en: "I don't really like it.", pic: "😕" },
+          { v: 55, fr: "Das gefällt mir.", en: "I like it.", pic: "🙂" }, { v: 78, fr: "Das gefällt mir sehr gut.", en: "I like it a lot.", pic: "😃" }, { v: 96, fr: "Das gefällt mir am besten!", en: "I like that best!", pic: "😍" }
+        ], ends: ["👎", "❤️"] }
+      ],
+      widget: {
+        type: "combo", label: "gefällt or gefallen? · pick a person and a thing",
+        rows: [{ k: "ich", label: "ich → mir" }, { k: "du", label: "du → dir (Frage)" }, { k: "er", label: "Tomás → ihm" }, { k: "wir", label: "wir → uns" }],
+        cols: [{ k: "park", label: "🌳 der Park" }, { k: "stadt", label: "🏙️ die Stadt" }, { k: "cafes", label: "☕ die Cafés (Pl.)" }],
+        out: {
+          "ich|park": ["Der Park gefällt mir.", "I like the park.", "one thing → <b>gefällt</b>"], "ich|stadt": ["Die Stadt gefällt mir.", "I like the city."], "ich|cafes": ["Die Cafés gefallen mir.", "I like the cafés.", "plural → <b>gefallen</b>"],
+          "du|park": ["Gefällt dir der Park?", "Do you like the park?"], "du|stadt": ["Wie gefällt dir die Stadt?", "How do you like the city?"], "du|cafes": ["Gefallen dir die Cafés?", "Do you like the cafés?"],
+          "er|park": ["Der Park gefällt ihm.", "He likes the park.", "er → <b>ihm</b>"], "er|stadt": ["Die Stadt gefällt ihm sehr.", "He likes the city a lot."], "er|cafes": ["Die Cafés gefallen ihm.", "He likes the cafés."],
+          "wir|park": ["Der Park gefällt uns.", "We like the park."], "wir|stadt": ["Die Stadt gefällt uns nicht so.", "We don't really like the city."], "wir|cafes": ["Die Cafés gefallen uns sehr gut.", "We like the cafés a lot."]
+        }
+      }
+    },
+    {
+      id: "g-dativpron",
+      title: "Dativ pronouns: [[mir]], [[dir]], [[ihm]], [[ihr]], [[uns]], [[euch]], [[ihnen]], [[Ihnen]]",
+      body: [
+        "Some verbs always take a <b>Dativ</b> person: [[gefallen]], [[gehören]], [[helfen]], [[danken]], [[passen]], [[schmecken]], [[gratulieren]]: [[Ich helfe dir.]] · [[Das Buch gehört ihr.]] · [[Ich danke Ihnen!]]",
+        "Others have a Dativ person <b>and</b> an Akkusativ thing: [[schenken]], [[geben]], [[zeigen]], [[schreiben]]: [[Ich schenke dir eine Pflanze.]] (to you · a plant).",
+        "Compare with the Akkusativ (Lektion 20): [[mich]] / [[mir]], [[dich]] / [[dir]], [[ihn]] / [[ihm]]. Only the 1st / 2nd singular and er-forms differ much; [[uns]] and [[euch]] are the same in both cases."
+      ],
+      info: [
+        { type: "compare", title: "📋 Personal pronouns: Nominativ → Dativ", cols: [
+          { head: "Singular", color: "#2f6db5", pic: "🧍", lines: [["ich → mir", "me / to me"], ["du → dir", "you / to you"], ["er → ihm", "him"], ["sie → ihr", "her"], ["es → ihm", "it"]] },
+          { head: "Plural", color: "#7b4fb5", pic: "👨‍👩‍👧", lines: [["wir → uns", "us"], ["ihr → euch", "you (all)"], ["sie → ihnen", "them"], ["Sie → Ihnen", "you (formal)"]] }
+        ], note: "Careful: [[ihr]] can be ‘you all’ (Nominativ) or ‘to her’ (Dativ). [[Ihnen]] with a capital = formal ‘you’." },
+        { type: "pattern", title: "🧩 Dativ verbs · tap to hear", rows: [
+          [{ opts: ["Kannst du mir", "Können Sie mir"] }, "helfen?"],
+          ["Das Fahrrad", { opts: ["gehört mir.", "gehört ihm.", "gehört uns."] }],
+          [{ opts: ["Schmeckt es dir?", "Schmeckt es Ihnen?"] }],
+          [{ opts: ["Passt dir", "Passt Ihnen"] }, "Montag?"],
+          ["Ich", { opts: ["danke dir!", "danke Ihnen!"] }]
+        ] }
+      ],
+      widget: {
+        type: "combo", label: "Dativ verb + pronoun · pick a verb and a person",
+        rows: [{ k: "helfen", label: "🤝 helfen" }, { k: "gehoeren", label: "🏷️ gehören" }, { k: "danken", label: "🙏 danken" }, { k: "schmecken", label: "😋 schmecken" }],
+        cols: [{ k: "mir", label: "ich → mir" }, { k: "ihr", label: "Lisa → ihr" }, { k: "ihnen", label: "Sie → Ihnen" }],
+        out: {
+          "helfen|mir": ["Kannst du mir helfen?", "Can you help me?"], "helfen|ihr": ["Ich helfe ihr.", "I'm helping her."], "helfen|ihnen": ["Kann ich Ihnen helfen?", "Can I help you?", "formal: <b>Ihnen</b>"],
+          "gehoeren|mir": ["Das Fahrrad gehört mir.", "The bike is mine."], "gehoeren|ihr": ["Der Ball gehört ihr.", "The ball is hers."], "gehoeren|ihnen": ["Gehört die Tasche Ihnen?", "Is this bag yours?"],
+          "danken|mir": ["Du dankst mir? Gern geschehen!", "You're thanking me? You're welcome!"], "danken|ihr": ["Ich danke ihr für die Pflanze.", "I thank her for the plant."], "danken|ihnen": ["Ich danke Ihnen!", "Thank you!", "very polite"],
+          "schmecken|mir": ["Die Suppe schmeckt mir.", "I like the soup."], "schmecken|ihr": ["Schmeckt es ihr?", "Does she like it?"], "schmecken|ihnen": ["Schmeckt es Ihnen?", "Are you enjoying your meal?", "what waiters ask!"]
+        }
+      }
+    },
+    {
+      id: "g-viertel",
+      title: "Talking about a place: [[Gibt es hier …?]] · [[Hier kann man …]] · [[Hier ist viel los.]]",
+      body: [
+        "Ask about facilities with [[es gibt]] + Akkusativ: [[Gibt es hier einen Markt / eine Bibliothek / ein Kino?]] Answer: [[Ja, es gibt …]] / [[Nein, es gibt keinen / keine / kein …]]",
+        "Say what's possible with [[man kann]] + infinitive at the end: [[Hier kann man gut essen.]] · [[Am See kann man schwimmen.]]",
+        "Useful phrases: [[Hier ist immer etwas / viel los.]] (lively) · [[Hier ist nichts los.]] (dead) · [[Das ist nichts für mich.]] (not my thing)."
+      ],
+      info: [
+        { type: "compare", title: "🏙️ Stadt oder 🌾 Land? Pros and cons", cols: [
+          { head: "in der Stadt", en: "in the city", color: "#3a6fd8", pic: "🏙️", lines: [["+ Hier ist immer etwas los.", "There's always something going on."], ["+ Es gibt Kinos, Museen und Theater.", "There are cinemas, museums and theatres."], ["– Es ist laut und hektisch.", "It's noisy and hectic."], ["– Die Mieten sind teuer.", "The rents are expensive."]] },
+          { head: "auf dem Land", en: "in the countryside", color: "#5aa84a", pic: "🌾", lines: [["+ Die Natur ist schön.", "Nature is beautiful."], ["+ Es ist ruhig.", "It's quiet."], ["– Es gibt keinen Supermarkt.", "There's no supermarket."], ["– Der Bus fährt selten.", "The bus rarely runs."]] }
+        ] },
+        { type: "bars", title: "📊 What's most important in a neighbourhood? (class survey, example)", unit: "", items: [
+          { fr: "Supermarkt in der Nähe", en: "supermarket nearby", v: 14, pic: "🛒" }, { fr: "Park oder Natur", en: "park / nature", v: 11, pic: "🌳" }, { fr: "gute Busse und Bahnen", en: "good public transport", v: 10, pic: "🚋" },
+          { fr: "ruhig und sicher", en: "quiet and safe", v: 8, pic: "🛡️" }, { fr: "Cafés und Kneipen", en: "cafés and bars", v: 5, pic: "☕" }
+        ], source: "Invented class survey, 16 students, several answers possible.", note: "Do your own: [[Für mich ist … am wichtigsten.]]" }
+      ],
+      widget: {
+        type: "artikel", label: "Gibt es hier …? · pick a facility", kinds: ["ein", "kein"], cases: ["akk"], frames: { akk: "Gibt es hier {x}?" },
+        nouns: [{ t: "Markt", g: "m", pl: "Märkte", pic: "🧺", en: "market" }, { t: "Bibliothek", g: "f", pl: "Bibliotheken", pic: "📚", en: "library" }, { t: "Schwimmbad", g: "n", pl: "Schwimmbäder", pic: "🏊", en: "swimming pool" }, { t: "Spielplatz", g: "m", pl: "Spielplätze", pic: "🛝", en: "playground" }, { t: "Kneipe", g: "f", pl: "Kneipen", pic: "🍻", en: "pub" }, { t: "Kino", g: "n", pl: "Kinos", pic: "🎬", en: "cinema" }]
+      }
+    }
+  ],
+
+  expressions: [
+    { fn: "Einen Ort bewerten", fnEn: "rating a place", icon: "👍", items: [
+      ["Wie gefällt dir / Ihnen …?", "How do you like …?", "std", true],
+      ["Das Viertel gefällt mir (sehr gut).", "I like the area (a lot).", "std", true],
+      ["Die Straßen gefallen mir nicht.", "I don't like the streets.", "std"],
+      ["Hier ist immer etwas los.", "There's always something going on here.", "std", true],
+      ["Hier ist nichts los. Das ist nichts für mich.", "Nothing happens here. It's not my thing.", "std"]
+    ] },
+    { fn: "Nach Einrichtungen fragen", fnEn: "asking about facilities", icon: "❓", items: [
+      ["Gibt es hier (in der Nähe) einen / eine / ein …?", "Is there a … (nearby)?", "std", true],
+      ["Wo kann man hier gut essen / einkaufen?", "Where can you eat / shop well here?", "std", true],
+      ["Was kann man hier machen?", "What can you do here?", "std"]
+    ] },
+    { fn: "Bitten und danken", fnEn: "asking for help, thanking", icon: "🤝", items: [
+      ["Kannst du mir (mal) helfen?", "Can you give me a hand?", "du", true],
+      ["Kann ich Ihnen helfen?", "Can I help you?", "sie", true],
+      ["Ich danke dir / Ihnen!", "Thank you!", "std"],
+      ["Gehört das dir / Ihnen?", "Is that yours?", "std"]
+    ] }
+  ],
+
+  sounds: {
+    intro: "The Dativ pronouns have long vowels: [[mir]], [[dir]] (long ee), [[ihm]], [[ihr]], [[ihnen]]. Don't confuse [[ihm]] (Dativ, lips close: <b>m</b>) and [[ihn]] (Akkusativ: <b>n</b>).",
+    letters: [
+      { l: "mir · dir", name: "[iːɐ]", tip: "Long ‘ee’, the r is almost an ‘a’: [[mir]], [[dir]], [[ihr]], [[hier]].", ex: ["mir", "dir", "ihr", "hier"] },
+      { l: "ihm · ihn", name: "m / n", tip: "[[ihm]] ends with closed lips; [[ihn]] with the tongue up: [[Ich helfe ihm.]] vs [[Ich sehe ihn.]]", ex: ["ihm", "ihn", "Ich helfe ihm.", "Ich sehe ihn."] },
+      { l: "ä in gefällt", name: "[ɛ] · gefällt", tip: "Short open e: [[gefällt]], [[es gefällt mir]]; plural back to a: [[gefallen]].", ex: ["gefällt", "gefallen", "Es gefällt mir.", "Sie gefallen mir."] }
+    ],
+    pairs: [
+      { a: ["Ich helfe ihm.", "I help him."], b: ["Ich sehe ihn.", "I see him."], note: "ihm / ihn" },
+      { a: ["Es gefällt mir.", "I like it."], b: ["Sie gefallen mir.", "I like them."], note: "ä / a" },
+      { a: ["mir", "to me"], b: ["mich", "me"], note: "Dat / Akk" },
+      { a: ["der See", "the lake"], b: ["die See", "the sea"], note: "der / die" },
+      { a: ["das Dorf", "the village"], b: ["die Dörfer", "the villages"], note: "o / ö" }
+    ]
+  },
+  classify: {
+    label: "👂 Positiv oder negativ?", q: "Listen: does the person like the place or not?",
+    options: ["👍 positiv", "👎 negativ"],
+    items: [{ say: "Das Viertel gefällt mir sehr gut.", a: 0 }, { say: "Hier ist leider nichts los.", a: 1 }, { say: "Die Cafés gefallen mir.", a: 0 }, { say: "Es ist sehr laut und hektisch.", a: 1 }, { say: "Hier ist immer etwas los!", a: 0 }, { say: "Das ist nichts für mich.", a: 1 }, { say: "Die Natur ist wunderschön.", a: 0 }, { say: "Die Straßen gefallen mir gar nicht.", a: 1 }]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Amaka gefällt ihr neues Viertel.", ok: true },
+    { type: "mcq", tag: "Dialog 1", q: "Was gefällt Amaka nicht?", options: ["die Mieten", "der Markt", "die Kanäle"], answer: 0 },
+    { type: "tf", tag: "Dialog 2", s: "Die Stadtbibliothek ist in der Nähe von Frau Kayas Wohnung.", ok: false, explain: "Sie ist im Zentrum." },
+    { type: "mcq", tag: "Dialog 2", q: "Was kostet der Bibliotheksausweis für Kinder?", options: ["nichts", "zehn Euro", "fünf Euro"], answer: 0 },
+    { type: "tf", tag: "Dialog 3", s: "Der Ball gehört Selin.", ok: false, explain: "Er gehört Jonas." },
+    { type: "mcq", tag: "Dialog 4", q: "Wie oft fährt der Bus in Lisas Dorf?", options: ["zweimal am Tag", "jede Stunde", "nie"], answer: 0 },
+    { type: "tf", tag: "Dialog 5", s: "Malte schenkt Amaka eine Pflanze.", ok: true },
+    { type: "fill", tag: "gefallen", sentence: "Der Park ___ mir.", options: ["gefällt", "gefallen", "gefalle"], answer: 0 },
+    { type: "fill", tag: "gefallen", sentence: "Die Cafés ___ uns sehr.", options: ["gefallen", "gefällt", "gefallt"], answer: 0 },
+    { type: "fill", tag: "gefallen", sentence: "Wie gefällt ___ Leipzig, Frau Kaya?", options: ["Ihnen", "Sie", "dich"], answer: 0 },
+    { type: "fill", tag: "Dativ", sentence: "Kannst du ___ helfen? (ich)", options: ["mir", "mich", "ich"], answer: 0 },
+    { type: "fill", tag: "Dativ", sentence: "Das Fahrrad gehört ___. (er)", options: ["ihm", "ihn", "er"], answer: 0 },
+    { type: "fill", tag: "Dativ", sentence: "Ich schenke ___ eine Pflanze. (sie, Lisa)", options: ["ihr", "sie", "ihm"], answer: 0 },
+    { type: "fill", tag: "Dativ", sentence: "Passt ___ Freitag? (ihr)", options: ["euch", "ihr", "ihnen"], answer: 0 },
+    { type: "fill", tag: "es gibt", sentence: "Gibt es hier ___ Bibliothek?", options: ["eine", "ein", "einen"], answer: 0 },
+    { type: "fill", tag: "es gibt", sentence: "Im Dorf gibt es ___ Supermarkt.", options: ["keinen", "kein", "keine"], answer: 0 },
+    { type: "type", tag: "gefallen", q: "Translate: I like the city. (gefallen)", answers: ["Die Stadt gefällt mir.", "Mir gefällt die Stadt."] },
+    { type: "type", tag: "Dativ", q: "Translate (formal): Can I help you?", answers: ["Kann ich Ihnen helfen?"] },
+    { type: "reply", tag: "Bewerten", prompt: "Wie gefällt dir dein Viertel?", options: ["Es gefällt mir sehr gut!", "Ich gefalle es.", "Es gefällt dich."], answer: 0 },
+    { type: "reply", tag: "Höflich", prompt: "Kann ich Ihnen helfen?", options: ["Ja, gern. Wo ist die Bibliothek?", "Ja, ich helfe Ihnen.", "Gern geschehen!"], answer: 0 },
+    { type: "reply", tag: "Termin", prompt: "Passt dir Samstag?", options: ["Ja, Samstag passt mir gut.", "Ja, Samstag passe ich.", "Ja, du passt."], answer: 0 },
+    { type: "order", tag: "Bilden Sie den Satz", en: "The cafés here please me a lot.", words: ["Die", "Cafés", "hier", "gefallen", "mir", "sehr."] },
+    { type: "order", tag: "Bilden Sie den Satz", en: "Is there a playground nearby?", words: ["Gibt", "es", "hier", "in", "der", "Nähe", "einen", "Spielplatz?"] },
+    { type: "mcq", tag: "Wortschatz", q: "Wo leiht man Bücher aus?", options: ["in der Bibliothek", "in der Kneipe", "im Schwimmbad"], answer: 0 },
+    { type: "mcq", tag: "Wortschatz", q: "der See or die See: « lake » is …", options: ["der See", "die See", "das See"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What does the person like best?", say: "Mein Viertel ist laut, aber der Park gefällt mir am besten. Da gehe ich jeden Tag spazieren.", options: ["the park", "the noise", "the shops"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What is missing in the village?", say: "In unserem Dorf gibt es eine Bäckerei und eine Kneipe, aber leider keinen Arzt.", options: ["a doctor", "a bakery", "a pub"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "🏘️ Neu im Viertel", brief: "A neighbour asks how you like your new area. Talk about what you like and ask about facilities.", memo: ["… gefällt mir.", "Hier ist …", "Gibt es hier …?"], partner: "f5", you: "m1",
+      turns: [
+        { them: "Sie sind neu hier, oder? Wie gefällt Ihnen das Viertel?", themEn: "You're new here, aren't you? How do you like the area?", hint: "You like it very much; the cafés and the park.", you: "Es gefällt mir sehr gut! Die Cafés und der Park gefallen mir.", youEn: "I like it a lot! I like the cafés and the park." },
+        { them: "Ja, hier ist immer etwas los.", themEn: "Yes, there's always something going on here.", hint: "Ask if there's a gym nearby.", you: "Gibt es hier in der Nähe ein Fitnessstudio?", youEn: "Is there a gym nearby?" },
+        { them: "Ja, in der Bahnhofstraße.", themEn: "Yes, in Bahnhofstraße.", hint: "Thank her (formal).", you: "Super, ich danke Ihnen!", youEn: "Great, thank you!" }
+      ] },
+    { title: "🤝 Umzugshilfe", brief: "You're moving house. Ask a friend for help and arrange a day.", memo: ["Kannst du mir helfen?", "Passt dir …?", "Ich danke dir!"], partner: "m2", you: "f4",
+      turns: [
+        { them: "Na, wie geht's mit dem Umzug?", themEn: "So, how's the move going?", hint: "Ask if he can help you.", you: "Stressig! Kannst du mir helfen?", youEn: "Stressful! Can you help me?" },
+        { them: "Klar! Wann denn?", themEn: "Sure! When?", hint: "Ask if Saturday suits him.", you: "Passt dir Samstag?", youEn: "Does Saturday suit you?" },
+        { them: "Samstag passt mir gut.", themEn: "Saturday suits me fine.", hint: "Thank him warmly.", you: "Super, ich danke dir!", youEn: "Great, thank you!" }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Ein Blog über mein Viertel", intro: "Write a short blog post introducing your neighbourhood (or a district of a German-speaking city) to new arrivals.",
+      steps: [["Vorbereitung", ["Collect: name of the area, where it is, 5 facilities, what you can do there.", "Note 2 things you like and 1 you don't."]], ["Durchführung", ["Write 8–10 sentences with [[es gibt]], [[man kann]], [[gefällt mir]].", "Add a photo or drawing for each paragraph."]], ["Präsentation", ["Read your blog aloud. The others ask: [[Gibt es auch …? Was gefällt dir nicht?]]", "Vote: which neighbourhood would you like to live in?"]]],
+      phrases: ["Mein Viertel heißt …", "Hier gibt es …", "Man kann …", "Mir gefällt / gefallen …", "Nicht so gut gefällt mir …"],
+      model: { type: "sms", title: "💻 Amaka's blog post · tap a line", with: "Blog: Neu in Plagwitz", msgs: [
+        { t: "Seit zwei Monaten wohne ich in Plagwitz, im Westen von Leipzig.", en: "I've been living in Plagwitz, in the west of Leipzig, for two months." },
+        { t: "Früher war hier viel Industrie. Heute gibt es in den alten Fabriken Galerien, Cafés und Ateliers.", en: "There used to be a lot of industry here. Today the old factories house galleries, cafés and studios." },
+        { t: "Am Kanal kann man spazieren gehen oder Kanu fahren. Das gefällt mir am besten!", en: "You can walk or go canoeing along the canal. That's what I like best!" },
+        { t: "Samstags ist Markt. Das Obst schmeckt mir sehr.", en: "There's a market on Saturdays. I love the fruit." },
+        { t: "Nicht so gut gefallen mir die Mieten: Sie sind teuer geworden. Aber ich bleibe hier! 😊", en: "I don't like the rents so much: they've got expensive. But I'm staying here! 😊" }
+      ] } }
+  ],
+  pruefung: {
+    skill: "Hören, Teil 2", title: "Goethe A1 listening part 2: announcements, richtig oder falsch",
+    about: "In <b>Hören Teil 2</b> you hear short <b>announcements</b> (in a shop, a swimming pool, a library, a museum) and decide <b>richtig</b> or <b>falsch</b>. You hear each text only <b>once</b>.",
+    tips: ["Read the statement before you listen: what exactly do you need to check?", "Typical details: opening times, floors, prices, what's new or closed today.", "Don't panic if you miss a word: listen for the key information."],
+    docs: [{ type: "card", style: "board", caption: "📢 Read the transcripts (in the exam you only hear them)", title: "DURCHSAGEN", sub: "im Schwimmbad, in der Bibliothek, im Einkaufszentrum", rows: [["1", "Liebe Badegäste, das Schwimmbad schließt heute schon um 18 Uhr."], ["2", "Die Stadtbibliothek ist ab Montag auch samstags von 10 bis 14 Uhr geöffnet."], ["3", "Im Erdgeschoss gibt es heute Obst und Gemüse zum halben Preis."], ["4", "Der Spielplatz im Park ist wegen Reparatur bis Freitag geschlossen."]] }],
+    items: [
+      { type: "tf", s: "Das Schwimmbad ist heute bis 20 Uhr offen.", ok: false, explain: "schließt um 18 Uhr" },
+      { type: "tf", s: "Die Bibliothek hat jetzt auch am Samstag geöffnet.", ok: true },
+      { type: "tf", s: "Obst und Gemüse kosten heute weniger.", ok: true, explain: "zum halben Preis" },
+      { type: "tf", s: "Die Kinder können heute auf dem Spielplatz spielen.", ok: false, explain: "bis Freitag geschlossen" }
+    ]
+  },
+  spiel: {
+    title: "Dativ-Detektiv · mir, dir, ihm …?",
+    intro: "Choose the right Dativ pronoun.",
+    items: [
+      { type: "mcq", q: "Jonas has a ball. → Der Ball gehört ___.", options: ["ihm", "ihn", "ihr"], answer: 0 },
+      { type: "mcq", q: "You (formal) look lost. → Kann ich ___ helfen?", options: ["Ihnen", "Sie", "ihnen"], answer: 0 },
+      { type: "mcq", q: "We love the market. → Der Markt gefällt ___.", options: ["uns", "wir", "unser"], answer: 0 },
+      { type: "mcq", q: "Yuki likes the soup. → Die Suppe schmeckt ___.", options: ["ihr", "sie", "ihm"], answer: 0 },
+      { type: "mcq", q: "To your friends: Passt ___ Sonntag?", options: ["euch", "ihr", "dich"], answer: 0 },
+      { type: "mcq", q: "Thanks, (to) you! → Ich danke ___!", options: ["dir", "dich", "du"], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "bars", title: "📊 The biggest cities in D-A-CH (inhabitants, approx.)", unit: " Mio.", items: [
+      { fr: "Berlin", en: "", v: 3.7, pic: "🇩🇪" }, { fr: "Hamburg", en: "", v: 1.9, pic: "🇩🇪" }, { fr: "Wien", en: "Vienna", v: 2.0, pic: "🇦🇹" },
+      { fr: "München", en: "Munich", v: 1.5, pic: "🇩🇪" }, { fr: "Köln", en: "Cologne", v: 1.1, pic: "🇩🇪" }, { fr: "Leipzig", en: "", v: 0.6, pic: "🇩🇪" }, { fr: "Zürich", en: "Zurich", v: 0.4, pic: "🇨🇭" }
+    ], source: "Rounded to one decimal; figures for the city itself, not the metro area.", note: "Read it: [[Wien hat ungefähr zwei Millionen Einwohner.]]" }
+  ],
+  culture: [
+    { icon: "🏭", kind: "Landeskunde", t: "Leipzig-Plagwitz", d: "Once an industrial district with factories along canals, Plagwitz is now known for galleries, studios and cafés in old factory buildings (like the <b>Baumwollspinnerei</b>, a former cotton mill full of artists). Many German cities have such ‘reborn’ districts." },
+    { icon: "🏘️", kind: "Landeskunde", t: "Der Kiez", d: "In Berlin, your neighbourhood is your <b>Kiez</b>; in Munich and Vienna people speak of their <b>Grätzl</b> (Vienna) or <b>Viertel</b>. Each has its own character, bakery, <b>Kneipe</b> and <b>Späti</b> (late-night shop, Berlin)." },
+    { icon: "📚", kind: "Übrigens", t: "Bibliotheken", d: "City libraries (<b>Stadtbibliotheken</b>) are cheap or free, and often lend not only books but films, games, music and even tools. A great place to practise German: many offer <b>Sprachcafés</b> for learners." },
+    { icon: "🇨🇭", kind: "D-A-CH", t: "Zürich, Wien: lebenswert", d: "Vienna and Zurich regularly appear near the top of international ‘most liveable city’ rankings, thanks to public transport, green spaces, lakes and rivers you can swim in, and safety." },
+    { icon: "🙃", kind: "Klischee?", t: "« Germans all live in big cities. »", d: "Actually, most people in Germany live in small and medium-sized towns. Germany has only four cities with more than a million inhabitants (Berlin, Hamburg, Munich, Cologne)." }
+  ],
+  tips: [
+    { icon: "🔄", t: "gefallen = reversed", d: "The thing is the subject: [[Der Park gefällt mir.]] · [[Die Cafés gefallen mir.]]" },
+    { icon: "📋", t: "Dativ verbs list", d: "Learn them as a group: [[gefallen]], [[gehören]], [[helfen]], [[danken]], [[passen]], [[schmecken]] + mir / dir / ihm…" },
+    { icon: "🏊", t: "der See / die See", d: "[[der See]] = lake · [[die See]] = sea (= [[das Meer]])." }
+  ],
+  mistakes: [
+    ["Ich gefalle den Park.", "Der Park gefällt mir.", "thing = subject"],
+    ["Die Cafés gefällt mir.", "Die Cafés gefallen mir.", "plural → gefallen"],
+    ["Kannst du mich helfen?", "Kannst du mir helfen?", "helfen + Dativ"],
+    ["Das gehört mich.", "Das gehört mir.", "gehören + Dativ"],
+    ["Ich danke dich.", "Ich danke dir.", "danken + Dativ"],
+    ["Wie gefällt Sie Leipzig?", "Wie gefällt Ihnen Leipzig?", "formal Dativ: Ihnen"],
+    ["Gibt es hier ein Markt?", "Gibt es hier einen Markt?", "es gibt + Akkusativ"],
+    ["Die Suppe gefällt mir. (eating)", "Die Suppe schmeckt mir.", "food → schmecken"]
   ]
 });
 </script><script>// Wiederholung: one page to search and revise the whole course (vocabulary, grammar, expressions, common mistakes).
