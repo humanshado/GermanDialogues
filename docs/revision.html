@@ -1,0 +1,2101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/png" sizes="64x64" href="favicon.png"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJyIj48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNyKSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjIyIiBmaWxsPSIjMWExYTFhIi8+PHJlY3QgeT0iMjEiIHdpZHRoPSI2NCIgaGVpZ2h0PSIyMiIgZmlsbD0iI2RkMDAwMCIvPjxyZWN0IHk9IjQyIiB3aWR0aD0iNjQiIGhlaWdodD0iMjIiIGZpbGw9IiNmZmNlMDAiLz48L2c+PHRleHQgeD0iMzIiIHk9IjQzIiBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMCIgZm9udC13ZWlnaHQ9IjkwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzEzMjk0YiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjUiIHBhaW50LW9yZGVyPSJzdHJva2UiPkExPC90ZXh0Pjwvc3ZnPgo="><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Wiederholung · Menschen A1</title><style>:root{
+  --bg:#f7f8f6; --panel:#ffffff; --ink:#1f2a2b; --muted:#66706f; --line:#dfe5e2;
+  --accent:#0f7b6c; --accent-2:#0a5c51; --accent-soft:#dcf2ee;
+  --bleu:#2b59c3; --rouge:#d62839;
+  --good:#2f8a4f; --good-soft:#dff3e5; --bad:#c2402a; --bad-soft:#fbe3de;
+  --m:#2f6db5; --m-soft:#e2eefb; --f:#d0263d; --f-soft:#fbe3ee; --pl:#b8651b; --pl-soft:#fbeedd; --n:#1f8a4c; --n-soft:#ddf3e4;
+  --radius:14px; --shadow:0 1px 2px rgba(20,40,40,.06),0 4px 14px rgba(20,40,40,.07);
+  --ui:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --serif:Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#141a1a; --panel:#1d2525; --ink:#e9f0ee; --muted:#9fb0ac; --line:#304040;
+  --accent:#3fbfa8; --accent-2:#7fe0cc; --accent-soft:#183731;
+  --good:#5cc27f; --good-soft:#1d3324; --bad:#ef7a64; --bad-soft:#3d221d;
+  --m:#7fb0ef; --m-soft:#1e2b3b; --f:#f07aa8; --f-soft:#3a2030; --pl:#f0a65e; --pl-soft:#3a2a1a; --n:#6fd59a; --n-soft:#183324;
+  --shadow:none;
+}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--ui);line-height:1.5}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--accent-2)}
+.fr{font-weight:600;line-height:1.4}
+.pr{color:var(--muted);font-style:italic;font-size:14px}
+.en{color:var(--muted)}
+body.no-pr .pr{display:none} body.no-en .en{display:none}
+b.say{color:var(--accent-2);cursor:pointer;border-bottom:1px dotted var(--accent)}
+b.say:hover{background:var(--accent-soft)}
+/* gender colours (switchable) */
+.g-m{color:var(--m)!important} .g-f{color:var(--f)!important} .g-pl{color:var(--pl)!important}
+b.say.g-m{border-bottom-color:var(--m)} b.say.g-f{border-bottom-color:var(--f)} b.say.g-pl{border-bottom-color:var(--pl)}
+body.no-gc .g-m,body.no-gc .g-f,body.no-gc .g-n,body.no-gc .g-pl{color:inherit!important}
+.gdot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:-3px}.gdot.m{background:var(--m)}.gdot.f{background:var(--f)}
+
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top::before{content:"";display:block;height:4px;background:linear-gradient(90deg,var(--bleu) 33.3%,#fff 33.3% 66.6%,var(--rouge) 66.6%)}
+.top-inner{max-width:1080px;margin:0 auto;padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;min-width:0;flex:1}
+.brand small{color:var(--muted);font-size:12px}
+.brand b{font-size:17px}
+.toggles{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 11px;font-size:13px;display:inline-flex;gap:6px;align-items:center}
+.chip.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-2);font-weight:600}
+.progress{height:4px;background:var(--line)} .progress>div{height:100%;background:var(--accent);transition:width .4s}
+nav.tabs{max-width:1080px;margin:0 auto;padding:8px 12px 0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs a{flex:none;text-decoration:none;color:var(--muted);padding:8px 12px;border-radius:10px 10px 0 0;font-size:14px;border-bottom:3px solid transparent;white-space:nowrap}
+nav.tabs a.active{color:var(--ink);font-weight:600;border-bottom-color:var(--accent)}
+nav.tabs a .tick{color:var(--good);margin-inline-start:4px}
+
+main{max-width:1080px;margin:0 auto;padding:18px 16px 80px}
+h2{margin:6px 0 4px;font-size:24px} h3{margin:18px 0 8px;font-size:18px}
+.h2en{font-size:16px;font-weight:400}
+.lead{color:var(--muted);margin:0 0 16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.stack>*+*{margin-top:14px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{border:1px solid var(--line);background:var(--panel);padding:8px 14px;border-radius:10px;font-weight:500}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--accent-2)}
+.btn.small{padding:4px 10px;font-size:13px}
+.play{border:none;background:var(--accent-soft);color:var(--accent-2);width:34px;height:34px;border-radius:50%;flex:none;display:inline-grid;place-items:center;font-size:14px;vertical-align:middle}
+.play:hover{background:var(--accent);color:#fff}
+.play.speaking{background:var(--accent);color:#fff;animation:pulse 1s infinite}
+@keyframes pulse{50%{transform:scale(1.1)}}
+.banner{background:var(--accent-soft);border:1px solid var(--accent);border-radius:12px;padding:10px 14px;font-size:14px;margin-bottom:14px}
+.done-btn{margin-top:22px}
+.muted{color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:30px 16px}
+
+/* illustrations */
+.scene-svg{width:100%;height:auto;display:block;border-radius:12px}
+.scene-wrap{margin:10px 0 4px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.actor .bob{transform-box:fill-box;transform-origin:50% 100%}
+.actor.talking .bob{animation:talk .55s ease-in-out infinite alternate}
+@keyframes talk{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+.actor.talking{filter:drop-shadow(0 0 6px rgba(255,205,0,.9))}
+.av{flex:none;border-radius:50%}
+
+/* overview */
+.hero2{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:center;padding:12px}
+.hero-art{border-radius:12px;overflow:hidden}
+.hero-txt .fr.big{font-family:var(--serif);font-size:32px;color:var(--accent-2);line-height:1.2;margin:6px 0}
+.rub-badge{display:inline-block;color:#fff;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700;letter-spacing:.03em}
+.r1{background:#0f7b6c}.r2{background:#2b59c3}.r3{background:#b5652b}.r4{background:#a3407e}.r5{background:#5b4fb5}.r6{background:#c0392b}
+.ov-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.glance{display:flex;flex-direction:column;gap:10px}
+.gl{display:flex;gap:10px;align-items:flex-start}.gl-ic{font-size:24px;width:34px;text-align:center}
+.goals li{margin:4px 0}
+.path{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.path a{text-decoration:none;color:var(--ink)}
+.path .step{padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--panel);display:flex;gap:10px;align-items:center;line-height:1.25}
+.path .step.done{border-color:var(--good);background:var(--good-soft)}
+.path .num{width:28px;height:28px;border-radius:50%;background:var(--accent-soft);color:var(--accent-2);display:grid;place-items:center;font-weight:700;font-size:13px;flex:none}
+.path .done .num{background:var(--good);color:#fff}
+
+/* dialogue */
+.dlg-head{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.dtitle{font-size:20px;font-family:var(--serif)}
+.sit-n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:14px}
+.sit-n:empty{display:none}
+.bubbles{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+.bub{display:flex;gap:10px;align-items:flex-start;max-width:88%}
+.bub.right{align-self:flex-end;flex-direction:row-reverse}
+.bub .body{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 12px;cursor:pointer;transition:background .2s}
+.bub .who{font-size:12px;color:var(--muted);font-weight:600}
+.bub .fr.line{font-size:19px;display:block}
+.bub.active .body{background:var(--accent-soft);border-color:var(--accent)}
+.bub.m .who{color:var(--m)} .bub.f .who{color:var(--f)}
+.stage-dir{align-self:center;font-style:italic;color:var(--muted);font-size:14px;background:var(--bg);border-radius:999px;padding:2px 14px}
+.hidetext .bub .fr.line,.hidetext .bub .en{filter:blur(7px)} .hidetext .bub.revealed .fr.line,.hidetext .bub.revealed .en{filter:none}
+.roleplay .bub.mine:not(.revealed) .fr.line,.roleplay .bub.mine:not(.revealed) .en{filter:blur(7px)}
+.roleplay .bub.mine .body{border:2px dashed var(--accent)}
+.shadow-cue{font-size:14px;color:var(--accent-2);font-weight:700;min-height:22px;margin-top:6px}
+.dgloss{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+.gchip{border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:14px;cursor:pointer;background:var(--bg)}
+
+/* vocabulary */
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.picdict{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.picdict.small{grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+.pd{display:flex;flex-direction:column;align-items:center;gap:2px;border:1px solid var(--line);border-top:5px solid var(--line);border-radius:14px;background:var(--panel);padding:10px 6px;text-align:center;box-shadow:var(--shadow);transition:transform .15s}
+.pd:hover{transform:translateY(-2px)}
+.pd .pd-pic{font-size:42px;line-height:1.15}
+.picdict.small .pd .pd-pic{font-size:34px}
+.pd .fr{font-size:16px}.pd .en{font-size:12px}
+.pd-m{border-top-color:var(--m)}.pd-f{border-top-color:var(--f)}.pd-pl{border-top-color:var(--pl)}
+body.no-gc .pd{border-top-color:var(--line)}
+.vcard{display:flex;flex-direction:column;gap:2px;position:relative;cursor:pointer;border-left:5px solid var(--line)}
+.vc-m{border-left-color:var(--m)}.vc-f{border-left-color:var(--f)}.vc-pl{border-left-color:var(--pl)}
+.vcard .pic{font-size:30px;line-height:1.2}
+.vcard .fr{font-size:20px}
+.vcard .play{position:absolute;top:12px;right:12px}
+.vcard .box{position:absolute;top:54px;right:14px;font-size:11px;color:var(--muted)}
+.tag{display:inline-block;font-size:11px;background:var(--accent-soft);color:var(--accent-2);border-radius:6px;padding:1px 6px;margin-top:4px;width:max-content}
+.g-tag-m{background:var(--m-soft);color:var(--m)}.g-tag-f{background:var(--f-soft);color:var(--f)}.g-tag-pl{background:var(--pl-soft);color:var(--pl)}
+.flash-wrap{max-width:440px;margin:0 auto;text-align:center}
+.flash{perspective:1000px;height:270px;cursor:pointer;margin:10px 0}
+.flash-inner{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.flash.flipped .flash-inner{transform:rotateY(180deg)}
+.flash .face{position:absolute;inset:0;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border-radius:18px;border:1px solid var(--line);border-top:8px solid var(--line);background:var(--panel);box-shadow:var(--shadow);padding:16px}
+.flash.gb-m .face{border-top-color:var(--m)}.flash.gb-f .face{border-top-color:var(--f)}.flash.gb-pl .face{border-top-color:var(--pl)}
+.flash .back{transform:rotateY(180deg);background:var(--accent-soft)}
+.flash .fr{font-size:32px}
+.flash .pic{font-size:50px}
+
+/* grammar + infographics */
+.gblock h3{margin-top:0;font-size:20px}
+.gblock p{margin:8px 0}
+.after{border-top:1px dashed var(--line);margin-top:12px}
+table.g{border-collapse:collapse;width:100%;margin-top:10px}
+table.g td,table.g th{border-bottom:1px solid var(--line);padding:8px;text-align:left}
+table.g td.frcell{font-size:18px;white-space:nowrap}
+figure.info{margin:14px 0;padding:14px;border-radius:14px;background:linear-gradient(180deg,var(--bg),var(--panel));border:1px solid var(--line)}
+figure.info figcaption{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent-2);font-weight:800;margin-bottom:10px}
+.gnote{margin-top:10px;font-size:14px;background:var(--accent-soft);border-radius:10px;padding:8px 12px}
+.schip{display:inline-block;margin:3px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:3px 12px;cursor:pointer;font-weight:600}
+.schip .en{font-weight:400;font-size:13px}
+.end{color:var(--rouge);font-weight:800}
+/* gender columns */
+.gcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.gcol{border-radius:12px;padding:10px;border:2px solid}
+.gc-m{border-color:var(--m);background:var(--m-soft)}.gc-f{border-color:var(--f);background:var(--f-soft)}.gc-pl{border-color:var(--pl);background:var(--pl-soft)}
+.ghead{display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.gbadge{font-family:var(--serif);font-size:22px;font-weight:800;border-radius:10px;padding:0 10px;color:#fff}
+.gc-m .gbadge{background:var(--m)}.gc-f .gbadge{background:var(--f)}.gc-pl .gbadge{background:var(--pl)}
+/* merges */
+.merges{display:flex;flex-direction:column;gap:8px}
+.mrow,.eq{display:flex;gap:6px;align-items:center;flex-wrap:wrap;cursor:pointer}
+.eq{justify-content:center;margin:12px 0 0}
+.mb{display:inline-grid;place-items:center;min-width:48px;padding:4px 10px;border-radius:10px;font-weight:800;font-size:18px;color:#fff;font-family:var(--serif)}
+.mb-p{background:#555}.mb-m{background:var(--m)}.mb-f{background:var(--f)}.mb-pl{background:var(--pl)}.mb-x{background:#888}
+.mb-r{background:var(--panel);color:var(--ink);border:2px dashed var(--muted)}
+.mb-r.fused{background:var(--rouge);color:#fff;border:2px solid var(--rouge);box-shadow:0 0 0 4px rgba(214,40,57,.15)}
+.op{font-weight:800;color:var(--muted);font-size:18px}
+.mex{margin-left:8px}
+.nomerge .mb-r{opacity:.9}
+/* scale */
+.scale{position:relative;height:196px;margin:0 50px}
+.sbar{position:absolute;left:0;right:0;top:80px;height:12px;border-radius:6px}
+.smark{position:absolute;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;text-align:center;cursor:pointer;width:120px;font-size:14px;line-height:1.2}
+.smark.up{top:0;justify-content:flex-end;height:78px}
+.smark.dn{top:94px}
+.smark .spic{font-size:20px}
+.smark.up::after{content:"";width:2px;height:8px;background:var(--muted)}
+.smark.dn::before{content:"";width:2px;height:8px;background:var(--muted)}
+.smark .en{font-size:12px}
+.sends{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);font-weight:700;text-transform:uppercase}
+/* ladder */
+.ladder{display:flex;flex-direction:column;gap:8px}
+.rung{display:flex;gap:10px;align-items:center;border-left:6px solid;border-radius:10px;background:var(--panel);padding:6px 10px}
+.rname{color:#fff;border-radius:8px;padding:2px 10px;font-weight:700;display:flex;flex-direction:column;line-height:1.2;min-width:96px}
+.rname small{font-weight:400;opacity:.85}
+/* conjugation */
+.conj{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.cverb{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel)}
+.cinf{background:var(--accent);color:#fff;padding:6px 10px;cursor:pointer}.cinf .fr{color:#fff;font-size:18px}.cinf .en{color:#e8fffa}
+.cform{display:flex;gap:8px;padding:4px 10px;border-top:1px solid var(--line);cursor:pointer}
+.cform:hover{background:var(--accent-soft)}
+.cform .cp{color:var(--muted);width:64px;flex:none;font-size:13px;padding-top:2px}
+.cform .fr{font-size:17px}
+.qzbox{display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap}
+/* compare */
+.cmp{display:grid;gap:10px}
+.cmpcol{border:2px solid;border-radius:12px;overflow:hidden;background:var(--panel)}
+.cmphead{color:#fff;font-weight:800;padding:6px 10px;font-size:18px;font-family:var(--serif);display:flex;flex-direction:column;line-height:1.2}
+.cmphead small{font-family:var(--ui);font-weight:400;font-size:12px;opacity:.9}
+.cmppic{text-align:center;padding:6px}.cmppic.emo{font-size:46px}
+.cmplines{padding:4px 10px 10px}.cl{padding:3px 0;cursor:pointer;display:flex;flex-direction:column}.cl .en{font-size:13px}
+@media (max-width:640px){.cmp{grid-template-columns:1fr!important}}
+/* documents */
+.doc-fig{display:flex;flex-direction:column;align-items:center}
+.doc{width:min(100%,420px);border-radius:10px;padding:16px 18px;box-shadow:0 6px 20px rgba(0,0,0,.18);position:relative}
+.doc-title{font-weight:800;font-size:20px;text-align:center}
+.doc-sub{text-align:center;font-size:13px;opacity:.8;margin-bottom:6px}
+.doc-row{display:flex;gap:6px;align-items:baseline;padding:3px 0;cursor:pointer}
+.doc-row .dots{flex:1;border-bottom:2px dotted currentColor;opacity:.35}
+.doc-foot{text-align:center;font-size:13px;margin-top:8px;opacity:.85}
+.doc-chalk{background:#2c3a2f;color:#f2f2e8;font-family:"Comic Sans MS","Chalkboard SE",cursive;border:8px solid #8a5a2b}
+.doc-board{background:#111;color:#ffcd00;font-family:ui-monospace,Menlo,monospace}.doc-board .doc-title{color:#fff;letter-spacing:.2em}
+.doc-ticket{background:#fffbe8;color:#222;border:2px dashed #b99a2b;font-family:ui-monospace,Menlo,monospace}
+.doc-receipt{background:#fff;color:#222;font-family:ui-monospace,Menlo,monospace;clip-path:polygon(0 0,100% 0,100% 96%,95% 100%,90% 96%,85% 100%,80% 96%,75% 100%,70% 96%,65% 100%,60% 96%,55% 100%,50% 96%,45% 100%,40% 96%,35% 100%,30% 96%,25% 100%,20% 96%,15% 100%,10% 96%,5% 100%,0 96%)}
+.doc-menu{background:#fdf6e3;color:#3a2a1e;font-family:var(--serif);border:3px double #7a3b1d}
+.doc-form{background:#fff;color:#222;border:1px solid #bbb;border-top:10px solid var(--bleu)}
+.doc-label{background:#fff8d6;color:#3a2a1e;border:2px solid #e0b100;border-radius:16px}
+/* minis + pattern */
+.minis{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.minic{display:flex;flex-direction:column;align-items:center;border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--panel);cursor:pointer;min-width:120px}
+.minic .en{font-size:12px}
+.pattern{display:flex;flex-direction:column;gap:8px}
+.prow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pfix{background:var(--accent);color:#fff;border-radius:10px;padding:6px 12px;font-weight:700;cursor:pointer}
+.pslot{display:inline-flex;flex-direction:column;border:2px dashed var(--accent);border-radius:10px;padding:2px 8px;font-weight:600}
+.pslot span{cursor:pointer;padding:1px 0}.pslot span:hover{text-decoration:underline}
+/* flow (conversation map) */
+.flow{position:relative;display:flex;flex-direction:column;gap:6px}
+.flow::before{content:"";position:absolute;left:50%;top:44px;bottom:6px;width:3px;background:var(--line);transform:translateX(-50%)}
+.lane-heads{display:flex;justify-content:space-between;font-weight:700;margin-bottom:6px}
+.lane-heads span{display:flex;gap:6px;align-items:center}
+.fstep{display:flex;position:relative}
+.fstep.l{justify-content:flex-start}.fstep.r{justify-content:flex-end}
+.fcard{width:calc(50% - 22px);display:flex;gap:10px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 10px;cursor:pointer;box-shadow:var(--shadow)}
+.fstep.l .fcard{border-left:5px solid var(--bleu)}.fstep.r .fcard{border-right:5px solid var(--rouge)}
+.fn{flex:none;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;font-size:12px}
+.fcard .en{font-size:13px}.fcard .alt{font-size:12px;color:var(--muted);margin-top:2px}
+@media (max-width:640px){.flow::before{display:none}.fcard{width:92%}}
+
+/* widgets */
+.widget{margin-top:14px;padding:14px;border-radius:12px;background:var(--bg);border:2px dashed var(--accent)}
+.widget .label{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent-2);font-weight:800;margin-bottom:8px}
+.result{font-size:40px;text-align:center;margin:8px 0;min-height:60px}
+.cap{font-size:15px}
+.spool{display:flex;flex-wrap:wrap;gap:6px;min-height:46px;padding:8px;border-radius:10px;background:var(--panel);border:1px solid var(--line);margin-bottom:8px}
+.scols{display:grid;gap:8px}
+.scol2{border:2px solid;border-radius:12px;min-height:110px;cursor:pointer;background:var(--panel);overflow:hidden}
+.sch{color:#fff;font-weight:700;padding:4px 10px;text-align:center}
+.sin{display:flex;flex-wrap:wrap;gap:4px;padding:6px}
+.tile.small{font-size:14px;padding:1px 8px}
+.pricetag{display:flex;justify-content:center;margin:6px 0}
+.pt-num{background:#ffcd00;color:#1f2a2b;font-weight:800;font-size:34px;padding:4px 22px 4px 30px;border-radius:6px 30px 30px 6px;position:relative;font-family:var(--serif)}
+.pt-num::before{content:"";position:absolute;left:10px;top:50%;width:10px;height:10px;border-radius:50%;background:var(--bg);transform:translateY(-50%)}
+.money{display:inline-flex;flex-wrap:wrap;gap:4px;justify-content:center;margin:4px 0}
+.note{display:inline-grid;place-items:center;width:54px;height:30px;border-radius:4px;font-size:12px;font-weight:800;color:#fff}
+.n50{background:#e07b39}.n20{background:#3b78c2}.n10{background:#c0392b}.n5{background:#7f8c8d}
+.coin{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:radial-gradient(#f5d68a,#c9a227);font-size:10px;font-weight:800;color:#5a4400;border:2px solid #b0901a}
+.coin.small{width:24px;height:24px;background:radial-gradient(#e8b48a,#b5652b);color:#fff;border-color:#8a4a1a;font-size:9px}
+.clockrow{display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:center}
+.ck-big{font-size:36px;font-weight:800;font-family:ui-monospace,Menlo,monospace}
+.ck-words .fr{font-size:20px}
+
+/* expressions */
+.xhead{display:flex;gap:10px;align-items:center;margin-bottom:8px;font-size:17px}
+.xic{font-size:26px}
+.xitems{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px}
+.xitem{display:flex;justify-content:space-between;gap:8px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:8px 12px;cursor:pointer;background:var(--bg)}
+.xitem:hover{border-color:var(--accent)}
+.xitem .fr{font-size:17px}.xitem .en{font-size:13px}
+.reg{font-size:11px;font-weight:700;border-radius:8px;padding:2px 8px;display:flex;flex-direction:column;align-items:center;line-height:1.15;flex:none}
+.reg small{font-weight:400;font-size:10px}
+.reg-poli{background:#e2eefb;color:#2b59c3}.reg-std{background:#e5f4e8;color:#2f8a4f}.reg-fam{background:#fdecd8;color:#b5652b}.reg-sout{background:#efe6fb;color:#7b4fb5}
+.xreply{margin-top:8px;font-size:14px;color:var(--muted)}
+
+/* sounds */
+.letter{display:flex;gap:14px}
+.letter .glyph{font-size:30px;font-weight:800;line-height:1.1;min-width:90px;height:80px;padding:0 8px;display:grid;place-items:center;border-radius:16px;background:var(--accent-soft);color:var(--accent-2);flex:none;cursor:pointer;text-align:center;font-family:var(--serif)}
+.ex{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:2px 4px 2px 12px;margin:3px;cursor:pointer;background:var(--panel)}
+.ex .fr{font-size:17px}
+.pair{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}
+.pair .side{text-align:center;padding:10px;border:1px solid var(--line);border-radius:12px;cursor:pointer;background:var(--panel)}
+.pair .side .fr{font-size:26px;display:block}
+.vs{color:var(--muted);font-size:12px;text-align:center;max-width:160px}
+
+/* quiz */
+.quiz{max-width:680px;margin:0 auto}
+.qhead{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-bottom:8px}
+.qtag{background:var(--accent-soft);color:var(--accent-2);border-radius:6px;padding:0 6px;font-weight:600}
+.qbar{height:6px;border-radius:6px;background:var(--line);overflow:hidden;margin-bottom:14px}.qbar>div{height:100%;background:var(--accent);transition:width .3s}
+.qtext{font-size:18px;font-weight:600;margin-bottom:10px}
+.qpic{font-size:54px;text-align:center}
+.qsentence{font-size:24px;text-align:center;margin:10px 0}
+.qsentence .blank{display:inline-block;min-width:70px;border-bottom:3px solid var(--accent);color:var(--accent-2)}
+.opts{display:grid;gap:8px}
+.opt{text-align:start;border:2px solid var(--line);background:var(--panel);border-radius:12px;padding:10px 14px;font-size:16px}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.correct{border-color:var(--good);background:var(--good-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.feedback{margin-top:12px;padding:10px 14px;border-radius:12px;font-size:15px}
+.feedback.good{background:var(--good-soft);color:var(--good)} .feedback.bad{background:var(--bad-soft);color:var(--bad)}
+.feedback .ex-text{color:var(--ink);display:block;margin-top:4px}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:56px;padding:8px;border-radius:12px}
+.tiles.lines{flex-direction:column;align-items:stretch}.tiles.lines .tile{text-align:left;font-size:16px}
+.tiles.answer{border:2px dashed var(--line);margin-bottom:8px}
+.tile{font-size:18px;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:2px 14px}
+.big-play{width:72px;height:72px;font-size:28px;margin:6px auto 14px;display:grid}
+.score{font-size:48px;font-weight:800;text-align:center;color:var(--accent-2)}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.match .mi{border:2px solid var(--line);background:var(--panel);border-radius:10px;padding:8px;text-align:center;min-height:52px}
+.match .mi .fr{font-size:17px}
+.match .mi.sel{border-color:var(--accent);background:var(--accent-soft)}
+.match .mi.ok{border-color:var(--good);background:var(--good-soft);opacity:.55}
+.match .mi.no{border-color:var(--bad);background:var(--bad-soft)}
+.tin{font:inherit;font-size:18px;padding:8px 10px;border-radius:10px;border:2px solid var(--accent);background:var(--panel);color:var(--ink);min-width:120px}
+.tin.ok{border-color:var(--good);background:var(--good-soft)} .tin.no{border-color:var(--bad);background:var(--bad-soft)}
+.frkeys{margin:8px 0}.frkeys .chip{font-size:16px;font-weight:700;padding:3px 11px}
+
+/* role-play */
+.rp{display:flex;flex-direction:column;gap:10px}
+.rp-body{display:flex;flex-direction:column;gap:10px}
+.memo{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.memo span{background:#fff8d6;color:#5a4400;border:1px solid #e0b100;border-radius:6px;padding:1px 8px;font-size:13px;transform:rotate(-1deg)}
+.yourturn{background:var(--accent-soft);border-radius:10px;padding:8px 12px}
+.rec{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.rec .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--bad);animation:pulse 1s infinite}
+
+/* culture */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.ccard{display:flex;gap:12px;border-top:5px solid var(--bleu)}
+.ccard:nth-child(3n+2){border-top-color:var(--rouge)}.ccard:nth-child(3n){border-top-color:var(--accent)}
+.cic{font-size:34px;flex:none}
+.ckind{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700}
+.tipcard{display:flex;gap:12px}
+.tipcard .ic{font-size:28px;flex:none}
+.mist{display:flex;flex-direction:column;gap:6px}
+.mrow2{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.no-say{color:var(--bad);text-decoration:line-through;text-decoration-thickness:1px}
+.yes-say{color:var(--good);cursor:pointer}
+@media (max-width:640px){.mrow2{grid-template-columns:1fr}}
+
+/* tests */
+.tile.sel{border-color:var(--accent);background:var(--accent-soft)}
+.tile.ok{border-color:var(--good);background:var(--good-soft)}
+.tile.no{border-color:var(--bad);background:var(--bad-soft)}
+.titems{padding-inline-start:22px;margin:6px 0} .titems li{margin:10px 0}
+.qsent .fr{font-size:17px}
+.qsent select{font-size:16px;max-width:100%;padding:2px 6px;border-radius:8px;border:2px solid var(--accent);background:var(--panel);color:var(--ink);margin:0 4px}
+.qsent select.ok{border-color:var(--good);background:var(--good-soft)} .qsent select.no{border-color:var(--bad);background:var(--bad-soft)}
+.blank{display:inline-block;min-width:60px;border-bottom:2px solid var(--accent);color:var(--accent-2);text-align:center}
+.fb{font-size:14px;margin-top:2px}
+.markbox{border:2px solid var(--accent);border-radius:10px;min-width:56px;text-align:center;display:flex;flex-direction:column;line-height:1.2;padding:4px}
+.markbox .got{font-weight:800;font-size:18px;color:var(--accent-2);border-bottom:1px solid var(--line)} .markbox .of{font-size:13px;color:var(--muted)}
+.tsec.full{border-color:var(--good)} .tsec.part{border-color:var(--accent)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:4px 20px}
+.tgrid .qsent{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.tgrid .tin{min-width:0;width:140px;font-size:16px;padding:4px 8px}
+.mini{background:var(--bg);border-radius:10px;padding:8px 12px;border:1px solid var(--line)}
+.opt-l{font-size:16px;text-align:left}
+
+/* course home */
+.home-hero{display:grid;grid-template-columns:1fr 1.1fr;gap:18px;align-items:center}
+.home-hero h1{font-family:var(--serif);font-size:34px;margin:0;line-height:1.15;color:var(--accent-2)}
+.rubrique{margin-top:26px}
+.rubrique h2{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.rnum{color:#fff;border-radius:10px;padding:0 12px;font-family:var(--serif)}
+.chapters{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px}
+.lesson-link{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--ink)}
+.lesson-link .n{font-size:22px;font-weight:800;color:var(--accent-2);width:40px;text-align:center;flex:none}
+.lesson-link .thumb{width:120px;flex:none;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.lesson-link .frt{font-family:var(--serif);font-size:18px;font-weight:700;color:var(--accent-2)}
+.lesson-link:hover{border-color:var(--accent)}
+.soon{opacity:.55}
+.soon .frt{color:var(--muted)}
+.test-link{border-color:var(--accent);background:var(--accent-soft)}
+
+@media (max-width:760px){
+  .brand{flex-basis:100%}
+  .toggles{width:100%}
+  .hero2,.ov-grid,.home-hero{grid-template-columns:1fr}
+  .bub{max-width:100%}
+  .bub .fr.line{font-size:17px}
+  .flash{height:240px}
+  .lesson-link .thumb{width:84px}
+}
+
+.speedbar{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:8px 0 4px;font-size:13px}
+.speedbar .chip{padding:3px 10px}
+
+/* ===== Édito A1 additions ===== */
+:root{--unit:#0f7b6c}
+.opener{margin-top:10px;font-family:var(--serif);font-size:19px;background:var(--panel);border-left:5px solid var(--unit);border-radius:8px;padding:8px 12px;cursor:pointer;box-shadow:var(--shadow)}
+.opener .en{display:block;font-family:var(--ui);font-size:13px}
+.sits{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.sit{display:flex;gap:10px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--unit);border-radius:12px;padding:10px 12px}
+.sit-ic{font-size:28px}
+/* maps */
+.map-fig .mapwrap{background:#f3efe6;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.map-svg,.metro-svg{width:100%;height:auto;display:block}
+.map-svg .route{animation:dash 1.6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-34}}
+.map-svg .mplace{cursor:pointer}.map-svg .mplace:hover circle{fill:#fff3c4}
+.map-svg .pulse{animation:pulse 1.6s ease-out infinite;transform-origin:center}
+@keyframes pulse{0%{opacity:1;r:9}100%{opacity:0;r:22}}
+.metro-svg .mstation{cursor:pointer}
+.msteps{margin:10px 0 0;padding:0;list-style:none;counter-reset:st;display:grid;gap:6px}
+.msteps li{counter-increment:st;display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:6px 10px;cursor:pointer;background:var(--panel)}
+.msteps li::before{content:counter(st);flex:none;width:24px;height:24px;border-radius:50%;background:var(--rouge);color:#fff;font-weight:800;display:grid;place-items:center;font-size:13px}
+.msteps li:hover{background:var(--accent-soft)}
+.msteps .mic{font-size:22px}
+.mquiz{margin-top:10px}
+/* bars */
+.bars{display:grid;gap:8px}
+.barrow{display:grid;grid-template-columns:minmax(150px,34%) 1fr;gap:10px;align-items:center;cursor:pointer}
+.blab{display:flex;flex-direction:column}.blab .bpic{font-size:22px;float:left}
+.blab .en{font-size:12px}
+.btrack{position:relative;background:var(--bg);border-radius:8px;height:28px;display:flex;align-items:center}
+.bfill{height:100%;border-radius:8px;transition:width .8s}
+.btrack b{position:absolute;right:8px;font-size:14px}
+/* number tiles */
+.numtiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.numt{display:flex;flex-direction:column;align-items:center;border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:8px 4px}
+.numt .nd{font-size:28px;font-weight:800;color:var(--unit);line-height:1.1}
+.numt .nw{font-size:13px;font-weight:600}
+.numt .nm{font-size:11px;color:var(--muted)}
+.numt.hl{border:2px solid var(--unit);background:var(--accent-soft)}
+/* alphabet */
+.alpha{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:7px}
+.alet{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:6px 2px;display:flex;flex-direction:column;align-items:center}
+.alet b{font-size:26px;color:var(--m)}.alet small{color:var(--muted);font-family:var(--serif)}
+.alet.vow b{color:var(--f)}
+.accs{margin-top:8px}
+/* calendar */
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:10px}
+.wday{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:6px 2px;display:flex;flex-direction:column;align-items:center}
+.wday b{font-size:18px;text-transform:capitalize;color:var(--unit)}.wday span{font-size:12px}
+.wday.we{background:var(--accent-soft)}
+.seasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}
+.season{border-radius:12px;padding:8px 10px;color:#1f2a2b}.season .sh{font-weight:700;margin-bottom:4px;cursor:pointer}
+.season .schip{background:rgba(255,255,255,.75);color:#1f2a2b}
+.season .en{color:#556}
+/* timeline */
+.tline{position:relative;height:200px;margin:10px 6px}
+.tl-axis{position:absolute;left:0;right:0;top:96px;height:6px;border-radius:3px;background:linear-gradient(90deg,#9fb7d6,#f0c419 50%,#9fd6b0);display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--muted)}
+.tl-axis span{margin-top:10px}
+.tl-now{position:relative}.tl-now::before{content:"";position:absolute;left:50%;top:-18px;width:3px;height:22px;background:var(--rouge)}
+.tl-it{position:absolute;transform:translateX(-50%);width:150px;text-align:center;display:flex;flex-direction:column;align-items:center;cursor:pointer;font-size:14px}
+.tl-it.up{top:0}.tl-it.dn{top:122px}
+.tl-it .tl-pic{font-size:24px}.tl-it .en{font-size:12px}
+/* flags */
+.flags{display:grid;grid-template-columns:repeat(auto-fill,minmax(122px,1fr));gap:8px}
+.flagt{border:1px solid var(--line);border-top:5px solid var(--line);border-radius:12px;background:var(--panel);padding:8px 4px;display:flex;flex-direction:column;align-items:center;gap:2px}
+.flagt .flag{border-radius:3px;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.flagt .ftc{font-weight:700;font-size:14px}.flagt .ftp{font-size:13px;color:var(--accent-2);font-weight:700}.flagt .ftn{font-size:12px;color:var(--muted)}
+.ft-m{border-top-color:var(--m)}.ft-f{border-top-color:var(--f)}.ft-pl{border-top-color:var(--pl)}.ft-v{border-top-color:#e0a526}
+body:not(.no-gc) .ft-m .ftc{color:var(--m)} body:not(.no-gc) .ft-f .ftc{color:var(--f)} body:not(.no-gc) .ft-pl .ftc{color:var(--pl)}
+/* phone / sms */
+.phone{width:min(100%,330px);margin:0 auto;background:#ece5dd;border:10px solid #1f2a2b;border-radius:28px;padding:0 10px 14px;display:flex;flex-direction:column;gap:6px}
+.ph-top{background:#1f2a2b;color:#fff;margin:0 -10px 6px;padding:4px 0 8px;text-align:center;font-size:13px;font-weight:700}
+.smsb{max-width:85%;background:#fff;color:#1f2a2b;border-radius:14px 14px 14px 4px;padding:6px 10px;cursor:pointer;font-size:14px;display:flex;flex-direction:column}
+.smsb.me{align-self:flex-end;background:#dcf8c6;border-radius:14px 14px 4px 14px}
+.smsb .fr{font-weight:500}.smsb .en{font-size:12px;color:#667}
+/* forms / ID cards */
+.idform{width:min(100%,460px);border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.16);overflow:hidden;background:#fff;color:#1f2a2b}
+.idf-head{padding:8px 14px;font-weight:800;letter-spacing:.06em;font-size:13px;display:flex;justify-content:space-between;align-items:center;color:#fff;background:#2b59c3}
+.idf-body{display:flex;gap:14px;padding:12px 14px}
+.idf-photo{flex:none;background:#eef2f6;border-radius:8px;padding:4px;align-self:flex-start}
+.idf-fields{flex:1;display:grid;gap:4px}
+.idf-row{display:grid;grid-template-columns:120px 1fr;gap:8px;border-bottom:1px dotted #ccd;cursor:pointer;font-size:14px}
+.idf-l{color:#667;font-size:12px;text-transform:uppercase;letter-spacing:.04em;padding-top:2px}
+.idf-v{font-weight:700;font-family:var(--serif)}
+.idf-mrz{font-family:monospace;font-size:11px;background:#f4f4ee;padding:6px 14px;letter-spacing:.08em;color:#445;word-break:break-all}
+.idf-id{background:linear-gradient(135deg,#e7f0fa,#fdf3f4)}.idf-id .idf-head{background:linear-gradient(90deg,#0055a4,#0055a4 33%,#fff 33%,#fff 66%,#ef4135 66%);color:#0b2a5b;text-shadow:0 0 3px #fff}
+.idf-badge{border:3px solid var(--unit)}.idf-badge .idf-head{background:var(--unit)}
+.idf-fiche .idf-head{background:#5b6b7c}
+.idf-web .idf-head{background:#a3407e}
+/* atelier & DELF */
+.atelier{border-top:5px solid var(--unit)}
+.at-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:8px}
+.at-n{flex:none;width:36px;height:36px;border-radius:50%;color:#fff;font-weight:900;display:grid;place-items:center;font-size:18px}
+.at-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.at-step{background:var(--bg);border-radius:12px;padding:8px 12px}.at-step ul{margin:4px 0 0;padding-left:18px;font-size:14px}
+.at-sh{font-weight:700}
+.at-ph{margin-top:10px;font-size:14px}
+.delf{border-top:5px solid #0b5f8a;position:relative}
+.delf-badge{display:inline-block;background:#0b5f8a;color:#fff;font-weight:800;border-radius:6px;padding:2px 10px;font-size:13px;margin-bottom:6px}
+.delf-tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px;margin-bottom:10px}.dtip{font-size:14px;background:#e6f1f7;border-radius:8px;padding:6px 10px;color:#123}
+.detente{border-top:5px solid #e0a526}
+/* culture kinds */
+.ccard.cliche{border-top-color:#e0474f;background:linear-gradient(180deg,#fff4f4,var(--panel) 60%)}
+.ccard.cliche .ckind{color:#e0474f}
+.ccard.franco{border-top-color:#e0a526}
+.ccard.franco .ckind{color:#b5791d}
+@media (prefers-color-scheme:dark){.ccard.cliche{background:var(--panel)}.season{color:#1f2a2b}}
+/* date card */
+.datecard{width:130px;margin:0 auto 6px;border-radius:12px;overflow:hidden;box-shadow:var(--shadow);background:#fff;color:#1f2a2b;text-align:center;border:1px solid var(--line)}
+.dc-top{background:var(--rouge);color:#fff;font-weight:800;text-transform:uppercase;font-size:13px;padding:3px}
+.dc-num{font-size:46px;font-weight:900;line-height:1.1}.dc-wd{font-size:13px;color:#667;padding-bottom:4px}
+.flag{vertical-align:middle}
+@media (max-width:640px){.barrow{grid-template-columns:1fr}.idf-row{grid-template-columns:96px 1fr}.tl-it{width:110px;font-size:12px}}
+.ubadge{display:inline-block;color:#fff;border-radius:999px;padding:0 9px;font-size:12px;font-weight:800}
+.legend .lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px;margin-top:6px;font-size:14px}
+.legend{margin-bottom:16px}
+.map-fig .mapwrap{max-width:680px;margin:0 auto}
+/* family tree, agenda */
+.ftree{display:flex;flex-direction:column;align-items:center;gap:0}
+.fgen{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.fcouple{display:flex;align-items:center;gap:4px;background:var(--bg);border-radius:14px;padding:6px 8px}
+.fperson{display:flex;flex-direction:column;align-items:center;min-width:84px;cursor:pointer;font-size:14px}
+.fperson.me{background:#fff3c4;border-radius:12px;padding:2px 4px;color:#1f2a2b}
+.frel{font-size:12px;font-weight:700;color:var(--accent-2)}
+.fheart{color:#e0474f;font-size:14px}
+.flink{width:3px;height:22px;background:var(--line);margin:2px auto}
+.agenda{display:grid;gap:6px}
+.ag-row{display:grid;grid-template-columns:128px 40px 1fr;gap:10px;align-items:center;border:1px solid var(--line);border-left:5px solid var(--unit);border-radius:12px;padding:6px 10px;cursor:pointer;background:var(--panel)}
+.ag-clock{display:flex;align-items:center;gap:6px}.ag-clock b{font-size:14px;white-space:nowrap}
+.ag-pic{font-size:26px;text-align:center}
+.ckopt{padding:4px}
+/* signs, postcard */
+.signs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.sign{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.sg-ic{position:relative;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;border:6px solid #d62839;background:#fff}
+.sign-yes .sg-ic{border-color:#2b59c3;background:#2b59c3}
+.sg-pic{font-size:30px}
+.sg-bar{position:absolute;width:62px;height:6px;background:#d62839;transform:rotate(-45deg);border-radius:3px}
+.sign .fr{font-size:14px}.sign .en{font-size:12px}
+.postcard{width:min(100%,620px);display:grid;grid-template-columns:1.4fr 1fr;background:#fffdf6;color:#2b2118;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.18);overflow:hidden}
+.pc-left{padding:12px 14px;border-right:2px dashed #ccc;font-family:"Segoe Print","Comic Sans MS",cursive}
+.pc-photo{font-size:40px;display:flex;align-items:center;gap:8px;margin-bottom:6px}.pc-photo span{font-size:13px;font-weight:800;font-family:var(--ui);color:#a0703c}
+.pc-text p{margin:0 0 4px;cursor:pointer;font-size:14px;line-height:1.35}.pc-text .en{display:block;font-size:11px;color:#778;font-family:var(--ui)}
+.pc-text .fr{font-weight:500}
+.pc-right{padding:12px;display:flex;flex-direction:column;justify-content:space-between}
+.pc-stamp{align-self:flex-end;font-size:34px;border:3px dotted #c2508e;padding:4px 8px;border-radius:4px}
+.pc-to{border-top:1px solid #bbb;padding-top:6px;font-size:14px;line-height:1.9}.pc-to div{border-bottom:1px solid #ddd}
+@media (max-width:640px){.postcard{grid-template-columns:1fr}}
+
+/* ---------- Révisions page ---------- */
+.rv-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;position:sticky;top:0;z-index:5}
+.rv-bar input[type=search]{flex:1 1 260px;font-size:16px;padding:9px 12px;border:1px solid var(--line);border-radius:10px}
+.rv-bar select{font-size:15px;padding:8px;border:1px solid var(--line);border-radius:10px;max-width:280px}
+.rv-weak{font-size:14px;display:flex;gap:6px;align-items:center}
+.rv-sec h2{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.rv-sec h3{margin:14px 0 0;font-size:15px;color:var(--accent-2)}
+.rv-voc{table-layout:fixed}.rv-voc td{padding:6px 8px;vertical-align:top}.rv-voc td:nth-child(2){width:46%}.rv-voc tr{border-left:4px solid transparent}
+.rv-voc .rv-pic{width:34px;font-size:22px;text-align:center}.rv-voc .rv-box{width:70px;color:var(--accent);letter-spacing:1px;font-size:11px;white-space:nowrap}
+.rv-u{text-decoration:none}
+.rv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+.rv-g h3{margin:6px 0;font-size:17px}.rv-g p{margin:6px 0;font-size:14px;line-height:1.5}
+.rv-ex{margin:6px 0 0;padding-left:18px}.rv-ex li{margin:4px 0}
+.rv-mis td{vertical-align:top}
+@media print{
+  .noprint,nav.tabs,footer,.rv-box{display:none!important}
+  header.top{position:static;box-shadow:none}
+  .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid-page}
+  .rv-sec{break-inside:auto}.rv-voc tr{break-inside:avoid}
+  b.say{text-decoration:none}
+}
+
+.wtext{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px;border-radius:10px;border:2px solid var(--line);background:var(--panel);color:var(--ink);margin:8px 0}
+.task{font-size:16px;line-height:1.5}
+.model{border-left:4px solid var(--good);background:var(--good-soft);padding:8px 12px;border-radius:8px;margin:8px 0}
+.rubric{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+.rrow{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:3px 0;font-size:14px} .rrow span:first-child{flex:1}
+.paperh{margin:26px 0 10px;padding:8px 12px;border-radius:10px;background:var(--accent);color:#fff}
+
+/* German: neuter (das) */
+.g-n{color:var(--n)!important} b.say.g-n{border-bottom-color:var(--n)} .gdot.n{background:var(--n)} .gdot.pl{background:var(--pl)}
+.bub.n .who{color:var(--n)} .pd-n{border-top-color:var(--n)} .vc-n{border-left-color:var(--n)} .g-tag-n{background:var(--n-soft);color:var(--n)}
+.flash.gb-n .face{border-top-color:var(--n)} .gc-n{border-color:var(--n);background:var(--n-soft)} .gc-n .gbadge{background:var(--n)} .gc-pl{border-color:var(--pl);background:var(--pl-soft)} .gc-pl .gbadge{background:var(--pl)}
+.mb-n{background:var(--n)} .ft-n{border-top-color:var(--n)} body:not(.no-gc) .ft-n .ftc{color:var(--n)}
+.vpl{font-size:13px;color:var(--pl);font-weight:600} body.no-gc .vpl{color:var(--muted)}
+.reg-sie{background:#e2eefb;color:#2f5fa5}.reg-du{background:#fdecd8;color:#b5652b}.reg-ugs{background:#fbe3ee;color:#a3285a}
+.mb-dat{background:#0f7b6c}.mb-akk{background:#b5652b}.mb-nom{background:#555}
+.case-tbl td.k{font-weight:700} .case-tbl td.hl{background:var(--accent-soft)}
+/* Satzklammer / word-order bracket */
+.sk{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch;margin:8px 0}
+.sk .pos{border:2px solid var(--line);border-radius:10px;padding:6px 10px;min-width:60px;text-align:center;background:var(--panel)}
+.sk .pos small{display:block;font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.sk .pos.v{border-color:#d0263d;background:#fde8eb}.sk .pos.v2{border-color:#d0263d;background:#fde8eb}
+.sk .pos.mf{border-style:dashed}
+@media (prefers-color-scheme:dark){.sk .pos.v,.sk .pos.v2{background:#3a1d22}}
+.skrow{position:relative;padding-bottom:18px}
+.skrow .brk{position:absolute;bottom:2px;height:12px;border:3px solid #d0263d;border-top:0;border-radius:0 0 8px 8px}
+</style></head>
+<body><script>window.LESSONS=[];window.COURSE_HOME="index.html";window.UCOL=["#0f7b6c", "#e8a317", "#e2b01f", "#ef8b1a", "#9bb52a", "#5aa84a", "#2f9c8a", "#3a6fd8", "#7b4fb5", "#a3407e", "#d0263d", "#e2402e", "#ef6a1a", "#e8a317", "#e2b01f", "#ef8b1a", "#9bb52a", "#5aa84a", "#2f9c8a", "#3a6fd8", "#7b4fb5", "#a3407e", "#d0263d", "#e2402e", "#ef6a1a"];</script><script>// Lektion 1 · Hallo! Wie geht's? (Menschen A1, Modul 1, book pp. 11–14: Begrüßung, Befinden)
+// Topic: greeting and saying goodbye · asking how someone is · introducing yourself and others · countries · the alphabet
+// Grammar: personal pronouns and verb conjugation (singular) · sein · W-Fragen
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l01", rubrique: 1, num: 1,
+  title: "Hello! How are you?",
+  titleFr: "Hallo! Wie geht's?",
+  pages: "Book pp. 11–14 · Begrüßung, Befinden",
+  opener: { fr: "Hallo! Ich bin Amaka. Und wer bist du?", en: "Hello! I'm Amaka. And who are you?" },
+  hero: { scene: "classe", staff: "Frau Lorenz", people: { "Frau Lorenz": "f3", "Amaka": "f4", "Tomás": "m1" } },
+  situations: [
+    ["👋", "Hallo und tschüs", "greet and say goodbye: [[Guten Morgen!]] · [[Hallo!]] · [[Auf Wiedersehen!]] · [[Tschüs!]]"],
+    ["🙂", "Wie geht's?", "ask how someone is: [[Wie geht es Ihnen?]] · [[Wie geht's?]] · [[Danke, gut. Und dir?]]"],
+    ["🪪", "Ich bin …", "introduce yourself: [[Ich heiße Amaka.]] · [[Ich komme aus Nigeria.]] · [[Ich wohne in Leipzig.]]"],
+    ["🧑‍🤝‍🧑", "Das ist …", "introduce someone else: [[Das ist Tomás. Er kommt aus Spanien.]]"],
+    ["🔤", "Wie bitte?", "spell your name: [[Wie schreibt man das?]] · [[O–K–A–F–O–R]]"]
+  ],
+  goals: [
+    "Greet people at any time of day and say goodbye: [[Guten Morgen!]], [[Guten Tag!]], [[Guten Abend!]], [[Gute Nacht!]], [[Auf Wiedersehen!]], [[Tschüs!]]",
+    "Ask how someone is and answer: [[Wie geht es Ihnen?]] (formal) · [[Wie geht's?]] (informal) · [[Sehr gut, danke!]] · [[Es geht.]]",
+    "Say your name, where you come from and where you live: [[Ich heiße…]], [[Ich komme aus…]], [[Ich wohne in…]]",
+    "Introduce another person: [[Das ist Yuki. Sie kommt aus Japan.]]",
+    "Conjugate verbs in the singular: [[ich wohne]], [[du wohnst]], [[er / sie wohnt]], and [[sein]]: [[ich bin]], [[du bist]], [[er ist]]",
+    "Ask W-questions: [[Wer?]], [[Wie?]], [[Woher?]], [[Wo?]], [[Was?]]",
+    "Spell names with the German alphabet, including [[Ä]], [[Ö]], [[Ü]] and [[ß]]"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "greetings · how are you? · introducing yourself and others · spelling"],
+    ["🧩", "Grammatik", "ich, du, er, sie + verb endings (singular) · sein · W-Fragen"],
+    ["🗂️", "Wortschatz", "greetings · feelings · countries · places · the alphabet"],
+    ["🔊", "Aussprache", "ei (heißen) or ie (Sie)?"],
+    ["⭐", "The phrase to learn first", "[[Hallo! Ich heiße … Und wie heißt du?]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "First day at the language school", titleFr: "Im Kursraum · Der erste Tag",
+      note: "Frau Lorenz, the teacher, welcomes the new students. Listen to the formal [[Sie]] (teacher ↔ students) and the informal [[du]] (student ↔ student).",
+      scene: "classe", staff: "Frau Lorenz", people: { "Frau Lorenz": "f3", "Amaka": "f4", "Tomás": "m1" },
+      lines: [
+        ["Frau Lorenz", "Guten Morgen! Ich bin Sabine Lorenz, Ihre Deutschlehrerin. Herzlich willkommen!", "Good morning! I'm Sabine Lorenz, your German teacher. A warm welcome!"],
+        ["Amaka", "Guten Morgen, Frau Lorenz!", "Good morning, Mrs Lorenz!"],
+        ["Frau Lorenz", "Wie heißen Sie?", "What's your name?"],
+        ["Amaka", "Ich heiße Amaka Okafor.", "My name is Amaka Okafor."],
+        ["Frau Lorenz", "Und woher kommen Sie, Frau Okafor?", "And where are you from, Ms Okafor?"],
+        ["Amaka", "Ich komme aus Nigeria, aus Lagos.", "I'm from Nigeria, from Lagos."],
+        ["Tomás", "Hallo, ich bin Tomás. Und wie heißt du?", "Hi, I'm Tomás. And what's your name?"],
+        ["Amaka", "Amaka. Freut mich!", "Amaka. Nice to meet you!"],
+        ["Tomás", "Freut mich auch! Ich komme aus Spanien, aus Valencia.", "Nice to meet you too! I'm from Spain, from Valencia."]
+      ],
+      glossary: [["Wie heißen Sie? / Wie heißt du?", "What's your name? (formal / informal)"], ["Woher kommen Sie?", "Where are you from?"], ["Freut mich!", "Nice to meet you!"], ["Herzlich willkommen!", "A warm welcome!"]]
+    },
+    {
+      id: "d2", n: 2, title: "How are you?", titleFr: "Im Treppenhaus · Wie geht es Ihnen?",
+      note: "Amaka meets her neighbour, Herr Becker, on the stairs (formal), then her friend Jonas (informal). Notice [[Wie geht es Ihnen?]] vs [[Wie geht's?]] and [[Und Ihnen?]] vs [[Und dir?]].",
+      scene: "maison", people: { "Herr Becker": "m4", "Amaka": "f4", "Jonas": "m5" },
+      lines: [
+        ["Herr Becker", "Guten Tag, Frau Okafor! Wie geht es Ihnen?", "Hello, Ms Okafor! How are you?"],
+        ["Amaka", "Danke, sehr gut. Und Ihnen, Herr Becker?", "Very well, thank you. And you, Mr Becker?"],
+        ["Herr Becker", "Ach, es geht. Ich bin ein bisschen müde.", "Oh, so-so. I'm a bit tired."],
+        ["Amaka", "Oh! Na dann, auf Wiedersehen!", "Oh! Well then, goodbye!"],
+        ["Herr Becker", "Auf Wiedersehen!", "Goodbye!"],
+        ["Jonas", "Hey, Amaka! Wie geht's?", "Hey, Amaka! How's it going?"],
+        ["Amaka", "Hallo, Jonas! Super, danke. Und dir?", "Hi, Jonas! Great, thanks. And you?"],
+        ["Jonas", "Nicht so gut. Ich habe Stress. Tschüs, bis später!", "Not so good. I'm stressed. Bye, see you later!"],
+        ["Amaka", "Tschüs!", "Bye!"]
+      ],
+      glossary: [["Wie geht es Ihnen?", "How are you? (formal)"], ["Wie geht's? · Und dir?", "How's it going? · And you? (informal)"], ["Es geht.", "So-so."], ["Bis später!", "See you later!"]]
+    },
+    {
+      id: "d3", n: 3, title: "Who's that?", titleFr: "In der Pause · Wer ist das?",
+      note: "In the break, Tomás shows Amaka the class photo. Listen to how he introduces other people with [[Das ist…]], [[er]] and [[sie]].",
+      scene: "cafe", staff: "Die Kellnerin", people: { "Die Kellnerin": "f7", "Tomás": "m1", "Amaka": "f4" },
+      lines: [
+        ["Tomás", "Schau mal, das Foto vom Kurs! Das ist Yuki. Sie kommt aus Japan.", "Look, the class photo! That's Yuki. She's from Japan."],
+        ["Amaka", "Und wo wohnt sie?", "And where does she live?"],
+        ["Tomás", "Sie wohnt hier in Leipzig, in der Südvorstadt.", "She lives here in Leipzig, in the Südvorstadt."],
+        ["Amaka", "Und wer ist das?", "And who's that?"],
+        ["Tomás", "Das ist Emre. Er kommt aus der Türkei, aus Izmir.", "That's Emre. He's from Turkey, from Izmir."],
+        ["Amaka", "Was spricht er? Englisch?", "What does he speak? English?"],
+        ["Tomás", "Ja, er spricht Türkisch, Englisch und ein bisschen Deutsch.", "Yes, he speaks Turkish, English and a little German."],
+        ["Die Kellnerin", "Zwei Kaffee, bitte schön!", "Two coffees, here you are!"],
+        ["Amaka", "Danke schön!", "Thank you very much!"]
+      ],
+      glossary: [["Das ist …", "This / That is …"], ["Er / Sie kommt aus …", "He / She is from …"], ["Wo wohnt sie?", "Where does she live?"], ["ein bisschen", "a little"]]
+    },
+    {
+      id: "d4", n: 4, title: "How do you spell that?", titleFr: "Im Sekretariat · Wie schreibt man das?",
+      note: "Amaka registers at the school office. Listen to the spelling: German letter names, and the umlaut [[Ü]] in Frau Schütz's name.",
+      scene: "bureau", staff: "Frau Schütz", people: { "Frau Schütz": "f6", "Amaka": "f4" },
+      lines: [
+        ["Frau Schütz", "Guten Tag! Ihr Name, bitte?", "Hello! Your name, please?"],
+        ["Amaka", "Okafor. Amaka Okafor.", "Okafor. Amaka Okafor."],
+        ["Frau Schütz", "Wie bitte? Wie schreibt man das?", "Sorry? How do you spell that?"],
+        ["Amaka", "O – K – A – F – O – R.", "O – K – A – F – O – R."],
+        ["Frau Schütz", "Danke. Und Ihre Adresse?", "Thanks. And your address?"],
+        ["Amaka", "Ich wohne in der Karl-Liebknecht-Straße 12, in Leipzig.", "I live at Karl-Liebknecht-Straße 12, in Leipzig."],
+        ["Frau Schütz", "Gut. Ich bin Frau Schütz, mit Ü. Bei Fragen: Zimmer 3.", "Good. I'm Mrs Schütz, with Ü. If you have questions: room 3."],
+        ["Amaka", "Vielen Dank! Auf Wiedersehen!", "Thank you very much! Goodbye!"]
+      ],
+      glossary: [["Wie bitte?", "Sorry? Pardon?"], ["Wie schreibt man das?", "How do you spell that?"], ["die Adresse", "the address"], ["Vielen Dank!", "Thank you very much!"]]
+    },
+    {
+      id: "d5", n: 5, title: "See you tomorrow!", titleFr: "Am Abend · Gute Nacht!",
+      note: "In the evening, Yuki and Amaka leave the school. Listen to the evening greetings and the different ways of saying goodbye.",
+      scene: "rue", people: { "Yuki": "f2", "Amaka": "f4" },
+      lines: [
+        ["Yuki", "Guten Abend, Amaka! Du bist auch im Kurs A1, oder?", "Good evening, Amaka! You're in the A1 course too, aren't you?"],
+        ["Amaka", "Ja! Und du bist Yuki, richtig? Woher kommst du?", "Yes! And you're Yuki, right? Where are you from?"],
+        ["Yuki", "Aus Japan, aus Osaka. Und du?", "From Japan, from Osaka. And you?"],
+        ["Amaka", "Ich komme aus Nigeria. Aber ich wohne jetzt hier.", "I'm from Nigeria. But I live here now."],
+        ["Yuki", "Oh, es ist schon spät. Ich gehe nach Hause. Bis morgen!", "Oh, it's late already. I'm going home. See you tomorrow!"],
+        ["Amaka", "Bis morgen! Gute Nacht!", "See you tomorrow! Good night!"]
+      ],
+      glossary: [["Guten Abend!", "Good evening!"], ["Bis morgen!", "See you tomorrow!"], ["Gute Nacht!", "Good night! (when going to bed / late)"], ["jetzt", "now"]]
+    }
+  ],
+
+  vocab: [
+    { t: "Guten Morgen!", en: "Good morning!", pic: "🌅", cat: "Begrüßung" },
+    { t: "Guten Tag!", en: "Hello! (formal, daytime)", pic: "☀️", cat: "Begrüßung" },
+    { t: "Guten Abend!", en: "Good evening!", pic: "🌆", cat: "Begrüßung" },
+    { t: "Gute Nacht!", en: "Good night!", pic: "🌙", cat: "Begrüßung" },
+    { t: "Hallo!", en: "Hello! Hi!", pic: "👋", cat: "Begrüßung" },
+    { t: "Grüß Gott!", en: "Hello! (southern Germany, Austria)", pic: "⛰️", cat: "Begrüßung" },
+    { t: "Grüezi!", en: "Hello! (Switzerland)", pic: "🇨🇭", cat: "Begrüßung" },
+    { t: "Moin!", en: "Hi! (northern Germany, any time of day)", pic: "⚓", cat: "Begrüßung" },
+    { t: "Auf Wiedersehen!", en: "Goodbye! (formal)", pic: "🤝", cat: "Verabschiedung" },
+    { t: "Tschüs!", en: "Bye!", pic: "👋", cat: "Verabschiedung", alt: ["Tschüss!"] },
+    { t: "Bis morgen!", en: "See you tomorrow!", pic: "📅", cat: "Verabschiedung" },
+    { t: "Bis später!", en: "See you later!", pic: "⏳", cat: "Verabschiedung" },
+    { t: "Wie geht es Ihnen?", en: "How are you? (formal)", pic: "🙂", cat: "Befinden" },
+    { t: "Wie geht's?", en: "How's it going? (informal)", pic: "😃", cat: "Befinden" },
+    { t: "sehr gut", en: "very well", pic: "😄", cat: "Befinden" },
+    { t: "gut", en: "well, good", pic: "🙂", cat: "Befinden" },
+    { t: "Es geht.", en: "So-so.", pic: "😐", cat: "Befinden" },
+    { t: "nicht so gut", en: "not so good", pic: "😕", cat: "Befinden" },
+    { t: "schlecht", en: "bad, badly", pic: "😞", cat: "Befinden" },
+    { t: "müde", en: "tired", pic: "🥱", cat: "Befinden" },
+    { t: "danke", en: "thank you, thanks", pic: "🙏", cat: "Befinden", note: "[[Danke schön!]] · [[Vielen Dank!]]" },
+    { t: "bitte", en: "please; here you are", pic: "🫴", cat: "Befinden" },
+    { t: "der Name", pl: "die Namen", g: "m", en: "the name", pic: "🏷️", cat: "Person" },
+    { t: "der Vorname", pl: "die Vornamen", g: "m", en: "the first name", pic: "🔤", cat: "Person" },
+    { t: "der Familienname", pl: "die Familiennamen", g: "m", en: "the surname", pic: "👨‍👩‍👧", cat: "Person" },
+    { t: "die Adresse", pl: "die Adressen", g: "f", en: "the address", pic: "🏠", cat: "Person" },
+    { t: "die Straße", pl: "die Straßen", g: "f", en: "the street", pic: "🛣️", cat: "Person" },
+    { t: "die Stadt", pl: "die Städte", g: "f", en: "the town, city", pic: "🏙️", cat: "Person" },
+    { t: "das Land", pl: "die Länder", g: "n", en: "the country", pic: "🗺️", cat: "Person" },
+    { t: "der Kurs", pl: "die Kurse", g: "m", en: "the course, class", pic: "📚", cat: "Person" },
+    { t: "die Lehrerin", pl: "die Lehrerinnen", g: "f", en: "the (female) teacher", pic: "👩‍🏫", cat: "Person" },
+    { t: "heißen", en: "to be called", pic: "🏷️", cat: "Verben", note: "[[Ich heiße Amaka.]]" },
+    { t: "kommen (aus)", en: "to come (from)", pic: "✈️", cat: "Verben", note: "[[Ich komme aus Nigeria.]]" },
+    { t: "wohnen (in)", en: "to live (in)", pic: "🏡", cat: "Verben", note: "[[Ich wohne in Leipzig.]]" },
+    { t: "sein", en: "to be", pic: "⭐", cat: "Verben", note: "[[ich bin]], [[du bist]], [[er ist]]" },
+    { t: "sprechen", en: "to speak", pic: "🗣️", cat: "Verben", note: "[[er spricht]] (e → i)" },
+    { t: "Deutschland", en: "Germany", pic: "🇩🇪", cat: "Länder" },
+    { t: "Österreich", en: "Austria", pic: "🇦🇹", cat: "Länder" },
+    { t: "die Schweiz", g: "f", en: "Switzerland", pic: "🇨🇭", cat: "Länder", note: "[[aus der Schweiz]]" },
+    { t: "die Türkei", g: "f", en: "Turkey", pic: "🇹🇷", cat: "Länder", note: "[[aus der Türkei]]" },
+    { t: "Spanien", en: "Spain", pic: "🇪🇸", cat: "Länder" },
+    { t: "Japan", en: "Japan", pic: "🇯🇵", cat: "Länder" },
+    { t: "Nigeria", en: "Nigeria", pic: "🇳🇬", cat: "Länder" },
+    { t: "die USA", g: "pl", en: "the USA", pic: "🇺🇸", cat: "Länder", note: "[[aus den USA]]" },
+    { t: "wer?", en: "who?", pic: "👤", cat: "W-Fragen" },
+    { t: "wie?", en: "how? what? (name)", pic: "❔", cat: "W-Fragen" },
+    { t: "woher?", en: "where from?", pic: "🧭", cat: "W-Fragen" },
+    { t: "wo?", en: "where?", pic: "📍", cat: "W-Fragen" },
+    { t: "was?", en: "what?", pic: "❓", cat: "W-Fragen" }
+  ],
+
+  grammar: [
+    {
+      id: "g-konj",
+      title: "Personal pronouns and verb endings (singular): [[ich wohne]], [[du wohnst]], [[er / sie wohnt]]",
+      body: [
+        "A German verb has a <b>stem</b> and an <b>ending</b>: [[wohn|en]] → stem <b>wohn-</b>. The ending changes with the person: <b>ich -e</b> · <b>du -st</b> · <b>er / sie / es -t</b>.",
+        "[[heißen]] ends in -ß, so du only adds <b>-t</b>: [[du heißt]] (not ~~du heißst~~).",
+        "[[Sie]] with a capital S is the <b>formal you</b> (one or several people). It takes the same form as the plural: [[Wie heißen Sie?]] · [[Woher kommen Sie?]] Use [[du]] with friends, family, children and fellow students.",
+        "Some verbs change their vowel with du and er/sie: [[sprechen]] → [[du sprichst]], [[er spricht]]. More in Lektion 3."
+      ],
+      info: [
+        { type: "conj", title: "🧮 Conjugation · tap a form · then quiz yourself", verbs: [
+          { inf: "wohnen", en: "to live", forms: ["ich wohn|e", "du wohn|st", "er wohn|t", "wir wohn|en", "ihr wohn|t", "sie wohn|en"] },
+          { inf: "kommen", en: "to come", forms: ["ich komm|e", "du komm|st", "er komm|t", "wir komm|en", "ihr komm|t", "sie komm|en"] },
+          { inf: "heißen", en: "to be called", forms: ["ich heiß|e", "du heiß|t", "er heiß|t", "wir heiß|en", "ihr heiß|t", "sie heiß|en"] }
+        ], note: "This Lektion focuses on the singular (ich, du, er/sie) and on <b>Sie</b>. The plural (wir, ihr, sie) comes in Lektion 2." },
+        { type: "compare", title: "🤝 du or Sie?", cols: [
+          { head: "Sie · formal", en: "strangers, officials, older people, at work", color: "#2f6db5", pic: "👔", lines: [["Wie heißen Sie?", "What's your name?"], ["Woher kommen Sie?", "Where are you from?"], ["Wie geht es Ihnen?", "How are you?"], ["Auf Wiedersehen, Frau Lorenz!", "Goodbye, Mrs Lorenz!"]] },
+          { head: "du · informal", en: "friends, family, children, students", color: "#e8a317", pic: "🧢", lines: [["Wie heißt du?", "What's your name?"], ["Woher kommst du?", "Where are you from?"], ["Wie geht's? Und dir?", "How's it going? And you?"], ["Tschüs, Jonas!", "Bye, Jonas!"]] }
+        ], note: "With <b>Sie</b>, use <b>Herr</b> / <b>Frau</b> + surname: [[Herr Becker]], [[Frau Okafor]]. With <b>du</b>, use the first name." }
+      ],
+      widget: {
+        type: "combo", label: "Build the sentence · pick a person and a verb",
+        rows: [{ k: "ich", label: "ich (Amaka)" }, { k: "du", label: "du (Tomás)" }, { k: "er", label: "er (Emre)" }, { k: "Sie", label: "Sie (Frau Lorenz)" }],
+        cols: [{ k: "heissen", label: "🏷️ heißen" }, { k: "kommen", label: "✈️ kommen aus" }, { k: "wohnen", label: "🏡 wohnen in" }],
+        out: {
+          "ich|heissen": ["Ich heiße Amaka.", "My name is Amaka.", "ich → -e"], "ich|kommen": ["Ich komme aus Nigeria.", "I'm from Nigeria."], "ich|wohnen": ["Ich wohne in Leipzig.", "I live in Leipzig."],
+          "du|heissen": ["Du heißt Tomás.", "Your name is Tomás.", "heißen: du heiß<b>t</b> (the ß already gives the s sound)"], "du|kommen": ["Du kommst aus Spanien.", "You're from Spain.", "du → -st"], "du|wohnen": ["Du wohnst in Leipzig.", "You live in Leipzig."],
+          "er|heissen": ["Er heißt Emre.", "His name is Emre.", "er → -t"], "er|kommen": ["Er kommt aus der Türkei.", "He's from Turkey.", "aus <b>der</b> Türkei: some country names have an article"], "er|wohnen": ["Er wohnt in Leipzig.", "He lives in Leipzig."],
+          "Sie|heissen": ["Sie heißen Sabine Lorenz.", "Your name is Sabine Lorenz.", "formal Sie → -en, like the infinitive"], "Sie|kommen": ["Sie kommen aus Deutschland.", "You're from Germany."], "Sie|wohnen": ["Sie wohnen in Leipzig.", "You live in Leipzig."]
+        }
+      }
+    },
+    {
+      id: "g-sein",
+      title: "The verb [[sein]] (to be) is irregular",
+      body: [
+        "[[sein]] is the most important verb and it is completely irregular: [[ich bin]] · [[du bist]] · [[er / sie ist]] · [[Sie sind]].",
+        "Use it for names, origins and feelings: [[Ich bin Tomás.]] · [[Bist du auch im Kurs?]] · [[Er ist müde.]]"
+      ],
+      info: [
+        { type: "conj", title: "⭐ sein · tap a form", verbs: [{ inf: "sein", en: "to be", forms: ["ich |bin", "du |bist", "er |ist", "wir |sind", "ihr |seid", "sie |sind"] }] },
+        { type: "scale", title: "😊 Wie geht's? · from bad to great", colors: ["#d0263d", "#1f8a4c"], items: [
+          { v: 6, fr: "Schlecht.", en: "bad", pic: "😞" }, { v: 28, fr: "Nicht so gut.", en: "not so good", pic: "😕" }, { v: 50, fr: "Es geht.", en: "so-so", pic: "😐" },
+          { v: 74, fr: "Gut, danke.", en: "fine, thanks", pic: "🙂" }, { v: 95, fr: "Sehr gut! Super!", en: "very well! great!", pic: "😄" }
+        ], ends: ["−", "+ + +"] }
+      ],
+      widget: {
+        type: "sort", label: "bin, bist or ist? Tap a sentence, then its column",
+        cols: [{ k: "bin", label: "bin", color: "#2f6db5" }, { k: "bist", label: "bist", color: "#e8a317" }, { k: "ist", label: "ist", color: "#1f8a4c" }],
+        items: [
+          { t: "Ich … Amaka.", k: "bin", say: "Ich bin Amaka." }, { t: "Du … Yuki, richtig?", k: "bist", say: "Du bist Yuki, richtig?" },
+          { t: "Das … Emre.", k: "ist", say: "Das ist Emre." }, { t: "Herr Becker … müde.", k: "ist", say: "Herr Becker ist müde." },
+          { t: "… du auch im Kurs?", k: "bist", say: "Bist du auch im Kurs?" }, { t: "Ich … aus Spanien.", k: "bin", say: "Ich bin aus Spanien." },
+          { t: "Sie (she) … Lehrerin.", k: "ist", say: "Sie ist Lehrerin." }
+        ]
+      }
+    },
+    {
+      id: "g-wfragen",
+      title: "W-Fragen: [[Wer?]] [[Wie?]] [[Woher?]] [[Wo?]] [[Was?]] · the verb comes second",
+      body: [
+        "In a W-question, the <b>question word</b> is in position 1 and the <b>verb</b> is in position 2. The subject comes after the verb: [[Woher kommst du?]]",
+        "The same rule works in statements: <b>the verb is always the 2nd element</b>: [[Ich komme aus Japan.]] · [[Jetzt wohne ich in Leipzig.]]",
+        "[[wo]] = where (place) · [[woher]] = where from (origin). [[Wie]] asks for a name or a manner: [[Wie heißt du?]] · [[Wie geht's?]]"
+      ],
+      info: [
+        { type: "sk", title: "🧱 The verb is in position 2 · tap a row", cols: ["p1", "v", "mf"], head: { p1: "Position 1", v: "Verb · Pos. 2", mf: "the rest" }, rows: [
+          { parts: [["Wie", "p1"], ["heißt", "v"], ["du?", "mf"]], en: "What's your name?" },
+          { parts: [["Woher", "p1"], ["kommen", "v"], ["Sie?", "mf"]], en: "Where are you from?" },
+          { parts: [["Wo", "p1"], ["wohnt", "v"], ["Yuki?", "mf"]], en: "Where does Yuki live?" },
+          { parts: [["Was", "p1"], ["spricht", "v"], ["Emre?", "mf"]], en: "What does Emre speak?" },
+          { parts: [["Ich", "p1"], ["komme", "v"], ["aus Nigeria.", "mf"]], en: "I'm from Nigeria." },
+          { parts: [["Jetzt", "p1"], ["wohne", "v"], ["ich in Leipzig.", "mf"]], en: "Now I live in Leipzig." }
+        ], note: "Red box = the verb, always in position 2. In the last row, [[jetzt]] takes position 1, so [[ich]] moves after the verb." },
+        { type: "card", style: "board", caption: "❓ Question words · tap a line", title: "W-FRAGEN", sub: "W-Wort + Verb + …?", rows: [
+          ["Wer ist das?", "Das ist Emre.", "Wer ist das? Das ist Emre."], ["Wie heißen Sie?", "Ich heiße Okafor.", "Wie heißen Sie? Ich heiße Okafor."], ["Woher kommst du?", "Aus Japan.", "Woher kommst du? Aus Japan."],
+          ["Wo wohnen Sie?", "In Leipzig.", "Wo wohnen Sie? In Leipzig."], ["Was sprichst du?", "Englisch und Deutsch.", "Was sprichst du? Englisch und Deutsch."]
+        ], foot: "The voice goes down at the end of a W-question ↘" }
+      ],
+      widget: {
+        type: "sort", label: "Which question word? Sort the answers",
+        cols: [{ k: "wer", label: "Wer?", color: "#2f6db5" }, { k: "woher", label: "Woher?", color: "#d0263d" }, { k: "wo", label: "Wo?", color: "#1f8a4c" }, { k: "wie", label: "Wie?", color: "#7b4fb5" }],
+        items: [
+          { t: "Das ist Frau Lorenz.", k: "wer" }, { t: "Aus Österreich.", k: "woher" }, { t: "In Berlin.", k: "wo" }, { t: "Ich heiße Jonas.", k: "wie" },
+          { t: "Ich komme aus der Schweiz.", k: "woher" }, { t: "Danke, gut!", k: "wie" }, { t: "Ich wohne in Wien.", k: "wo" }, { t: "Das ist Tomás.", k: "wer" }
+        ]
+      }
+    },
+    {
+      id: "g-gruss",
+      title: "Greetings through the day, and [[du]]-greetings vs [[Sie]]-greetings",
+      body: [
+        "Time of day: [[Guten Morgen!]] (until about 10–11 a.m.) · [[Guten Tag!]] (daytime, formal) · [[Guten Abend!]] (from about 6 p.m.) · [[Gute Nacht!]] (only when leaving late or going to bed).",
+        "Informal: [[Hallo!]] · [[Hi!]] · [[Tschüs!]] · [[Bis später!]] Formal: [[Guten Tag!]] · [[Auf Wiedersehen!]] On the phone: [[Auf Wiederhören!]]",
+        "Regional: [[Moin!]] in the north, [[Grüß Gott!]] and [[Servus!]] in Bavaria and Austria, [[Grüezi!]] in Switzerland."
+      ],
+      info: [
+        { type: "timeline", title: "🕐 What do you say when?", ends: ["morgens", "mittags", "nachts"], items: [
+          { x: 8, fr: "Guten Morgen!", en: "Good morning!", pic: "🌅" }, { x: 36, fr: "Guten Tag!", en: "Hello! (daytime)", pic: "☀️" },
+          { x: 66, fr: "Guten Abend!", en: "Good evening!", pic: "🌆" }, { x: 92, fr: "Gute Nacht!", en: "Good night!", pic: "🌙" }
+        ] },
+        { type: "ladder", title: "🪜 From formal to casual", levels: [
+          { name: "formell", en: "Sie", color: "#2f6db5", ex: ["Guten Tag, Herr Becker!", "Wie geht es Ihnen?", "Auf Wiedersehen!"] },
+          { name: "neutral", en: "everyone", color: "#0f7b6c", ex: ["Guten Morgen!", "Guten Abend!", "Bis morgen!"] },
+          { name: "informell", en: "du", color: "#e8a317", ex: ["Hallo, Jonas!", "Wie geht's?", "Tschüs!"] }
+        ] }
+      ],
+      widget: {
+        type: "combo", label: "Who are you greeting? · pick a person and a moment",
+        rows: [{ k: "becker", label: "👴 Herr Becker (Sie)" }, { k: "jonas", label: "🧢 Jonas (du)" }],
+        cols: [{ k: "morgen", label: "🌅 8 Uhr, hello" }, { k: "abend", label: "🌆 19 Uhr, hello" }, { k: "bye", label: "👋 goodbye" }],
+        out: {
+          "becker|morgen": ["Guten Morgen, Herr Becker! Wie geht es Ihnen?", "Good morning, Mr Becker! How are you?"], "becker|abend": ["Guten Abend, Herr Becker!", "Good evening, Mr Becker!"], "becker|bye": ["Auf Wiedersehen, Herr Becker!", "Goodbye, Mr Becker!"],
+          "jonas|morgen": ["Morgen, Jonas! Wie geht's?", "Morning, Jonas! How's it going?", "informal: just [[Morgen!]]"], "jonas|abend": ["Hallo, Jonas!", "Hi, Jonas!", "[[Hallo]] works at any time of day"], "jonas|bye": ["Tschüs, Jonas! Bis morgen!", "Bye, Jonas! See you tomorrow!"]
+        }
+      }
+    },
+    {
+      id: "g-laender",
+      title: "Countries: [[aus Deutschland]], but [[aus der Schweiz]] · the alphabet",
+      body: [
+        "Most country names have <b>no article</b>: [[Ich komme aus Deutschland / Österreich / Spanien / Japan / Nigeria.]]",
+        "A few have an article: <b>die</b> → [[aus der Schweiz]], [[aus der Türkei]], [[aus der Ukraine]] · plural <b>die USA</b> → [[aus den USA]] · <b>der</b> → [[aus dem Iran]].",
+        "Spelling: German letter names are different from English. [[J]] = Jott, [[V]] = Fau, [[W]] = Weh, [[Y]] = Üpsilon, [[Z]] = Zett. Double letters: [[Doppel-L]]. Umlauts: [[A-Umlaut]] (Ä). [[ß]] = Eszett."
+      ],
+      info: [
+        { type: "flags", title: "🌍 Woher kommst du? · tap a flag", items: [
+          { c: "de", country: "Deutschland", prep: "aus Deutschland", say: "Ich komme aus Deutschland." }, { c: "at", country: "Österreich", prep: "aus Österreich", say: "Ich komme aus Österreich." },
+          { c: "ch", country: "die Schweiz", prep: "aus der Schweiz", g: "f", say: "Ich komme aus der Schweiz." }, { c: "tr", country: "die Türkei", prep: "aus der Türkei", g: "f", say: "Ich komme aus der Türkei." },
+          { c: "es", country: "Spanien", prep: "aus Spanien", say: "Ich komme aus Spanien." }, { c: "jp", country: "Japan", prep: "aus Japan", say: "Ich komme aus Japan." },
+          { c: "ng", country: "Nigeria", prep: "aus Nigeria", say: "Ich komme aus Nigeria." }, { c: "us", country: "die USA", prep: "aus den USA", g: "pl", say: "Ich komme aus den USA." },
+          { c: "ir", country: "der Iran", prep: "aus dem Iran", g: "m", say: "Ich komme aus dem Iran." }, { c: "ua", country: "die Ukraine", prep: "aus der Ukraine", g: "f", say: "Ich komme aus der Ukraine." }
+        ], note: "Coloured border = the country has an article: <span class='g-f'>die</span> → aus <b>der</b>, <span class='g-m'>der</span> → aus <b>dem</b>, <span class='g-pl'>die (plural)</span> → aus <b>den</b>." },
+        { type: "alphabet" }
+      ],
+      widget: { type: "spell", words: ["Okafor", "Lorenz", "Schütz", "Becker", "Yuki", "Leipzig", "Straße", "Österreich", "Jonas", "Weber", "Müller", "Zürich"] }
+    }
+  ],
+
+  expressions: [
+    { fn: "Sich begrüßen und verabschieden", fnEn: "hello and goodbye", icon: "👋", items: [
+      ["Guten Morgen! · Guten Tag! · Guten Abend!", "Good morning! · Hello! · Good evening!", "std", true],
+      ["Hallo! · Hi!", "Hello! · Hi!", "du", true],
+      ["Auf Wiedersehen!", "Goodbye!", "sie", true],
+      ["Tschüs! · Bis später! · Bis morgen!", "Bye! · See you later! · See you tomorrow!", "du", true],
+      ["Gute Nacht!", "Good night!", "std"],
+      ["Herzlich willkommen!", "A warm welcome!", "std"]
+    ] },
+    { fn: "Nach dem Befinden fragen", fnEn: "how are you?", icon: "🙂", items: [
+      ["Wie geht es Ihnen?", "How are you?", "sie", true],
+      ["Wie geht's? · Wie geht es dir?", "How's it going? · How are you?", "du", true],
+      ["Danke, sehr gut! · Gut, danke.", "Very well, thanks! · Fine, thanks.", "std", true],
+      ["Es geht. · Nicht so gut.", "So-so. · Not so good.", "std"],
+      ["Und Ihnen? · Und dir?", "And you? (formal · informal)", "std", true]
+    ] },
+    { fn: "Sich und andere vorstellen", fnEn: "introductions", icon: "🪪", items: [
+      ["Ich heiße … · Ich bin … · Mein Name ist …", "My name is … · I'm …", "std", true],
+      ["Ich komme aus … · Ich wohne in …", "I'm from … · I live in …", "std", true],
+      ["Wie heißen Sie? · Wie heißt du?", "What's your name?", "std", true],
+      ["Das ist … Er / Sie kommt aus …", "This is … He / She is from …", "std"],
+      ["Freut mich!", "Nice to meet you!", "std", true]
+    ] },
+    { fn: "Nachfragen und buchstabieren", fnEn: "checking and spelling", icon: "🔤", items: [
+      ["Wie bitte?", "Sorry? Pardon?", "std", true],
+      ["Wie schreibt man das?", "How do you spell that?", "std", true],
+      ["Können Sie das bitte buchstabieren?", "Can you spell that, please?", "sie"],
+      ["Noch einmal, bitte.", "Once more, please.", "std"]
+    ] }
+  ],
+  flow: { type: "flow", title: "🗺️ Conversation map · meeting someone new (du)", lanes: ["Tomás", "Amaka"], av: ["m1", "f4"], steps: [
+    { s: 0, fr: "Hallo! Ich bin Tomás. Wie heißt du?", en: "Hi! I'm Tomás. What's your name?" },
+    { s: 1, fr: "Ich heiße Amaka. Freut mich!", en: "My name's Amaka. Nice to meet you!", alt: ["Ich bin Amaka.", "Mein Name ist Amaka."] },
+    { s: 0, fr: "Woher kommst du?", en: "Where are you from?" },
+    { s: 1, fr: "Aus Nigeria. Und du?", en: "From Nigeria. And you?" },
+    { s: 0, fr: "Ich komme aus Spanien. Wo wohnst du?", en: "I'm from Spain. Where do you live?" },
+    { s: 1, fr: "Hier in Leipzig.", en: "Here in Leipzig." }
+  ] },
+
+  sounds: {
+    intro: "Two spellings that English speakers often mix up: <b>ei</b> sounds like English “eye” ([[heißen]], [[drei]]) and <b>ie</b> sounds like a long “ee” ([[Sie]], [[vier]]). Rule of thumb: say the <b>second</b> letter's English name: e<b>i</b> → “eye”, i<b>e</b> → “ee”.",
+    letters: [
+      { l: "ei · ai", name: "[aɪ̯] · heißen", tip: "Like English “eye”: [[heißen]], [[drei]], [[nein]], [[die Schweiz]], [[ein bisschen]]. ai sounds the same: [[der Mai]].", ex: ["heißen", "drei", "nein", "Schweiz"] },
+      { l: "ie", name: "[iː] · Sie", tip: "A long “ee”, lips spread: [[Sie]], [[wie]], [[vier]], [[die]], [[Wiedersehen]].", ex: ["Sie", "wie", "vier", "Wiedersehen"] },
+      { l: "ä · ö · ü", name: "Umlaute", tip: "[[ä]] ≈ the e in “bed”. For [[ö]], say “ay” with rounded lips; for [[ü]], say “ee” with rounded lips: [[Österreich]], [[Grüß Gott]], [[Frau Schütz]].", ex: ["Österreich", "Grüß Gott", "müde", "Schütz"] }
+    ],
+    pairs: [
+      { a: ["der Wein", "the wine"], b: ["Wien", "Vienna"], note: "ei / ie" },
+      { a: ["die Reise", "the trip"], b: ["der Riese", "the giant"], note: "ei / ie" },
+      { a: ["leider", "unfortunately"], b: ["die Lieder", "the songs"], note: "ei / ie" },
+      { a: ["Wie heißen Sie?", "What's your name?"], b: ["Wie heißt du?", "What's your name? (du)"], note: "Sie / du" },
+      { a: ["Wo wohnen Sie?", "Where do you live?"], b: ["Woher kommen Sie?", "Where are you from?"], note: "wo / woher" },
+      { a: ["schon", "already"], b: ["schön", "beautiful"], note: "o / ö" }
+    ]
+  },
+  classify: {
+    label: "👂 ei oder ie?", q: "Listen: do you hear ei (“eye”) or ie (“ee”)?",
+    options: ["ei · heißen", "ie · Sie"],
+    items: [
+      { say: "drei", a: 0 }, { say: "vier", a: 1 }, { say: "nein", a: 0 }, { say: "wie", a: 1 },
+      { say: "die Schweiz", a: 0 }, { say: "Wiedersehen", a: 1 }, { say: "frei", a: 0 }, { say: "der Brief", a: 1 }, { say: "ein bisschen", a: 0 }, { say: "lieben", a: 1 }
+    ]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Amaka kommt aus Nigeria.", ok: true },
+    { type: "mcq", tag: "Dialog 1", q: "Tomás kommt aus …", options: ["Spanien", "Japan", "der Türkei"], answer: 0 },
+    { type: "tf", tag: "Dialog 1", s: "Frau Lorenz ist Deutschlehrerin.", ok: true },
+    { type: "tf", tag: "Dialog 2", s: "Herr Becker ist sehr gut gelaunt.", ok: false, explain: "« Es geht. Ich bin ein bisschen müde. »" },
+    { type: "mcq", tag: "Dialog 2", q: "Wie geht es Jonas?", options: ["Nicht so gut, er hat Stress.", "Super!", "Sehr gut, danke."], answer: 0 },
+    { type: "tf", tag: "Dialog 3", s: "Yuki wohnt in Leipzig.", ok: true },
+    { type: "mcq", tag: "Dialog 3", q: "Emre kommt aus …", options: ["der Türkei", "Japan", "Österreich"], answer: 0 },
+    { type: "tf", tag: "Dialog 4", s: "Frau Schütz schreibt man mit Ü.", ok: true },
+    { type: "fill", tag: "Konjugation", sentence: "Ich ___ Amaka.", options: ["heiße", "heißt", "heißen"], answer: 0 },
+    { type: "fill", tag: "Konjugation", sentence: "Woher ___ du?", options: ["kommst", "komme", "kommt"], answer: 0 },
+    { type: "fill", tag: "Konjugation", sentence: "Yuki ___ in Leipzig.", options: ["wohnt", "wohnst", "wohne"], answer: 0 },
+    { type: "fill", tag: "Konjugation", sentence: "Wie ___ Sie?", options: ["heißen", "heißt", "heiße"], answer: 0 },
+    { type: "fill", tag: "Konjugation", sentence: "Wie heiß___ du?", options: ["t", "st", "e"], answer: 0, explain: "heißen: du heißt (no extra s)." },
+    { type: "fill", tag: "sein", sentence: "Ich ___ Tomás.", options: ["bin", "bist", "ist"], answer: 0 },
+    { type: "fill", tag: "sein", sentence: "Das ___ Frau Lorenz.", options: ["ist", "bin", "bist"], answer: 0 },
+    { type: "fill", tag: "sein", sentence: "___ du auch im Kurs?", options: ["Bist", "Ist", "Bin"], answer: 0 },
+    { type: "type", tag: "Konjugation", q: "Write the du-form: wohnen → du …", answers: ["wohnst", "du wohnst"] },
+    { type: "fill", tag: "W-Fragen", sentence: "___ kommen Sie? — Aus Österreich.", options: ["Woher", "Wo", "Wer"], answer: 0 },
+    { type: "fill", tag: "W-Fragen", sentence: "___ wohnst du? — In Berlin.", options: ["Wo", "Woher", "Was"], answer: 0 },
+    { type: "fill", tag: "W-Fragen", sentence: "___ ist das? — Das ist Emre.", options: ["Wer", "Wie", "Was"], answer: 0 },
+    { type: "fill", tag: "W-Fragen", sentence: "___ geht es Ihnen?", options: ["Wie", "Wo", "Wer"], answer: 0 },
+    { type: "fill", tag: "Länder", sentence: "Ich komme aus ___ Schweiz.", options: ["der", "die", "—"], answer: 0 },
+    { type: "fill", tag: "Länder", sentence: "Er kommt aus ___ Deutschland.", options: ["—", "der", "dem"], answer: 0, explain: "Deutschland has no article." },
+    { type: "reply", tag: "Was passt?", prompt: "Wie geht es Ihnen?", options: ["Danke, gut. Und Ihnen?", "Ich heiße Becker.", "Aus Spanien."], answer: 0 },
+    { type: "reply", tag: "Was passt?", prompt: "Hallo, ich bin Jonas!", options: ["Hallo, Jonas! Ich bin Amaka. Freut mich!", "Gute Nacht!", "In Leipzig."], answer: 0 },
+    { type: "reply", tag: "Was passt?", prompt: "Wie schreibt man das?", options: ["L – O – R – E – N – Z.", "Danke, gut.", "Aus Japan."], answer: 0 },
+    { type: "reply", tag: "Was passt?", prompt: "Tschüs, bis morgen!", options: ["Tschüs!", "Guten Morgen!", "Freut mich!"], answer: 0 },
+    { type: "mcq", tag: "du oder Sie?", q: "You meet your new boss, Frau Wagner. What do you say?", options: ["Guten Tag, Frau Wagner! Wie geht es Ihnen?", "Hallo! Wie geht's?", "Hi, Wagner! Und dir?"], answer: 0 },
+    { type: "mcq", tag: "Begrüßung", q: "It's 9 p.m. and you arrive at a party. You say…", options: ["Guten Abend!", "Guten Morgen!", "Gute Nacht!"], answer: 0, explain: "Gute Nacht is only for leaving late or going to bed." },
+    { type: "mcq", tag: "Wortschatz", q: "Was passt nicht? · Which one is NOT a greeting?", options: ["Wie bitte?", "Moin!", "Grüezi!", "Servus!"], answer: 0 },
+    { type: "order", tag: "Bilden Sie den Satz", en: "Where does Yuki live?", words: ["Wo", "wohnt", "Yuki?"] },
+    { type: "order", tag: "Bilden Sie den Satz", en: "Now I live in Leipzig.", words: ["Jetzt", "wohne", "ich", "in", "Leipzig."] },
+    { type: "order", tag: "Dialog", lines: true, words: ["Hallo! Wie heißt du?", "Ich heiße Yuki. Und du?", "Ich bin Emre. Woher kommst du?", "Aus Japan."] },
+    { type: "listen", tag: "Hören", q: "Where is the person from?", say: "Guten Tag! Mein Name ist Berger. Ich komme aus Österreich, aus Graz.", options: ["Austria", "Switzerland", "Germany"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "How is the person?", say: "Ach, es geht. Ich bin heute sehr müde.", options: ["so-so, tired", "very well", "bad, ill"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "🪪 Im Kurs · Stell dich vor!", brief: "First day at the language school. Another student talks to you. Use du.", memo: ["Ich heiße…", "Ich komme aus…", "Ich wohne in…", "Freut mich!"], partner: "m1", you: "f4",
+      turns: [
+        { them: "Hallo! Ich bin Tomás. Wie heißt du?", themEn: "Hi! I'm Tomás. What's your name?", hint: "Say your name and that you're pleased to meet him.", you: "Hallo, Tomás! Ich heiße Amaka. Freut mich!", youEn: "Hi, Tomás! My name's Amaka. Nice to meet you!" },
+        { them: "Woher kommst du?", themEn: "Where are you from?", hint: "From Nigeria, from Lagos. Ask him back.", you: "Ich komme aus Nigeria, aus Lagos. Und du?", youEn: "I'm from Nigeria, from Lagos. And you?" },
+        { them: "Aus Spanien. Und wo wohnst du?", themEn: "From Spain. And where do you live?", hint: "Here in Leipzig.", you: "Ich wohne hier in Leipzig.", youEn: "I live here in Leipzig." },
+        { them: "Ich auch! Bis morgen!", themEn: "Me too! See you tomorrow!", hint: "Say bye, see you tomorrow.", you: "Tschüs, bis morgen!", youEn: "Bye, see you tomorrow!" }
+      ] },
+    { title: "👴 Im Treppenhaus · Sie", brief: "You meet your older neighbour, Frau Krause, in the morning. Be formal.", memo: ["Guten Morgen…", "Wie geht es Ihnen?", "Und Ihnen?", "Auf Wiedersehen!"], partner: "f6", you: "m3",
+      turns: [
+        { them: "Guten Morgen!", themEn: "Good morning!", hint: "Greet her by name (Frau Krause) and ask how she is.", you: "Guten Morgen, Frau Krause! Wie geht es Ihnen?", youEn: "Good morning, Mrs Krause! How are you?" },
+        { them: "Danke, gut. Und Ihnen?", themEn: "Fine, thanks. And you?", hint: "Say: so-so, you're a bit tired.", you: "Es geht. Ich bin ein bisschen müde.", youEn: "So-so. I'm a bit tired." },
+        { them: "Oh! Na dann, einen schönen Tag!", themEn: "Oh! Well then, have a nice day!", hint: "Thank her and say goodbye formally.", you: "Danke! Auf Wiedersehen!", youEn: "Thanks! Goodbye!" }
+      ] },
+    { title: "🔤 Im Sekretariat · Wie schreibt man das?", brief: "You register for a course. The secretary needs your details. Spell your surname.", memo: ["Mein Name ist…", "Ich komme aus…", "Ich wohne in…", "letter by letter"], partner: "f6", you: "m2",
+      turns: [
+        { them: "Guten Tag! Wie heißen Sie?", themEn: "Hello! What's your name?", hint: "Your name is Karim Haddad.", you: "Guten Tag! Mein Name ist Karim Haddad.", youEn: "Hello! My name is Karim Haddad." },
+        { them: "Wie bitte? Wie schreibt man das?", themEn: "Sorry? How do you spell that?", hint: "Spell Haddad: H – A – Doppel-D – A – D.", you: "H – A – Doppel-D – A – D.", youEn: "H – A – double D – A – D." },
+        { them: "Danke. Und woher kommen Sie?", themEn: "Thank you. And where are you from?", hint: "You're from Syria, and you live in Leipzig now.", you: "Ich komme aus Syrien. Jetzt wohne ich in Leipzig.", youEn: "I'm from Syria. Now I live in Leipzig." }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Unser Kurs-Plakat", intro: "Make a class poster (or a personal page) introducing the people in your course: who they are, where they come from and where they live.",
+      steps: [["Vorbereitung", ["Interview three people (classmates, friends, or invent them): name, country, town.", "Find each country's flag and the capital or home town."]], ["Durchführung", ["Write one card per person: [[Das ist… Er / Sie kommt aus… und wohnt in…]]", "Put the cards on a world map: draw a line from each home country to your town."]], ["Präsentation", ["Present one person to the class with [[Das ist…]].", "Count: how many countries are in your class?"]]],
+      phrases: ["Das ist …", "Er / Sie kommt aus …", "Er / Sie wohnt in …", "Er / Sie spricht …"],
+      model: { type: "form", style: "badge", caption: "🪪 Example · a class-poster card · tap a line", title: "DEUTSCHKURS A1 · LEIPZIG", flag: "ng", photo: "f4", fields: [["Vorname", "Amaka", "Vorname: Amaka"], ["Familienname", "Okafor", "Familienname: Okafor"], ["Land", "Nigeria", "Sie kommt aus Nigeria."], ["Wohnort", "Leipzig", "Sie wohnt in Leipzig."], ["Sprachen", "Englisch, Igbo, ein bisschen Deutsch", "Sie spricht Englisch, Igbo und ein bisschen Deutsch."]] } }
+  ],
+  pruefung: {
+    skill: "Sprechen, Teil 1", title: "Goethe A1, speaking part 1: introducing yourself",
+    about: "In the <b>Sprechen</b> paper of the Goethe-Zertifikat A1 (Start Deutsch 1), part 1 is a short self-introduction. A card shows key words: <b>Name? · Alter? · Land? · Wohnort? · Sprachen? · Beruf? · Hobby?</b> You say one sentence for each. Then the examiner may ask you to <b>spell</b> your name or say a number.",
+    tips: ["Learn one sentence per key word by heart: [[Ich heiße…]] · [[Ich komme aus…]] · [[Ich wohne in…]]", "Speak slowly and clearly; short sentences are fine.", "If you don't understand: [[Wie bitte?]] or [[Noch einmal, bitte.]] It doesn't cost you points.", "Practise spelling your name and street with the German alphabet."],
+    items: [
+      { type: "mcq", q: "The card says « Land? ». What do you say?", options: ["Ich komme aus Nigeria.", "Ich wohne in Lagos.", "Ich heiße Ada."], answer: 0 },
+      { type: "mcq", q: "The card says « Wohnort? ». What do you say?", options: ["Ich wohne in Leipzig.", "Ich komme aus Leipzig.", "Ich bin müde."], answer: 0 },
+      { type: "listen", q: "The examiner asks: what must you do?", say: "Buchstabieren Sie bitte Ihren Namen.", options: ["spell your name", "say your age", "say your address"], answer: 0 },
+      { type: "mcq", q: "You didn't understand the examiner. You say…", options: ["Wie bitte?", "Tschüs!", "Freut mich!"], answer: 0 },
+      { type: "listen", q: "What is the person's name?", say: "Mein Name ist Jana Wolf. W – O – L – F.", options: ["Jana Wolf", "Jana Volf", "Hanna Wolf"], answer: 0 }
+    ]
+  },
+  spiel: {
+    title: "Grüß Gott oder Moin? · Where in D-A-CH?",
+    intro: "German greetings change from region to region. Where would you hear these?",
+    items: [
+      { type: "mcq", q: "« Moin! »", options: ["in northern Germany (Hamburg, Bremen…)", "in Austria", "in Switzerland"], answer: 0 },
+      { type: "mcq", q: "« Grüezi! »", options: ["in Switzerland", "in Berlin", "in Vienna"], answer: 0 },
+      { type: "mcq", q: "« Servus! »", options: ["in Bavaria and Austria", "in Hamburg", "in Zurich only"], answer: 0 },
+      { type: "mcq", q: "« Grüß Gott! »", options: ["in southern Germany and Austria", "in northern Germany", "only in churches"], answer: 0 },
+      { type: "mcq", q: "« Tschüs! »", options: ["everywhere, informally", "only in Switzerland", "only in writing"], answer: 0 },
+      { type: "mcq", q: "« Ade! » (or « Adieu! »)", options: ["goodbye in the south-west and Switzerland", "hello in Hamburg", "good night in Austria"], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "card", style: "board", caption: "🌍 D-A-CH · where people speak German · tap a line", title: "DEUTSCH IN EUROPA", sub: "the D-A-CH countries and more", rows: [
+      ["Deutschland (D)", "Berlin · about 84 million people", "Deutschland. Die Hauptstadt ist Berlin."], ["Österreich (A)", "Wien · about 9 million", "Österreich. Die Hauptstadt ist Wien."], ["die Schweiz (CH)", "Bern · German, French, Italian, Romansh", "Die Schweiz. In der Schweiz spricht man vier Sprachen."],
+      ["Liechtenstein", "Vaduz · German only", "In Liechtenstein spricht man Deutsch."], ["Luxemburg · Belgien · Südtirol", "German is one of the official languages", "Auch in Luxemburg, in Belgien und in Südtirol spricht man Deutsch."]
+    ], foot: "D-A-CH = Deutschland · Austria · Confoederatio Helvetica" }
+  ],
+  culture: [
+    { icon: "🤝", kind: "Landeskunde", t: "Händeschütteln", d: "When people meet for the first time, especially at work, they usually <b>shake hands</b> and look each other in the eye. Friends often hug; kisses on the cheek are less common than in France or Spain." },
+    { icon: "👔", kind: "Landeskunde", t: "du oder Sie?", d: "Adults who don't know each other use <b>Sie</b> and <b>Herr / Frau + surname</b>. Young people, students and many start-ups use <b>du</b> straight away. If you're not sure, start with Sie: the older or more senior person usually offers the du (<i>Wir können du sagen!</i>)." },
+    { icon: "⚓", kind: "D-A-CH", t: "Moin, Servus, Grüezi", d: "In the north people say <b>Moin</b> (even in the evening!), in Bavaria and Austria <b>Grüß Gott</b> or <b>Servus</b>, and in German-speaking Switzerland <b>Grüezi</b> (formal) or <b>Hoi</b> / <b>Sali</b> (informal)." },
+    { icon: "🔤", kind: "Sprache", t: "Ä, Ö, Ü und ß", d: "German has three <b>Umlaute</b> and the <b>Eszett</b> (ß). If your keyboard has none, write <b>ae, oe, ue</b> and <b>ss</b>: Schütz → Schuetz, Straße → Strasse. In Switzerland, people never use ß: they always write ss." },
+    { icon: "🙃", kind: "Klischee?", t: "« Die Deutschen sind immer formell. »", d: "Not really: in many workplaces, sports clubs and universities everyone uses du. But the formal Sie is still normal with officials, doctors, neighbours you don't know well and older people." },
+    { icon: "💬", kind: "Übrigens", t: "« Wie geht's? » is a real question", d: "In English « How are you? » is often just hello. In German, people expect a real answer, and they may tell you if they're tired or stressed! With strangers, a simple [[Guten Tag!]] is enough." }
+  ],
+  tips: [
+    { icon: "🧠", t: "Learn questions and answers in pairs", d: "[[Wie heißt du? — Ich heiße…]] · [[Woher kommst du? — Aus…]] · [[Wo wohnst du? — In…]]" },
+    { icon: "🎯", t: "The verb is always number 2", d: "Question word or subject first, then the verb: [[Woher kommst du?]] · [[Jetzt wohne ich hier.]]" },
+    { icon: "🔠", t: "Sie with a capital S", d: "In writing, formal [[Sie]] and [[Ihnen]] are always capitalised. Small [[sie]] = she or they." }
+  ],
+  mistakes: [
+    ["Wie heißst du?", "Wie heißt du?", "heißen: du heißt"],
+    ["Ich bin heiße Amaka.", "Ich heiße Amaka. / Ich bin Amaka.", "one verb only"],
+    ["Woher du kommst?", "Woher kommst du?", "verb in position 2"],
+    ["Ich komme von Spanien.", "Ich komme aus Spanien.", "countries: aus"],
+    ["Ich komme aus Schweiz.", "Ich komme aus der Schweiz.", "die Schweiz → aus der Schweiz"],
+    ["Wo kommst du?", "Woher kommst du?", "origin: woher"],
+    ["Wie geht es Sie?", "Wie geht es Ihnen?", "Ihnen, not Sie"],
+    ["Gute Nacht! (arriving at 20 Uhr)", "Guten Abend!", "Gute Nacht = going to bed"]
+  ]
+});
+</script><script>// Lektion 2 · Was sind Sie von Beruf? (Menschen A1, Modul 1, book pp. 15–18: Angaben zur Person, Berufe)
+// Topic: talking about your job and personal details · business cards and online profiles · a short profile text
+// Grammar: verb conjugation singular and plural · negation with nicht · word formation -in · numbers 1–100
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l02", rubrique: 1, num: 2,
+  title: "What do you do?",
+  titleFr: "Was sind Sie von Beruf?",
+  pages: "Book pp. 15–18 · Angaben zur Person, Berufe",
+  opener: { fr: "Ich bin Ingenieurin. Und was machst du beruflich?", en: "I'm an engineer. And what do you do for a living?" },
+  hero: { scene: "fete", people: { "Amaka": "f4", "Jonas": "m5", "Lisa": "f1", "Malte": "m2" } },
+  situations: [
+    ["💼", "Mein Beruf", "your job: [[Ich bin Krankenpfleger.]] · [[Ich arbeite bei Siemens.]] · [[Ich studiere Medizin.]]"],
+    ["🎂", "Wie alt?", "age and numbers: [[Ich bin 34 Jahre alt.]] · [[Meine Telefonnummer ist…]]"],
+    ["💍", "Familienstand", "marital status: [[Ich bin ledig / verheiratet / geschieden.]]"],
+    ["🚫", "Nein, nicht…", "say what's not true: [[Ich bin nicht verheiratet.]] · [[Wir wohnen nicht in Berlin.]]"],
+    ["📇", "Visitenkarte & Profil", "read business cards and online profiles, write a short profile (Steckbrief)"]
+  ],
+  goals: [
+    "Ask about and say your job: [[Was sind Sie von Beruf?]] · [[Was machst du beruflich?]] · [[Ich bin Ärztin.]] (no article!)",
+    "Make job titles feminine with [[-in]]: [[der Lehrer]] → [[die Lehrerin]], [[der Arzt]] → [[die Ärztin]]",
+    "Conjugate verbs in the plural: [[wir wohnen]], [[ihr wohnt]], [[sie / Sie wohnen]]",
+    "Say what is not true with [[nicht]]: [[Ich arbeite nicht.]] · [[Das ist nicht richtig.]]",
+    "Count from 0 to 100 and say your age and phone number: [[Ich bin dreiunddreißig.]]",
+    "Talk about your marital status: [[ledig]], [[verheiratet]], [[geschieden]], [[verwitwet]]",
+    "Read a business card or an online profile, and write a short text about yourself"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "jobs · age · phone numbers · marital status · a profile"],
+    ["🧩", "Grammatik", "full verb conjugation (wir, ihr, sie/Sie) · nicht · -in · numbers 1–100"],
+    ["🗂️", "Wortschatz", "jobs and workplaces · personal details · numbers"],
+    ["🔊", "Aussprache", "the numbers: dreizehn ↔ dreißig, and ‘backwards’ numbers (einundzwanzig)"],
+    ["⭐", "The phrase to learn first", "[[Was sind Sie von Beruf? — Ich bin…]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "At a party: jobs", titleFr: "Auf einer Party · Was machst du beruflich?",
+      note: "At Jonas's birthday party, Amaka meets Lisa. Notice: job titles come <b>without an article</b>: [[Ich bin Ingenieurin.]]",
+      scene: "fete", people: { "Lisa": "f1", "Amaka": "f4" },
+      lines: [
+        ["Lisa", "Hallo! Ich bin Lisa, eine Kollegin von Jonas.", "Hi! I'm Lisa, a colleague of Jonas."],
+        ["Amaka", "Hallo, Lisa! Ich heiße Amaka. Was machst du beruflich?", "Hi, Lisa! I'm Amaka. What do you do for a living?"],
+        ["Lisa", "Ich bin Programmiererin. Ich arbeite mit Jonas bei einer IT-Firma. Und du?", "I'm a programmer. I work with Jonas at an IT company. And you?"],
+        ["Amaka", "Ich bin Ingenieurin. Aber hier in Deutschland arbeite ich noch nicht. Ich lerne Deutsch.", "I'm an engineer. But here in Germany I'm not working yet. I'm learning German."],
+        ["Lisa", "Dein Deutsch ist schon gut!", "Your German is already good!"],
+        ["Amaka", "Danke! Und was ist Jonas von Beruf? Auch Programmierer?", "Thanks! And what does Jonas do? Is he a programmer too?"],
+        ["Lisa", "Nein, er ist nicht Programmierer. Er ist Grafiker.", "No, he isn't a programmer. He's a graphic designer."]
+      ],
+      glossary: [["Was machst du beruflich?", "What do you do for a living?"], ["Ich bin Ingenieurin.", "I'm an engineer. (no article!)"], ["arbeiten bei", "to work at (a company)"], ["noch nicht", "not yet"]]
+    },
+    {
+      id: "d2", n: 2, title: "We're a couple", titleFr: "Auf der Party · Seid ihr verheiratet?",
+      note: "Malte and Lisa talk to Amaka about themselves. Listen to the plural forms: [[wir sind]], [[ihr seid]], [[wir wohnen]].",
+      scene: "fete", people: { "Malte": "m2", "Lisa": "f1", "Amaka": "f4" },
+      lines: [
+        ["Malte", "Hallo, ich bin Malte, Lisas Freund.", "Hi, I'm Malte, Lisa's boyfriend."],
+        ["Amaka", "Freut mich! Seid ihr verheiratet?", "Nice to meet you! Are you married?"],
+        ["Lisa", "Nein, wir sind nicht verheiratet. Aber wir wohnen zusammen, in Plagwitz.", "No, we're not married. But we live together, in Plagwitz."],
+        ["Amaka", "Und was bist du von Beruf, Malte?", "And what do you do, Malte?"],
+        ["Malte", "Ich bin Krankenpfleger. Ich arbeite im Krankenhaus, oft nachts.", "I'm a nurse. I work in the hospital, often at night."],
+        ["Amaka", "Oh, das ist anstrengend!", "Oh, that's tiring!"],
+        ["Malte", "Ja, aber ich arbeite gern mit Menschen. Und du, bist du verheiratet?", "Yes, but I like working with people. And you, are you married?"],
+        ["Amaka", "Nein, ich bin ledig.", "No, I'm single."]
+      ],
+      glossary: [["Seid ihr verheiratet?", "Are you (plural) married?"], ["zusammen", "together"], ["das Krankenhaus", "the hospital"], ["ledig", "single, unmarried"]]
+    },
+    {
+      id: "d3", n: 3, title: "How old are you? Your number?", titleFr: "Am Ende der Party · Deine Nummer?",
+      note: "Jonas and Amaka swap phone numbers. Listen to the numbers: German says the <b>units before the tens</b>: [[dreiundvierzig]] = 3 + 40.",
+      scene: "fete", people: { "Jonas": "m5", "Amaka": "f4" },
+      lines: [
+        ["Jonas", "Danke fürs Kommen, Amaka! Schöne Party, oder?", "Thanks for coming, Amaka! Nice party, isn't it?"],
+        ["Amaka", "Ja, super! Wie alt bist du jetzt, Jonas?", "Yes, great! How old are you now, Jonas?"],
+        ["Jonas", "Ich bin heute dreißig. Alt, oder?", "I'm thirty today. Old, isn't it?"],
+        ["Amaka", "Ach was! Ich bin auch schon dreiunddreißig.", "Oh come on! I'm already thirty-three."],
+        ["Jonas", "Hast du WhatsApp? Wie ist deine Handynummer?", "Have you got WhatsApp? What's your mobile number?"],
+        ["Amaka", "Null – eins – fünf – sieben, dann vierundzwanzig, achtundsechzig, neunzehn.", "Zero – one – five – seven, then twenty-four, sixty-eight, nineteen."],
+        ["Jonas", "Noch einmal, bitte: vierundzwanzig, achtundsechzig …", "Once more, please: twenty-four, sixty-eight …"],
+        ["Amaka", "… neunzehn. Richtig!", "… nineteen. Right!"]
+      ],
+      glossary: [["Wie alt bist du?", "How old are you?"], ["Ich bin 33 (Jahre alt).", "I'm 33 (years old)."], ["die Handynummer", "the mobile number"], ["Noch einmal, bitte.", "Once more, please."]]
+    },
+    {
+      id: "d4", n: 4, title: "At the job centre", titleFr: "In der Arbeitsagentur · Ihre Daten, bitte",
+      note: "Amaka gives her details to an advisor. Listen to the formal questions about personal data.",
+      scene: "bureau", staff: "Herr Wolff", people: { "Herr Wolff": "m6", "Amaka": "f4" },
+      lines: [
+        ["Herr Wolff", "Guten Tag, Frau Okafor. Ich brauche noch ein paar Informationen. Wie alt sind Sie?", "Hello, Ms Okafor. I still need some information. How old are you?"],
+        ["Amaka", "Ich bin dreiunddreißig.", "I'm thirty-three."],
+        ["Herr Wolff", "Familienstand?", "Marital status?"],
+        ["Amaka", "Ledig.", "Single."],
+        ["Herr Wolff", "Und was sind Sie von Beruf?", "And what is your profession?"],
+        ["Amaka", "Ich bin Bauingenieurin. Ich habe acht Jahre Berufserfahrung, in Lagos.", "I'm a civil engineer. I have eight years of work experience, in Lagos."],
+        ["Herr Wolff", "Sehr gut. Und welche Sprachen sprechen Sie?", "Very good. And which languages do you speak?"],
+        ["Amaka", "Englisch, Igbo und Yoruba. Und jetzt ein bisschen Deutsch!", "English, Igbo and Yoruba. And now a little German!"]
+      ],
+      glossary: [["der Familienstand", "marital status"], ["Was sind Sie von Beruf?", "What is your profession?"], ["die Berufserfahrung", "work experience"], ["welche Sprachen?", "which languages?"]]
+    },
+    {
+      id: "d5", n: 5, title: "Students in the plural", titleFr: "Im Kurs · Was macht ihr?",
+      note: "Frau Lorenz asks two students about their work. Listen to [[ihr]] (you, plural) and [[wir]].",
+      scene: "classe", staff: "Frau Lorenz", people: { "Frau Lorenz": "f3", "Yuki": "f2", "Emre": "m3" },
+      lines: [
+        ["Frau Lorenz", "Yuki, Emre, was macht ihr beruflich?", "Yuki, Emre, what do you do for a living?"],
+        ["Yuki", "Wir arbeiten beide im Hotel. Ich bin Köchin.", "We both work in a hotel. I'm a cook."],
+        ["Emre", "Und ich bin Kellner. Wir arbeiten zusammen im Hotel am Markt.", "And I'm a waiter. We work together at the Hotel am Markt."],
+        ["Frau Lorenz", "Arbeitet ihr auch am Wochenende?", "Do you work at the weekend too?"],
+        ["Emre", "Ja, leider. Aber wir arbeiten nicht am Montag.", "Yes, unfortunately. But we don't work on Mondays."],
+        ["Frau Lorenz", "Und wohnt ihr auch in Leipzig?", "And do you live in Leipzig too?"],
+        ["Yuki", "Ich ja. Emre wohnt nicht in Leipzig, er wohnt in Halle.", "I do. Emre doesn't live in Leipzig, he lives in Halle."]
+      ],
+      glossary: [["Was macht ihr?", "What do you (plural) do?"], ["beide", "both"], ["leider", "unfortunately"], ["am Wochenende", "at the weekend"]]
+    }
+  ],
+
+  vocab: [
+    { t: "der Beruf", pl: "die Berufe", g: "m", en: "the job, profession", pic: "💼", cat: "Beruf" },
+    { t: "der Lehrer / die Lehrerin", en: "the teacher", pic: "🧑‍🏫", cat: "Berufe" },
+    { t: "der Arzt / die Ärztin", en: "the doctor", pic: "🩺", cat: "Berufe" },
+    { t: "der Krankenpfleger / die Krankenpflegerin", en: "the nurse", pic: "🏥", cat: "Berufe" },
+    { t: "der Ingenieur / die Ingenieurin", en: "the engineer", pic: "👷", cat: "Berufe" },
+    { t: "der Programmierer / die Programmiererin", en: "the programmer", pic: "💻", cat: "Berufe" },
+    { t: "der Koch / die Köchin", en: "the cook, chef", pic: "🧑‍🍳", cat: "Berufe" },
+    { t: "der Kellner / die Kellnerin", en: "the waiter, waitress", pic: "🍽️", cat: "Berufe" },
+    { t: "der Verkäufer / die Verkäuferin", en: "the shop assistant", pic: "🛍️", cat: "Berufe" },
+    { t: "der Journalist / die Journalistin", en: "the journalist", pic: "📰", cat: "Berufe" },
+    { t: "der Student / die Studentin", en: "the (university) student", pic: "🎓", cat: "Berufe" },
+    { t: "der Friseur / die Friseurin", en: "the hairdresser", pic: "💇", cat: "Berufe" },
+    { t: "der Grafiker / die Grafikerin", en: "the graphic designer", pic: "🎨", cat: "Berufe" },
+    { t: "der Hausmann / die Hausfrau", en: "the house husband / housewife", pic: "🏠", cat: "Berufe" },
+    { t: "die Firma", pl: "die Firmen", g: "f", en: "the company", pic: "🏢", cat: "Arbeitsplatz" },
+    { t: "das Krankenhaus", pl: "die Krankenhäuser", g: "n", en: "the hospital", pic: "🏥", cat: "Arbeitsplatz" },
+    { t: "das Hotel", pl: "die Hotels", g: "n", en: "the hotel", pic: "🏨", cat: "Arbeitsplatz" },
+    { t: "die Schule", pl: "die Schulen", g: "f", en: "the school", pic: "🏫", cat: "Arbeitsplatz" },
+    { t: "die Universität", pl: "die Universitäten", g: "f", en: "the university", pic: "🏛️", cat: "Arbeitsplatz" },
+    { t: "arbeiten", en: "to work", pic: "⚒️", cat: "Verben", note: "[[du arbeitest]], [[er arbeitet]] (extra e!)" },
+    { t: "studieren", en: "to study (at university)", pic: "📖", cat: "Verben" },
+    { t: "lernen", en: "to learn", pic: "✏️", cat: "Verben" },
+    { t: "machen", en: "to do, make", pic: "🛠️", cat: "Verben" },
+    { t: "das Alter", g: "n", en: "the age", pic: "🎂", cat: "Person", noDict: true },
+    { t: "der Familienstand", g: "m", en: "the marital status", pic: "📋", cat: "Person" },
+    { t: "ledig", en: "single, unmarried", pic: "🙋", cat: "Person" },
+    { t: "verheiratet", en: "married", pic: "💍", cat: "Person" },
+    { t: "geschieden", en: "divorced", pic: "💔", cat: "Person" },
+    { t: "verwitwet", en: "widowed", pic: "🕯️", cat: "Person" },
+    { t: "die Telefonnummer", pl: "die Telefonnummern", g: "f", en: "the phone number", pic: "☎️", cat: "Person" },
+    { t: "die Handynummer", pl: "die Handynummern", g: "f", en: "the mobile number", pic: "📱", cat: "Person" },
+    { t: "die E-Mail-Adresse", pl: "die E-Mail-Adressen", g: "f", en: "the email address", pic: "📧", cat: "Person" },
+    { t: "die Sprache", pl: "die Sprachen", g: "f", en: "the language", pic: "🗣️", cat: "Person" },
+    { t: "die Visitenkarte", pl: "die Visitenkarten", g: "f", en: "the business card", pic: "📇", cat: "Person" },
+    { t: "der Kollege / die Kollegin", en: "the colleague", pic: "🧑‍🤝‍🧑", cat: "Person" },
+    { t: "null", en: "zero", pic: "0️⃣", cat: "Zahlen" },
+    { t: "zwölf", en: "twelve", pic: "🕛", cat: "Zahlen" },
+    { t: "sechzehn", en: "sixteen", pic: "1️⃣", cat: "Zahlen", note: "sechs → se<b>ch</b>zehn (no s)" },
+    { t: "siebzehn", en: "seventeen", pic: "7️⃣", cat: "Zahlen", note: "sieben → sie<b>b</b>zehn" },
+    { t: "zwanzig", en: "twenty", pic: "2️⃣", cat: "Zahlen" },
+    { t: "einundzwanzig", en: "twenty-one", pic: "🎲", cat: "Zahlen" },
+    { t: "dreißig", en: "thirty", pic: "3️⃣", cat: "Zahlen", note: "with ß, not z!" },
+    { t: "hundert", en: "a hundred", pic: "💯", cat: "Zahlen" },
+    { t: "nicht", en: "not", pic: "🚫", cat: "Wörter" },
+    { t: "auch", en: "also, too", pic: "➕", cat: "Wörter" },
+    { t: "zusammen", en: "together", pic: "👫", cat: "Wörter" },
+    { t: "leider", en: "unfortunately", pic: "😔", cat: "Wörter" }
+  ],
+
+  grammar: [
+    {
+      id: "g-plural",
+      title: "The full conjugation: [[wir]], [[ihr]], [[sie]] and [[Sie]]",
+      body: [
+        "Plural endings: <b>wir -en</b> · <b>ihr -t</b> · <b>sie / Sie -en</b>. So [[wir]], [[sie]] (they) and [[Sie]] (formal you) always look like the infinitive: [[wir wohnen]], [[sie wohnen]], [[Sie wohnen]].",
+        "[[ihr]] is the informal <b>you plural</b> (two friends, your classmates): [[Was macht ihr?]] · [[Wo wohnt ihr?]]",
+        "Stems ending in <b>-t</b> or <b>-d</b> add an <b>e</b> to make it pronounceable: [[du arbeitest]], [[er arbeitet]], [[ihr arbeitet]].",
+        "Watch [[sein]]: [[wir sind]], [[ihr seid]], [[sie sind]]."
+      ],
+      info: [
+        { type: "conj", title: "🧮 Regular verbs and sein · tap a form · quiz me", verbs: [
+          { inf: "wohnen", en: "to live", forms: ["ich wohn|e", "du wohn|st", "er wohn|t", "wir wohn|en", "ihr wohn|t", "sie wohn|en"] },
+          { inf: "arbeiten", en: "to work", forms: ["ich arbeit|e", "du arbeit|est", "er arbeit|et", "wir arbeit|en", "ihr arbeit|et", "sie arbeit|en"] },
+          { inf: "sein", en: "to be", forms: ["ich |bin", "du |bist", "er |ist", "wir |sind", "ihr |seid", "sie |sind"] }
+        ], note: "Ending pattern: <b>e · st · t · en · t · en</b>. Learn it like a song!" },
+        { type: "compare", title: "👥 Three kinds of ‘you’", cols: [
+          { head: "du", en: "one person, informal", color: "#e8a317", pic: "🧑", lines: [["Wo wohnst du?", "Where do you live?"]] },
+          { head: "ihr", en: "several people, informal", color: "#1f8a4c", pic: "🧑‍🤝‍🧑", lines: [["Wo wohnt ihr?", "Where do you (all) live?"]] },
+          { head: "Sie", en: "one or several, formal", color: "#2f6db5", pic: "👔", lines: [["Wo wohnen Sie?", "Where do you live?"]] }
+        ] }
+      ],
+      widget: {
+        type: "combo", label: "Build the sentence · pick a subject and a verb",
+        rows: [{ k: "wir", label: "wir (Yuki + Emre)" }, { k: "ihr", label: "ihr (Lisa + Malte)" }, { k: "sie", label: "sie (they)" }, { k: "Sie", label: "Sie (Herr Wolff)" }],
+        cols: [{ k: "arbeiten", label: "⚒️ arbeiten im Hotel" }, { k: "wohnen", label: "🏡 wohnen in Leipzig" }, { k: "sein", label: "💍 sein verheiratet" }],
+        out: {
+          "wir|arbeiten": ["Wir arbeiten im Hotel.", "We work in a hotel."], "wir|wohnen": ["Wir wohnen in Leipzig.", "We live in Leipzig."], "wir|sein": ["Wir sind verheiratet.", "We're married."],
+          "ihr|arbeiten": ["Ihr arbeitet im Hotel.", "You (all) work in a hotel.", "stem arbeit- + e + t"], "ihr|wohnen": ["Ihr wohnt in Leipzig.", "You (all) live in Leipzig."], "ihr|sein": ["Ihr seid verheiratet.", "You (all) are married.", "sein: ihr <b>seid</b>"],
+          "sie|arbeiten": ["Sie arbeiten im Hotel.", "They work in a hotel."], "sie|wohnen": ["Sie wohnen in Leipzig.", "They live in Leipzig."], "sie|sein": ["Sie sind verheiratet.", "They're married."],
+          "Sie|arbeiten": ["Arbeiten Sie im Hotel?", "Do you work in a hotel?", "formal Sie = same form as they"], "Sie|wohnen": ["Wohnen Sie in Leipzig?", "Do you live in Leipzig?"], "Sie|sein": ["Sind Sie verheiratet?", "Are you married?"]
+        }
+      }
+    },
+    {
+      id: "g-beruf",
+      title: "Jobs: [[Ich bin Lehrer.]] (no article) · feminine with [[-in]]",
+      body: [
+        "To say your job, use [[sein]] + job title <b>without an article</b>: [[Ich bin Ärztin.]] · [[Er ist Kellner.]] Or: [[Ich arbeite als Koch.]]",
+        "Most female job titles add <b>-in</b>: [[der Lehrer]] → [[die Lehrerin]]. The plural is <b>-innen</b>: [[die Lehrerinnen]]. Some also take an umlaut: [[der Arzt]] → [[die Ärztin]], [[der Koch]] → [[die Köchin]].",
+        "Workplaces: [[Ich arbeite bei Siemens / bei einer Firma.]] (company) · [[im Krankenhaus]], [[im Hotel]] · [[in einer Schule]]."
+      ],
+      info: [
+        { type: "gender", title: "👩‍⚕️👨‍⚕️ He works as … / She works as …", cols: [
+          { g: "m", badge: "der", head: "male", items: [["der Lehrer", "teacher"], ["der Arzt", "doctor"], ["der Koch", "cook"], ["der Student", "student"], ["der Kellner", "waiter"]] },
+          { g: "f", badge: "die", head: "female · + in", items: [["die Lehrer|in", "teacher"], ["die Ärzt|in", "doctor (+ umlaut)"], ["die Köch|in", "cook (+ umlaut)"], ["die Student|in", "student"], ["die Kellner|in", "waitress"]], note: "Plural: die Lehrer<b>innen</b> (double n)" }
+        ] },
+        { type: "pics", title: "💼 Berufe · tap a job", items: [
+          { t: "Ich bin Ärztin.", pic: "👩‍⚕️", en: "doctor" }, { t: "Ich bin Koch.", pic: "👨‍🍳", en: "cook" }, { t: "Ich bin Lehrerin.", pic: "👩‍🏫", en: "teacher" }, { t: "Ich bin Programmierer.", pic: "👨‍💻", en: "programmer" },
+          { t: "Ich bin Friseurin.", pic: "💇‍♀️", en: "hairdresser" }, { t: "Ich bin Ingenieur.", pic: "👷‍♂️", en: "engineer" }, { t: "Ich bin Studentin.", pic: "👩‍🎓", en: "student" }, { t: "Ich bin Verkäufer.", pic: "🧑‍💼", en: "shop assistant" }
+        ] }
+      ],
+      widget: {
+        type: "sort", label: "Male or female? Sort the job titles",
+        cols: [{ k: "m", label: "der … (male)", color: "#2f6db5" }, { k: "f", label: "die … -in (female)", color: "#d0263d" }],
+        items: [{ t: "Ärztin", k: "f" }, { t: "Kellner", k: "m" }, { t: "Köchin", k: "f" }, { t: "Verkäufer", k: "m" }, { t: "Journalistin", k: "f" }, { t: "Friseur", k: "m" }, { t: "Programmiererin", k: "f" }, { t: "Student", k: "m" }]
+      }
+    },
+    {
+      id: "g-nicht",
+      title: "Saying no with [[nicht]]",
+      body: [
+        "[[nicht]] negates a verb, an adjective or a whole statement: [[Ich arbeite nicht.]] · [[Er ist nicht verheiratet.]] · [[Das ist nicht richtig.]]",
+        "Position: usually <b>at the end</b> of the sentence, or <b>before</b> the word it negates: [[Emre wohnt nicht in Leipzig.]] · [[Ich bin nicht müde.]]",
+        "A job title can be negated with [[nicht]]: [[Er ist nicht Programmierer.]] (For nouns with ein you will learn [[kein]] in Lektion 5.)"
+      ],
+      info: { type: "compare", title: "➕ / ➖ Yes or no?", cols: [
+        { head: "positiv", color: "#1f8a4c", lines: [["Ich arbeite am Montag.", "I work on Mondays."], ["Sie ist verheiratet.", "She's married."], ["Wir wohnen in Berlin.", "We live in Berlin."]] },
+        { head: "negativ · nicht", color: "#d0263d", lines: [["Ich arbeite am Montag nicht.", "I don't work on Mondays."], ["Sie ist nicht verheiratet.", "She's not married."], ["Wir wohnen nicht in Berlin.", "We don't live in Berlin."]] }
+      ], note: "No ‘do’ in German! ~~Ich do not arbeite~~ → just [[Ich arbeite nicht.]]" },
+      widget: {
+        type: "combo", label: "Make it negative · pick a person and a statement",
+        rows: [{ k: "ich", label: "ich" }, { k: "emre", label: "Emre" }, { k: "wir", label: "wir" }],
+        cols: [{ k: "verh", label: "💍 verheiratet sein" }, { k: "arb", label: "⚒️ am Sonntag arbeiten" }, { k: "berlin", label: "🏙️ in Berlin wohnen" }],
+        out: {
+          "ich|verh": ["Ich bin nicht verheiratet.", "I'm not married."], "ich|arb": ["Ich arbeite am Sonntag nicht.", "I don't work on Sundays."], "ich|berlin": ["Ich wohne nicht in Berlin.", "I don't live in Berlin."],
+          "emre|verh": ["Emre ist nicht verheiratet.", "Emre isn't married."], "emre|arb": ["Emre arbeitet am Sonntag nicht.", "Emre doesn't work on Sundays."], "emre|berlin": ["Emre wohnt nicht in Berlin.", "Emre doesn't live in Berlin.", "nicht before the place"],
+          "wir|verh": ["Wir sind nicht verheiratet.", "We're not married."], "wir|arb": ["Wir arbeiten am Sonntag nicht.", "We don't work on Sundays."], "wir|berlin": ["Wir wohnen nicht in Berlin.", "We don't live in Berlin."]
+        }
+      }
+    },
+    {
+      id: "g-zahlen",
+      title: "Numbers 0–100: units first, then tens · [[einundzwanzig]]",
+      body: [
+        "0–12 must be learned: [[null]], [[eins]], [[zwei]], [[drei]], [[vier]], [[fünf]], [[sechs]], [[sieben]], [[acht]], [[neun]], [[zehn]], [[elf]], [[zwölf]].",
+        "13–19 = unit + zehn: [[dreizehn]], [[vierzehn]]… but [[sechzehn]] (no s) and [[siebzehn]] (no en).",
+        "Tens end in -zig: [[zwanzig]], [[vierzig]]… but [[dreißig]] with ß! [[sechzig]], [[siebzig]] again shortened.",
+        "21–99 are said <b>backwards</b>: unit + <b>und</b> + ten, all in one word: [[einundzwanzig]] (1 + 20), [[siebenundvierzig]] (7 + 40). Tip: write the second digit first when you listen!",
+        "Phone numbers are often said in pairs: [[0157 24 68 19]] → null eins fünf sieben, vierundzwanzig, achtundsechzig, neunzehn."
+      ],
+      info: [
+        { type: "numbers", title: "🔢 Tap a number · the tricky ones are highlighted", list: [1, 2, 3, 6, 7, 11, 12, 13, 16, 17, 20, 21, 30, 33, 40, 47, 60, 66, 70, 77, 88, 99, 100], hl: [16, 17, 30, 60, 70], math: { 21: "1 + 20", 33: "3 + 30", 47: "7 + 40", 66: "6 + 60", 77: "7 + 70", 88: "8 + 80", 99: "9 + 90" } },
+        { type: "pattern", title: "🔄 21–99 · read them backwards", rows: [[{ opts: ["ein", "zwei", "drei", "vier", "fünf"] }, "und", { opts: ["zwanzig", "dreißig", "vierzig", "fünfzig"] }]], note: "[[fünfundfünfzig]] = 55 · [[zweiunddreißig]] = 32" }
+      ],
+      widget: { type: "numbers", min: 0, max: 100, label: "Zahlen 0–100 · hear it, read it, write it" }
+    },
+    {
+      id: "g-profil",
+      title: "Reading a business card and writing a short profile (Steckbrief)",
+      body: [
+        "A <b>Visitenkarte</b> gives name, job, company, address, phone and email. A <b>Steckbrief</b> (profile) lists the key facts.",
+        "Writing a profile text: use one verb per fact, verb in position 2: [[Ich heiße…]] · [[Ich bin … Jahre alt.]] · [[Ich komme aus…]] · [[Ich wohne in…]] · [[Ich bin…]] (job) · [[Ich spreche…]] · [[Ich bin ledig / verheiratet.]]"
+      ],
+      info: [
+        { type: "form", style: "badge", caption: "📇 A business card · tap a line", title: "Okafor Bau-Consulting", flag: "de", photo: "f4", fields: [["", "Amaka Okafor", "Amaka Okafor"], ["", "Bauingenieurin (M.Sc.)", "Bauingenieurin"], ["Adresse", "Karl-Liebknecht-Str. 12 · 04107 Leipzig", "Karl-Liebknecht-Straße zwölf, Leipzig"], ["Tel.", "0157 24 68 19", "null eins fünf sieben, vierundzwanzig, achtundsechzig, neunzehn"], ["E-Mail", "a.okafor@mail.de", "a Punkt okafor at mail Punkt de"]] },
+        { type: "form", style: "fiche", caption: "📝 A Steckbrief · tap a line", title: "STECKBRIEF", photo: "m2", fields: [["Name", "Malte Brandt", "Ich heiße Malte Brandt."], ["Alter", "29", "Ich bin neunundzwanzig Jahre alt."], ["Wohnort", "Leipzig-Plagwitz", "Ich wohne in Leipzig, in Plagwitz."], ["Beruf", "Krankenpfleger", "Ich bin Krankenpfleger."], ["Familienstand", "ledig, mit Freundin", "Ich bin ledig. Ich wohne mit meiner Freundin zusammen."], ["Sprachen", "Deutsch, Englisch", "Ich spreche Deutsch und Englisch."]] }
+      ],
+      widget: {
+        type: "combo", label: "Read the profile aloud · pick a person and a fact",
+        rows: [{ k: "malte", label: "Malte (er)" }, { k: "amaka", label: "Amaka (sie)" }],
+        cols: [{ k: "alter", label: "🎂 Alter" }, { k: "beruf", label: "💼 Beruf" }, { k: "stand", label: "💍 Familienstand" }],
+        out: {
+          "malte|alter": ["Er ist neunundzwanzig Jahre alt.", "He's 29."], "malte|beruf": ["Er ist Krankenpfleger.", "He's a nurse."], "malte|stand": ["Er ist ledig.", "He's single."],
+          "amaka|alter": ["Sie ist dreiunddreißig Jahre alt.", "She's 33."], "amaka|beruf": ["Sie ist Bauingenieurin.", "She's a civil engineer."], "amaka|stand": ["Sie ist auch ledig.", "She's single too."]
+        }
+      }
+    }
+  ],
+
+  expressions: [
+    { fn: "Nach dem Beruf fragen", fnEn: "asking about jobs", icon: "💼", items: [
+      ["Was sind Sie von Beruf?", "What is your profession?", "sie", true],
+      ["Was machst du beruflich?", "What do you do for a living?", "du", true],
+      ["Ich bin Ärztin. · Ich arbeite als Koch.", "I'm a doctor. · I work as a cook.", "std", true],
+      ["Ich arbeite bei Siemens / im Krankenhaus.", "I work at Siemens / in a hospital.", "std"],
+      ["Ich studiere Medizin. · Ich lerne Deutsch.", "I study medicine. · I'm learning German.", "std"],
+      ["Ich arbeite (noch) nicht.", "I don't work (yet).", "std"]
+    ] },
+    { fn: "Angaben zur Person", fnEn: "personal details", icon: "🪪", items: [
+      ["Wie alt sind Sie? · Wie alt bist du?", "How old are you?", "std", true],
+      ["Ich bin 33 (Jahre alt).", "I'm 33 (years old).", "std", true],
+      ["Sind Sie verheiratet? — Nein, ich bin ledig.", "Are you married? — No, I'm single.", "sie"],
+      ["Wie ist Ihre Telefonnummer?", "What's your phone number?", "sie", true],
+      ["Wie ist deine Handynummer?", "What's your mobile number?", "du"],
+      ["Welche Sprachen sprechen Sie?", "Which languages do you speak?", "sie"]
+    ] },
+    { fn: "Etwas verneinen", fnEn: "saying no", icon: "🚫", items: [
+      ["Nein, das ist nicht richtig.", "No, that's not right.", "std", true],
+      ["Ich bin nicht verheiratet.", "I'm not married.", "std"],
+      ["Er wohnt nicht in Leipzig.", "He doesn't live in Leipzig.", "std"]
+    ] }
+  ],
+  flow: { type: "flow", title: "🗺️ Conversation map · small talk about jobs (du)", lanes: ["Lisa", "Amaka"], av: ["f1", "f4"], steps: [
+    { s: 0, fr: "Was machst du beruflich?", en: "What do you do?" },
+    { s: 1, fr: "Ich bin Ingenieurin. Und du?", en: "I'm an engineer. And you?" },
+    { s: 0, fr: "Ich bin Programmiererin. Ich arbeite bei einer IT-Firma.", en: "I'm a programmer. I work at an IT company." },
+    { s: 1, fr: "Arbeitest du gern?", en: "Do you like working?" },
+    { s: 0, fr: "Ja, sehr gern!", en: "Yes, very much!", alt: ["Na ja, es geht.", "Nicht so gern."] }
+  ] },
+
+  sounds: {
+    intro: "Numbers are the hardest part of A1 listening. Two traps: <b>-zehn</b> (13–19) and <b>-zig</b> (20, 40…90) sound similar, and 21–99 are said <b>backwards</b>. Listen for the end of the word!",
+    letters: [
+      { l: "-zehn", name: "[tseːn] · 13–19", tip: "Long ‘ay’ sound and an n: [[dreizehn]], [[vierzehn]], [[achtzehn]].", ex: ["dreizehn", "vierzehn", "achtzehn", "neunzehn"] },
+      { l: "-zig · -ßig", name: "[tsɪç] · 20–90", tip: "Short ‘i’ and the soft ‘ch’ sound of [[ich]]: [[vierzig]], [[achtzig]]; 30 has ß: [[dreißig]].", ex: ["zwanzig", "dreißig", "vierzig", "achtzig"] },
+      { l: "z", name: "[ts] · zwei", tip: "German z is always ‘ts’, like in English ‘cats’: [[zwei]], [[zehn]], [[zwölf]], [[zusammen]].", ex: ["zwei", "zehn", "zwölf", "zusammen"] }
+    ],
+    pairs: [
+      { a: ["dreizehn", "13"], b: ["dreißig", "30"], note: "-zehn / -ßig" },
+      { a: ["vierzehn", "14"], b: ["vierzig", "40"], note: "-zehn / -zig" },
+      { a: ["achtzehn", "18"], b: ["achtzig", "80"], note: "-zehn / -zig" },
+      { a: ["fünfundzwanzig", "25"], b: ["zweiundfünfzig", "52"], note: "25 / 52" },
+      { a: ["sechzehn", "16"], b: ["sechzig", "60"], note: "-zehn / -zig" },
+      { a: ["Lehrer", "teacher (m)"], b: ["Lehrerin", "teacher (f)"], note: "-er / -erin" }
+    ]
+  },
+  classify: {
+    label: "👂 13–19 oder 20–90?", q: "Listen: is it a -zehn number (13–19) or a -zig number (20–90)?",
+    options: ["-zehn (13–19)", "-zig (20–90)"],
+    items: [
+      { say: "dreizehn", a: 0 }, { say: "dreißig", a: 1 }, { say: "fünfzehn", a: 0 }, { say: "fünfzig", a: 1 }, { say: "siebzehn", a: 0 },
+      { say: "siebzig", a: 1 }, { say: "neunzehn", a: 0 }, { say: "neunzig", a: 1 }, { say: "sechzehn", a: 0 }, { say: "sechzig", a: 1 }
+    ]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Lisa ist Programmiererin.", ok: true },
+    { type: "tf", tag: "Dialog 1", s: "Amaka arbeitet in Deutschland als Ingenieurin.", ok: false, explain: "« Hier in Deutschland arbeite ich noch nicht. »" },
+    { type: "mcq", tag: "Dialog 1", q: "Was ist Jonas von Beruf?", options: ["Grafiker", "Programmierer", "Krankenpfleger"], answer: 0 },
+    { type: "tf", tag: "Dialog 2", s: "Lisa und Malte sind verheiratet.", ok: false, explain: "« Wir sind nicht verheiratet. »" },
+    { type: "mcq", tag: "Dialog 2", q: "Malte arbeitet …", options: ["im Krankenhaus", "im Hotel", "bei einer IT-Firma"], answer: 0 },
+    { type: "mcq", tag: "Dialog 3", q: "Wie alt ist Jonas?", options: ["30", "33", "13"], answer: 0 },
+    { type: "tf", tag: "Dialog 5", s: "Emre wohnt in Halle.", ok: true },
+    { type: "fill", tag: "Konjugation", sentence: "Wir ___ beide im Hotel.", options: ["arbeiten", "arbeitet", "arbeite"], answer: 0 },
+    { type: "fill", tag: "Konjugation", sentence: "Was macht ___ beruflich, Yuki und Emre?", options: ["ihr", "du", "wir"], answer: 0 },
+    { type: "fill", tag: "Konjugation", sentence: "___ ihr verheiratet?", options: ["Seid", "Sind", "Seit"], answer: 0 },
+    { type: "fill", tag: "Konjugation", sentence: "Er ___ im Krankenhaus.", options: ["arbeitet", "arbeit", "arbeitest"], answer: 0, explain: "Stem ends in -t → er arbeit<b>e</b>t." },
+    { type: "fill", tag: "Konjugation", sentence: "Wo ___ Sie, Herr Wolff?", options: ["wohnen", "wohnt", "wohnst"], answer: 0 },
+    { type: "type", tag: "Konjugation", q: "ihr-form: arbeiten → ihr …", answers: ["arbeitet", "ihr arbeitet"] },
+    { type: "fill", tag: "Beruf", sentence: "Ich bin ___ .", options: ["Ärztin", "eine Ärztin", "die Ärztin"], answer: 0, explain: "No article with a job: Ich bin Ärztin." },
+    { type: "fill", tag: "-in", sentence: "Herr Klein ist Koch. Frau Klein ist auch ___ .", options: ["Köchin", "Kochin", "Kocherin"], answer: 0 },
+    { type: "type", tag: "-in", q: "Female form: der Lehrer → die …", answers: ["Lehrerin", "die Lehrerin"] },
+    { type: "fill", tag: "nicht", sentence: "Emre wohnt ___ in Leipzig.", options: ["nicht", "nein", "kein"], answer: 0 },
+    { type: "order", tag: "nicht", en: "I'm not married.", words: ["Ich", "bin", "nicht", "verheiratet."] },
+    { type: "order", tag: "nicht", en: "We don't work on Mondays.", words: ["Wir", "arbeiten", "am", "Montag", "nicht."] },
+    { type: "mcq", tag: "Zahlen", q: "« siebenundvierzig » = ?", options: ["47", "74", "17"], answer: 0 },
+    { type: "mcq", tag: "Zahlen", q: "« dreißig » = ?", options: ["30", "13", "33"], answer: 0 },
+    { type: "type", tag: "Zahlen", q: "Write 21 in words.", answers: ["einundzwanzig"] },
+    { type: "type", tag: "Zahlen", q: "Write 16 in words.", answers: ["sechzehn"] },
+    { type: "listen", tag: "Zahlen", q: "Which number?", say: "achtundsechzig", options: ["68", "86", "18"], answer: 0 },
+    { type: "listen", tag: "Zahlen", q: "Which number?", say: "vierzehn", options: ["14", "40", "44"], answer: 0 },
+    { type: "reply", tag: "Was passt?", prompt: "Was sind Sie von Beruf?", options: ["Ich bin Verkäuferin.", "Ich bin 25.", "Ich wohne in Köln."], answer: 0 },
+    { type: "reply", tag: "Was passt?", prompt: "Sind Sie verheiratet?", options: ["Nein, ich bin geschieden.", "Nein, ich bin Lehrer.", "Ja, ich bin müde."], answer: 0 },
+    { type: "reply", tag: "Was passt?", prompt: "Wie alt bist du?", options: ["Ich bin neunzehn.", "Ich bin aus Polen.", "Sehr gut, danke."], answer: 0 },
+    { type: "mcq", tag: "Wortschatz", q: "Was passt nicht? · Which one is not a job?", options: ["das Krankenhaus", "der Kellner", "die Friseurin", "der Koch"], answer: 0, explain: "das Krankenhaus is a workplace." },
+    { type: "mcq", tag: "Wortschatz", q: "Someone whose husband or wife has died is …", options: ["verwitwet", "geschieden", "ledig"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What is the person's job?", say: "Ich heiße Paula, ich bin einundvierzig und ich arbeite als Friseurin in Dresden.", options: ["hairdresser", "nurse", "teacher"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "🎉 Auf der Party · Smalltalk", brief: "At a party, someone asks about your job. Use du.", memo: ["Ich bin…", "Ich arbeite bei / im…", "Und du?", "Ich bin … Jahre alt."], partner: "m5", you: "f2",
+      turns: [
+        { them: "Hallo! Ich bin Jonas. Was machst du beruflich?", themEn: "Hi! I'm Jonas. What do you do?", hint: "You're a cook at a hotel. Ask him back.", you: "Ich bin Köchin. Ich arbeite im Hotel. Und du?", youEn: "I'm a cook. I work in a hotel. And you?" },
+        { them: "Ich bin Grafiker. Wohnst du hier in Leipzig?", themEn: "I'm a graphic designer. Do you live here in Leipzig?", hint: "Yes, in the Südvorstadt.", you: "Ja, ich wohne in der Südvorstadt.", youEn: "Yes, I live in the Südvorstadt." },
+        { them: "Cool! Hast du WhatsApp? Deine Nummer?", themEn: "Cool! Have you got WhatsApp? Your number?", hint: "0176 – 35 – 92 – 18.", you: "Null eins sieben sechs, fünfunddreißig, zweiundneunzig, achtzehn.", youEn: "0176 – 35 – 92 – 18." }
+      ] },
+    { title: "🏢 Im Büro · Ihre Daten", brief: "At the town hall, an official asks for your personal details. Be formal.", memo: ["Ich bin … Jahre alt.", "Ich bin ledig / verheiratet…", "Ich bin … von Beruf.", "Ich spreche…"], partner: "m6", you: "m3",
+      turns: [
+        { them: "Wie alt sind Sie?", themEn: "How old are you?", hint: "You're 42.", you: "Ich bin zweiundvierzig Jahre alt.", youEn: "I'm 42 years old." },
+        { them: "Sind Sie verheiratet?", themEn: "Are you married?", hint: "Yes, married, with two children? Just say: yes, married.", you: "Ja, ich bin verheiratet.", youEn: "Yes, I'm married." },
+        { them: "Und was sind Sie von Beruf?", themEn: "And what's your job?", hint: "You're a bus driver (Busfahrer).", you: "Ich bin Busfahrer.", youEn: "I'm a bus driver." },
+        { them: "Welche Sprachen sprechen Sie?", themEn: "Which languages do you speak?", hint: "Arabic, French and a bit of German.", you: "Ich spreche Arabisch, Französisch und ein bisschen Deutsch.", youEn: "I speak Arabic, French and a little German." }
+      ] },
+    { title: "👥 Im Kurs · ihr und wir", brief: "The teacher asks you and your friend (who works with you) about your work. Answer for both of you with wir.", memo: ["Wir sind…", "Wir arbeiten…", "Wir wohnen (nicht)…"], partner: "f3", you: "m1",
+      turns: [
+        { them: "Was macht ihr beruflich?", themEn: "What do you two do?", hint: "You're both students.", you: "Wir sind beide Studenten.", youEn: "We're both students." },
+        { them: "Was studiert ihr?", themEn: "What are you studying?", hint: "You study medicine.", you: "Wir studieren Medizin.", youEn: "We study medicine." },
+        { them: "Wohnt ihr zusammen?", themEn: "Do you live together?", hint: "No, you don't live together.", you: "Nein, wir wohnen nicht zusammen.", youEn: "No, we don't live together." }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Berufe-Steckbriefe", intro: "Make three profile cards (Steckbriefe) of people you know or famous people from Germany, Austria or Switzerland, then present one of them.",
+      steps: [["Vorbereitung", ["Choose three people: a family member, a colleague, a famous German-speaking person (an athlete, a musician, a scientist…).", "Collect: name, age, home town, job, languages, marital status (if public)."]], ["Durchführung", ["Fill in a card for each person with the headings Name · Alter · Wohnort · Beruf · Sprachen.", "Write 4–5 sentences in the er / sie form."]], ["Präsentation", ["Read one profile aloud without the name: the others guess who it is.", "Ask questions: [[Ist er Musiker?]] — [[Nein, er ist nicht Musiker.]]"]]],
+      phrases: ["Er / Sie ist … Jahre alt.", "Er / Sie ist … von Beruf.", "Er / Sie wohnt in …", "Er / Sie spricht …"] }
+  ],
+  pruefung: {
+    skill: "Lesen, Teil 1 · Schreiben, Teil 1", title: "Goethe A1: personal details in forms",
+    about: "The Goethe A1 <b>Schreiben</b> paper starts with a <b>form</b> (Formular): you read a short text about a person and fill in 5 gaps (name, age, number of children, job, address, payment…). In <b>Lesen</b>, you often read short texts and emails with personal details. You need numbers, jobs and marital status words.",
+    tips: ["Read the whole text first, then look for each detail.", "Write the information exactly: numbers with digits, names with the right spelling.", "Know the form words: [[Vorname]], [[Familienname]], [[Alter]], [[Geburtsdatum]], [[Familienstand]], [[Beruf]], [[Wohnort]], [[Straße / Hausnummer]], [[PLZ]] (postcode).", "Familienstand words: ledig, verheiratet, geschieden, verwitwet."],
+    docs: [{ type: "card", style: "receipt", caption: "📄 Read the text, then answer", title: "Sprachschule am Markt · Anmeldung", rows: [["Text", "Paul Meier, 36, ist Koch in einem Restaurant in Leipzig."], ["", "Er ist verheiratet und hat zwei Kinder."], ["", "Er wohnt in der Gohliser Straße 8, 04155 Leipzig."], ["", "Er möchte einen Englischkurs am Abend machen."]], foot: "Fill in the form for Paul" }],
+    items: [
+      { type: "mcq", q: "Familienstand?", options: ["verheiratet", "ledig", "geschieden"], answer: 0 },
+      { type: "mcq", q: "Alter?", options: ["36", "63", "26"], answer: 0 },
+      { type: "mcq", q: "Beruf?", options: ["Koch", "Kellner", "Lehrer"], answer: 0 },
+      { type: "mcq", q: "Postleitzahl (PLZ)?", options: ["04155", "8", "04107"], answer: 0 },
+      { type: "mcq", q: "Kurs?", options: ["Englisch, abends", "Deutsch, morgens", "Kochen, abends"], answer: 0 }
+    ]
+  },
+  spiel: {
+    title: "Zahlen-Bingo · numbers in a hurry",
+    intro: "Listen to each number and pick it from the card. Remember: 21–99 are said backwards!",
+    items: [
+      { type: "listen", q: "Which number?", say: "zweiundvierzig", options: ["42", "24", "12"], answer: 0 },
+      { type: "listen", q: "Which number?", say: "neunundneunzig", options: ["99", "19", "90"], answer: 0 },
+      { type: "listen", q: "Which number?", say: "siebzehn", options: ["17", "70", "71"], answer: 0 },
+      { type: "listen", q: "Which number?", say: "dreiundsechzig", options: ["63", "36", "13"], answer: 0 },
+      { type: "listen", q: "Which number?", say: "fünfzig", options: ["50", "15", "55"], answer: 0 },
+      { type: "listen", q: "Which number?", say: "einundachtzig", options: ["81", "18", "88"], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "bars", title: "💼 Popular jobs for apprentices in Germany (Ausbildung, rough ranking)", items: [
+      { fr: "Kaufmann / Kauffrau im Einzelhandel", en: "retail sales", v: 100, pic: "🛍️" }, { fr: "Kfz-Mechatroniker", en: "car mechatronics", v: 85, pic: "🔧" },
+      { fr: "Medizinische Fachangestellte", en: "medical assistant", v: 75, pic: "🩺" }, { fr: "Fachinformatiker", en: "IT specialist", v: 70, pic: "💻" }, { fr: "Verkäufer / Verkäuferin", en: "shop assistant", v: 65, pic: "🏷️" }
+    ], unit: "", note: "Bars show a rough order of popularity, not exact figures. Many German jobs are learned in an <b>Ausbildung</b>: 2–3½ years, half at school, half in a company." }
+  ],
+  culture: [
+    { icon: "🎓", kind: "Landeskunde", t: "Die duale Ausbildung", d: "In Germany, Austria and Switzerland, about half of young people learn a job in a <b>dual apprenticeship</b>: a few days a week at a vocational school (Berufsschule), the rest in a company, with a salary. Hairdressers, cooks, mechanics, nurses and office workers all train this way." },
+    { icon: "📞", kind: "Landeskunde", t: "Phone numbers", d: "German mobile numbers start with <b>015…, 016… or 017…</b>; landlines start with an area code, e.g. <b>030</b> Berlin, <b>089</b> Munich, <b>0341</b> Leipzig. The country code is +49 (Germany), +43 (Austria), +41 (Switzerland)." },
+    { icon: "👩‍⚕️", kind: "Sprache", t: "Lehrer*innen, Lehrer:innen", d: "To include all genders, many Germans write <b>Lehrer*innen</b>, <b>Lehrer:innen</b> or <b>Lehrende</b>. You'll see this in emails, job ads and at university. In speech some people make a tiny pause: Lehrer–innen." },
+    { icon: "🙊", kind: "Klischee?", t: "« Germans ask about your job straight away. »", d: "Partly true: <i>Was machst du beruflich?</i> is a normal small-talk question. But questions about <b>salary</b> (Gehalt) are not polite, and age and marital status are private, except at the office!" },
+    { icon: "✉️", kind: "Übrigens", t: "The @ sign", d: "In email addresses, Germans say <b>at</b> (like English) or <b>Klammeraffe</b> (‘bracket monkey’), and the dot is <b>Punkt</b>: a.okafor@mail.de = a Punkt okafor at mail Punkt de." }
+  ],
+  tips: [
+    { icon: "🎵", t: "e · st · t · en · t · en", d: "Sing the endings: ich wohn<b>e</b>, du wohn<b>st</b>, er wohn<b>t</b>, wir wohn<b>en</b>, ihr wohn<b>t</b>, sie wohn<b>en</b>." },
+    { icon: "🔄", t: "Write numbers backwards", d: "When you hear [[siebenundachtzig]], write the 7 first, then the 8 in front of it: <b>87</b>." },
+    { icon: "🚫", t: "No article for jobs", d: "[[Ich bin Lehrer.]] not ~~Ich bin ein Lehrer~~." }
+  ],
+  mistakes: [
+    ["Ich bin eine Ärztin.", "Ich bin Ärztin.", "no article with jobs"],
+    ["Ihr arbeitt.", "Ihr arbeitet.", "-t stem → extra e"],
+    ["Ihr sind verheiratet.", "Ihr seid verheiratet.", "sein: ihr seid"],
+    ["Ich nicht arbeite.", "Ich arbeite nicht.", "nicht after the verb"],
+    ["Ich habe 30 Jahre.", "Ich bin 30 Jahre alt.", "age with sein"],
+    ["zweizig", "zwanzig", "20 = zwanzig"],
+    ["dreizig", "dreißig", "30 with ß"],
+    ["zwanzigeins", "einundzwanzig", "unit first"]
+  ]
+});
+</script><script>// Lektion 3 · Meine Familie (Menschen A1, Modul 1, book pp. 19–22: Familie, Sprachen)
+// Topic: talking about your family · languages you speak
+// Grammar: yes/no questions · ja, nein, doch · possessive articles mein / dein · verbs with a vowel change (sprechen, sehen, lesen)
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l03", rubrique: 1, num: 3,
+  title: "My family",
+  titleFr: "Meine Familie",
+  pages: "Book pp. 19–22 · Familie, Sprachen",
+  opener: { fr: "Das ist meine Oma. Sie spricht vier Sprachen!", en: "That's my grandma. She speaks four languages!" },
+  hero: { scene: "appartement", people: { "Emre": "m3", "Yuki": "f2", "Selin": "k2" } },
+  situations: [
+    ["👨‍👩‍👧‍👦", "Meine Familie", "family members: [[Das ist meine Mutter.]] · [[Das ist mein Bruder.]]"],
+    ["🖼️", "Fotos zeigen", "show photos: [[Wer ist das?]] · [[Ist das dein Vater?]] — [[Nein, das ist mein Onkel.]]"],
+    ["🌐", "Sprachen", "languages: [[Sprichst du Englisch?]] · [[Ja, sehr gut.]] · [[Nur ein bisschen.]]"],
+    ["🙃", "Doch!", "contradict a negative question: [[Sprichst du kein Spanisch?]] — [[Doch!]]"],
+    ["🎬", "Familie im Film", "understand short scenes about family life"]
+  ],
+  goals: [
+    "Name your family members: [[die Mutter]], [[der Vater]], [[die Eltern]], [[der Bruder]], [[die Schwester]], [[die Großeltern]]…",
+    "Say whose it is with [[mein]] / [[meine]] and [[dein]] / [[deine]]: [[mein Vater]], [[meine Mutter]], [[meine Eltern]]",
+    "Ask yes/no questions with the verb first: [[Wohnst du in Berlin?]] · [[Sprechen Sie Englisch?]]",
+    "Answer with [[ja]], [[nein]] and [[doch]] (yes to a negative question)",
+    "Use verbs with a vowel change: [[sprechen]] → [[du sprichst]], [[sehen]] → [[er sieht]], [[lesen]] → [[sie liest]]",
+    "Talk about the languages you speak and how well: [[sehr gut]], [[gut]], [[ein bisschen]], [[nicht so gut]]"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "family · photos · languages and how well you speak them"],
+    ["🧩", "Grammatik", "yes/no questions · ja, nein, doch · mein / dein · sprechen, sehen, lesen"],
+    ["🗂️", "Wortschatz", "family members · languages · how well"],
+    ["🔊", "Aussprache", "intonation: W-questions ↘, yes/no questions ↗"],
+    ["⭐", "The phrase to learn first", "[[Das ist meine Familie: mein Vater, meine Mutter und mein Bruder.]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "Family photos", titleFr: "Bei Emre · Familienfotos",
+      note: "Yuki visits Emre and looks at family photos. Listen to [[mein]] / [[meine]] and to yes/no questions: the voice goes <b>up</b> ↗.",
+      scene: "appartement", people: { "Yuki": "f2", "Emre": "m3" },
+      lines: [
+        ["Yuki", "Oh, schöne Fotos! Ist das deine Familie?", "Oh, nice photos! Is that your family?"],
+        ["Emre", "Ja. Das sind meine Eltern, in Izmir. Mein Vater ist Taxifahrer und meine Mutter ist Lehrerin.", "Yes. Those are my parents, in Izmir. My father is a taxi driver and my mother is a teacher."],
+        ["Yuki", "Und wer ist das? Ist das dein Bruder?", "And who's that? Is that your brother?"],
+        ["Emre", "Nein, das ist mein Cousin Kerem. Mein Bruder ist hier, mit seiner Tochter.", "No, that's my cousin Kerem. My brother is here, with his daughter."],
+        ["Yuki", "Oh, wie süß! Wie heißt sie?", "Oh, how sweet! What's her name?"],
+        ["Emre", "Selin. Sie ist sechs. Sie ist meine Nichte.", "Selin. She's six. She's my niece."],
+        ["Yuki", "Hast du auch Geschwister in Deutschland?", "Do you also have brothers or sisters in Germany?"],
+        ["Emre", "Ja, meine Schwester wohnt in Köln.", "Yes, my sister lives in Cologne."]
+      ],
+      glossary: [["die Eltern", "the parents"], ["die Geschwister", "brothers and sisters"], ["mein / meine", "my"], ["dein / deine", "your (du)"]]
+    },
+    {
+      id: "d2", n: 2, title: "Which languages?", titleFr: "Im Kurs · Sprichst du Englisch?",
+      note: "Tomás and Yuki talk about languages. Listen to the vowel change: [[sprechen]] → [[du sprichst]], [[er spricht]].",
+      scene: "classe", people: { "Tomás": "m1", "Yuki": "f2" },
+      lines: [
+        ["Tomás", "Yuki, sprichst du Englisch?", "Yuki, do you speak English?"],
+        ["Yuki", "Ja, ich spreche Englisch ganz gut. Und Japanisch natürlich.", "Yes, I speak English quite well. And Japanese, of course."],
+        ["Tomás", "Sprichst du auch Spanisch?", "Do you speak Spanish too?"],
+        ["Yuki", "Nein, leider nicht. Und du? Du sprichst Spanisch und Katalanisch, oder?", "No, unfortunately not. And you? You speak Spanish and Catalan, right?"],
+        ["Tomás", "Genau. Und meine Mutter spricht auch Französisch. Sie liest jeden Tag französische Zeitungen.", "Exactly. And my mother speaks French too. She reads French newspapers every day."],
+        ["Yuki", "Toll! Und dein Vater?", "Great! And your father?"],
+        ["Tomás", "Mein Vater spricht nur Spanisch. Aber er sieht gern deutsche Krimis!", "My father only speaks Spanish. But he likes watching German crime series!"]
+      ],
+      glossary: [["Sprichst du …?", "Do you speak …?"], ["ganz gut", "quite well"], ["natürlich", "of course"], ["Er sieht gern …", "He likes watching …"]]
+    },
+    {
+      id: "d3", n: 3, title: "Ja, nein, doch!", titleFr: "Am Telefon · Doch!",
+      note: "Amaka phones her brother Chidi in Lagos. Listen to [[doch]]: it's a ‘yes’ that contradicts a negative question.",
+      scene: "appartement", people: { "Amaka": "f4", "Chidi": "m7" }, phone: ["Amaka", "Chidi"],
+      lines: [
+        ["Chidi", "Hallo, Schwesterchen! Lernst du schon Deutsch?", "Hi, little sister! Are you learning German already?"],
+        ["Amaka", "Ja, natürlich! Jeden Tag.", "Yes, of course! Every day."],
+        ["Chidi", "Hast du keine Freunde in Leipzig?", "Haven't you got any friends in Leipzig?"],
+        ["Amaka", "Doch! Ich habe schon viele Freunde: Tomás, Yuki, Jonas …", "Yes, I have! I already have lots of friends: Tomás, Yuki, Jonas …"],
+        ["Chidi", "Und Mama? Ist sie nicht traurig?", "And Mum? Isn't she sad?"],
+        ["Amaka", "Doch, ein bisschen. Aber wir telefonieren jeden Sonntag.", "Yes, a little. But we phone every Sunday."],
+        ["Chidi", "Sprichst du Deutsch mit deinen Freunden?", "Do you speak German with your friends?"],
+        ["Amaka", "Nein, noch nicht immer. Manchmal auch Englisch.", "No, not always yet. Sometimes English too."]
+      ],
+      glossary: [["Doch!", "Yes! (contradicting a negative question)"], ["traurig", "sad"], ["jeden Sonntag", "every Sunday"], ["manchmal", "sometimes"]]
+    },
+    {
+      id: "d4", n: 4, title: "A big family", titleFr: "Im Park · Eine große Familie",
+      note: "Malte shows Amaka his family tree on his phone. Follow the relationships on the tree in the grammar tab.",
+      scene: "jardin", people: { "Malte": "m2", "Amaka": "f4" },
+      lines: [
+        ["Malte", "Schau mal, das ist meine Familie. Wir sind sehr viele!", "Look, this is my family. There are lots of us!"],
+        ["Amaka", "Wer ist das? Deine Großeltern?", "Who's that? Your grandparents?"],
+        ["Malte", "Ja, das sind meine Oma Erika und mein Opa Karl. Sie wohnen in Rostock.", "Yes, that's my grandma Erika and my grandpa Karl. They live in Rostock."],
+        ["Amaka", "Und die Frau hier?", "And the woman here?"],
+        ["Malte", "Das ist meine Tante Petra, die Schwester von meiner Mutter. Sie hat drei Kinder.", "That's my aunt Petra, my mother's sister. She has three children."],
+        ["Amaka", "Hast du Geschwister?", "Do you have brothers or sisters?"],
+        ["Malte", "Nein, ich habe keine Geschwister. Ich bin Einzelkind. Aber ich habe sieben Cousins und Cousinen!", "No, I don't have any brothers or sisters. I'm an only child. But I have seven cousins!"]
+      ],
+      glossary: [["die Großeltern", "the grandparents"], ["die Oma · der Opa", "grandma · grandpa"], ["die Tante", "the aunt"], ["das Einzelkind", "the only child"]]
+    },
+    {
+      id: "d5", n: 5, title: "Little Selin", titleFr: "Bei Emre · Selin fragt",
+      note: "Emre's niece Selin asks Yuki lots of questions. Children use [[du]] with everyone.",
+      scene: "appartement", people: { "Selin": "k2", "Yuki": "f2" },
+      lines: [
+        ["Selin", "Bist du Emres Freundin?", "Are you Emre's girlfriend?"],
+        ["Yuki", "Nein! Ich bin eine Freundin aus dem Deutschkurs.", "No! I'm a friend from the German course."],
+        ["Selin", "Hast du Kinder?", "Do you have children?"],
+        ["Yuki", "Nein, ich habe keine Kinder. Aber ich habe zwei Brüder in Japan.", "No, I don't have children. But I have two brothers in Japan."],
+        ["Selin", "Sprechen deine Brüder Deutsch?", "Do your brothers speak German?"],
+        ["Yuki", "Nein, nur Japanisch und Englisch.", "No, only Japanese and English."],
+        ["Selin", "Ich spreche Türkisch und Deutsch. Und ich lese schon!", "I speak Turkish and German. And I can already read!"]
+      ],
+      glossary: [["die Freundin", "the (girl)friend"], ["die Kinder", "the children"], ["die Brüder", "the brothers"], ["nur", "only"]]
+    }
+  ],
+
+  vocab: [
+    { t: "die Familie", pl: "die Familien", g: "f", en: "the family", pic: "👨‍👩‍👧‍👦", cat: "Familie" },
+    { t: "die Eltern", g: "pl", en: "the parents", pic: "👫", cat: "Familie" },
+    { t: "die Mutter", pl: "die Mütter", g: "f", en: "the mother", pic: "👩", cat: "Familie", note: "[[die Mama]] (informal)" },
+    { t: "der Vater", pl: "die Väter", g: "m", en: "the father", pic: "👨", cat: "Familie", note: "[[der Papa]] (informal)" },
+    { t: "das Kind", pl: "die Kinder", g: "n", en: "the child", pic: "🧒", cat: "Familie" },
+    { t: "die Tochter", pl: "die Töchter", g: "f", en: "the daughter", pic: "👧", cat: "Familie" },
+    { t: "der Sohn", pl: "die Söhne", g: "m", en: "the son", pic: "👦", cat: "Familie" },
+    { t: "die Geschwister", g: "pl", en: "brothers and sisters, siblings", pic: "👧👦", cat: "Familie" },
+    { t: "der Bruder", pl: "die Brüder", g: "m", en: "the brother", pic: "🧑", cat: "Familie" },
+    { t: "die Schwester", pl: "die Schwestern", g: "f", en: "the sister", pic: "👱‍♀️", cat: "Familie" },
+    { t: "die Großeltern", g: "pl", en: "the grandparents", pic: "👵👴", cat: "Familie" },
+    { t: "die Großmutter", pl: "die Großmütter", g: "f", en: "the grandmother", pic: "👵", cat: "Familie", note: "[[die Oma]]" },
+    { t: "der Großvater", pl: "die Großväter", g: "m", en: "the grandfather", pic: "👴", cat: "Familie", note: "[[der Opa]]" },
+    { t: "das Enkelkind", pl: "die Enkelkinder", g: "n", en: "the grandchild", pic: "🧒", cat: "Familie" },
+    { t: "die Tante", pl: "die Tanten", g: "f", en: "the aunt", pic: "👩‍🦰", cat: "Familie" },
+    { t: "der Onkel", pl: "die Onkel", g: "m", en: "the uncle", pic: "🧔", cat: "Familie" },
+    { t: "der Cousin", pl: "die Cousins", g: "m", en: "the (male) cousin", pic: "🧑‍🦱", cat: "Familie" },
+    { t: "die Cousine", pl: "die Cousinen", g: "f", en: "the (female) cousin", pic: "👩‍🦱", cat: "Familie" },
+    { t: "die Nichte", pl: "die Nichten", g: "f", en: "the niece", pic: "👧", cat: "Familie" },
+    { t: "der Neffe", pl: "die Neffen", g: "m", en: "the nephew", pic: "👦", cat: "Familie" },
+    { t: "der Mann", pl: "die Männer", g: "m", en: "the man; the husband", pic: "🤵", cat: "Familie" },
+    { t: "die Frau", pl: "die Frauen", g: "f", en: "the woman; the wife", pic: "👰", cat: "Familie" },
+    { t: "der Freund", pl: "die Freunde", g: "m", en: "the friend; the boyfriend", pic: "🧑‍🤝‍🧑", cat: "Familie" },
+    { t: "die Freundin", pl: "die Freundinnen", g: "f", en: "the friend; the girlfriend", pic: "👭", cat: "Familie" },
+    { t: "das Foto", pl: "die Fotos", g: "n", en: "the photo", pic: "🖼️", cat: "Familie" },
+    { t: "Deutsch", en: "German (language)", pic: "🇩🇪", cat: "Sprachen" },
+    { t: "Englisch", en: "English", pic: "🇬🇧", cat: "Sprachen" },
+    { t: "Französisch", en: "French", pic: "🇫🇷", cat: "Sprachen" },
+    { t: "Spanisch", en: "Spanish", pic: "🇪🇸", cat: "Sprachen" },
+    { t: "Türkisch", en: "Turkish", pic: "🇹🇷", cat: "Sprachen" },
+    { t: "Arabisch", en: "Arabic", pic: "🌙", cat: "Sprachen" },
+    { t: "Japanisch", en: "Japanese", pic: "🇯🇵", cat: "Sprachen" },
+    { t: "Italienisch", en: "Italian", pic: "🇮🇹", cat: "Sprachen" },
+    { t: "Russisch", en: "Russian", pic: "🪆", cat: "Sprachen" },
+    { t: "sprechen", en: "to speak", pic: "🗣️", cat: "Verben", note: "e → i: [[du sprichst]], [[er spricht]]" },
+    { t: "sehen", en: "to see; to watch", pic: "👀", cat: "Verben", note: "e → ie: [[du siehst]], [[er sieht]]" },
+    { t: "lesen", en: "to read", pic: "📖", cat: "Verben", note: "e → ie: [[du liest]], [[er liest]]" },
+    { t: "haben", en: "to have", pic: "🤲", cat: "Verben", note: "[[du hast]], [[er hat]]" },
+    { t: "telefonieren", en: "to phone", pic: "📞", cat: "Verben" },
+    { t: "ja", en: "yes", pic: "✅", cat: "Antworten" },
+    { t: "nein", en: "no", pic: "❌", cat: "Antworten" },
+    { t: "doch", en: "yes (after a negative question)", pic: "🔄", cat: "Antworten" },
+    { t: "ein bisschen", en: "a little", pic: "🤏", cat: "Antworten" },
+    { t: "natürlich", en: "of course", pic: "👍", cat: "Antworten" },
+    { t: "nur", en: "only", pic: "☝️", cat: "Antworten" }
+  ],
+
+  grammar: [
+    {
+      id: "g-familie",
+      title: "The family tree · [[der Vater]], [[die Mutter]], [[die Eltern]]",
+      body: [
+        "Many family words come in pairs: [[der Vater]] / [[die Mutter]] → [[die Eltern]] · [[der Bruder]] / [[die Schwester]] → [[die Geschwister]] · [[der Opa]] / [[die Oma]] → [[die Großeltern]].",
+        "Plurals often take an umlaut: [[die Mütter]], [[die Väter]], [[die Brüder]], [[die Töchter]], [[die Söhne]].",
+        "[[Freund]] / [[Freundin]] can mean friend or boyfriend/girlfriend. To be clear: [[ein Freund von mir]] = a friend of mine."
+      ],
+      info: [
+        { type: "tree", title: "🌳 Malte's family · tap a person", rows: [
+          [[{ n: "Erika", k: "f6", rel: "die Oma", g: "f", say: "Das ist meine Oma Erika." }, { n: "Karl", k: "m4", rel: "der Opa", g: "m", say: "Das ist mein Opa Karl." }]],
+          [[{ n: "Petra", k: "f5", rel: "die Tante", g: "f", say: "Das ist meine Tante Petra." }, { n: "Uwe", k: "m6", rel: "der Onkel", g: "m", say: "Das ist mein Onkel Uwe." }], [{ n: "Sabine", k: "f3", rel: "die Mutter", g: "f", say: "Das ist meine Mutter." }, { n: "Jörg", k: "m5", rel: "der Vater", g: "m", say: "Das ist mein Vater." }]],
+          [[{ n: "Lea", k: "k2", rel: "die Cousine", g: "f", say: "Das ist meine Cousine Lea." }], [{ n: "Ben", k: "k1", rel: "der Cousin", g: "m", say: "Das ist mein Cousin Ben." }], [{ n: "Malte", k: "m2", rel: "ich", me: true, say: "Das bin ich, Malte. Ich bin Einzelkind." }]]
+        ], note: "Malte has no brothers or sisters: he's an [[n:Einzelkind]]." },
+        { type: "gender", title: "👪 Family words by gender", cols: [
+          { g: "m", badge: "der", head: "männlich", items: [["der Vater", "father"], ["der Sohn", "son"], ["der Bruder", "brother"], ["der Opa", "grandpa"], ["der Onkel", "uncle"]] },
+          { g: "f", badge: "die", head: "weiblich", items: [["die Mutter", "mother"], ["die Tochter", "daughter"], ["die Schwester", "sister"], ["die Oma", "grandma"], ["die Tante", "aunt"]] },
+          { g: "n", badge: "das", head: "neutral", items: [["das Kind", "child"], ["das Enkelkind", "grandchild"], ["das Baby", "baby"], ["das Einzelkind", "only child"]] },
+          { g: "pl", badge: "die", head: "Plural", items: [["die Eltern", "parents"], ["die Geschwister", "siblings"], ["die Großeltern", "grandparents"], ["die Kinder", "children"]] }
+        ] }
+      ],
+      widget: {
+        type: "sort", label: "Who is it? Sort by gender",
+        cols: [{ k: "m", label: "der", color: "#2f6db5" }, { k: "f", label: "die", color: "#d0263d" }, { k: "n", label: "das", color: "#1f8a4c" }, { k: "pl", label: "die (Pl.)", color: "#b8651b" }],
+        items: [{ t: "Bruder", k: "m" }, { t: "Tochter", k: "f" }, { t: "Kind", k: "n" }, { t: "Eltern", k: "pl" }, { t: "Onkel", k: "m" }, { t: "Nichte", k: "f" }, { t: "Geschwister", k: "pl" }, { t: "Enkelkind", k: "n" }, { t: "Großvater", k: "m" }]
+      }
+    },
+    {
+      id: "g-poss",
+      title: "Possessive articles: [[mein]] / [[meine]], [[dein]] / [[deine]]",
+      body: [
+        "‘My’ and ‘your’ follow the gender of the <b>noun</b> (not the owner): <b>der / das</b> word → [[mein]], [[dein]] · <b>die</b> word and plural → [[meine]], [[deine]].",
+        "[[mein Vater]] (der) · [[mein Kind]] (das) · [[meine Mutter]] (die) · [[meine Eltern]] (plural).",
+        "[[dein]] is for du: [[Ist das dein Bruder?]] For Sie, use [[Ihr]] / [[Ihre]] with a capital I: [[Ist das Ihre Tochter?]]"
+      ],
+      info: [
+        { type: "compare", title: "🎯 mein or meine?", cols: [
+          { head: "der → mein", color: "#2f6db5", lines: [["mein Vater", "my father"], ["mein Bruder", "my brother"], ["dein Opa", "your grandpa"]] },
+          { head: "das → mein", color: "#1f8a4c", lines: [["mein Kind", "my child"], ["mein Foto", "my photo"], ["dein Handy", "your mobile"]] },
+          { head: "die → meine", color: "#d0263d", lines: [["meine Mutter", "my mother"], ["meine Schwester", "my sister"], ["deine Oma", "your grandma"]] },
+          { head: "Plural → meine", color: "#b8651b", lines: [["meine Eltern", "my parents"], ["meine Kinder", "my children"], ["deine Geschwister", "your siblings"]] }
+        ], note: "Same pattern as [[ein]] / [[eine]] (Lektion 5): der/das → no ending, die/plural → <b>-e</b>." }
+      ],
+      widget: {
+        type: "artikel", label: "mein, dein, Ihr · pick a word and a possessive", kinds: ["mein", "dein", "Ihr"], cases: ["nom"], frames: { nom: "Das ist {x}." },
+        nouns: [{ t: "Vater", g: "m", pl: "Väter", pic: "👨", en: "father" }, { t: "Mutter", g: "f", pl: "Mütter", pic: "👩", en: "mother" }, { t: "Kind", g: "n", pl: "Kinder", pic: "🧒", en: "child" }, { t: "Bruder", g: "m", pl: "Brüder", pic: "🧑", en: "brother" }, { t: "Schwester", g: "f", pl: "Schwestern", pic: "👱‍♀️", en: "sister" }, { t: "Foto", g: "n", pl: "Fotos", pic: "🖼️", en: "photo" }]
+      }
+    },
+    {
+      id: "g-janein",
+      title: "Yes/no questions (verb first) and the answers [[ja]], [[nein]], [[doch]]",
+      body: [
+        "In a yes/no question, the <b>verb comes first</b> (position 1): [[Wohnst du in Berlin?]] · [[Sprechen Sie Englisch?]] · [[Ist das dein Bruder?]] The voice goes <b>up</b> at the end ↗.",
+        "Answer with [[Ja, …]] or [[Nein, …]].",
+        "If the question is <b>negative</b> (with nicht or kein) and your answer is ‘yes’, say [[Doch!]]: [[Hast du keine Geschwister?]] — [[Doch, ich habe einen Bruder.]] · [[Wohnst du nicht in Leipzig?]] — [[Doch!]]"
+      ],
+      info: [
+        { type: "sk", title: "🧱 W-question vs yes/no question", cols: ["p1", "v", "mf"], head: { p1: "Position 1", v: "Verb", mf: "the rest" }, rows: [
+          { parts: [["Wo", "p1"], ["wohnst", "v"], ["du?", "mf"]], en: "W-question: verb in position 2 ↘" },
+          { parts: [["—", "p1"], ["Wohnst", "v"], ["du in Berlin?", "mf"]], en: "yes/no question: verb in position 1 ↗" },
+          { parts: [["—", "p1"], ["Sprechen", "v"], ["Sie Englisch?", "mf"]], en: "Do you speak English? ↗" },
+          { parts: [["—", "p1"], ["Ist", "v"], ["das dein Bruder?", "mf"]], en: "Is that your brother? ↗" }
+        ], note: "No ‘do’ in German questions: ~~Do you speak~~ → [[Sprichst du…?]]" },
+        { type: "flow", title: "🔄 ja · nein · doch", lanes: ["Frage", "Antwort"], av: ["f4", "m7"], steps: [
+          { s: 0, fr: "Hast du Geschwister?", en: "Do you have siblings?" }, { s: 1, fr: "Ja, ich habe eine Schwester.", en: "Yes, I have a sister.", alt: ["Nein, ich habe keine Geschwister."] },
+          { s: 0, fr: "Hast du keine Geschwister?", en: "Haven't you got siblings?" }, { s: 1, fr: "Doch, ich habe eine Schwester!", en: "Yes I have, I have a sister!", alt: ["Nein, ich bin Einzelkind."] }
+        ] }
+      ],
+      widget: {
+        type: "sort", label: "ja, nein or doch? Choose the right first word",
+        cols: [{ k: "ja", label: "Ja, …", color: "#1f8a4c" }, { k: "nein", label: "Nein, …", color: "#d0263d" }, { k: "doch", label: "Doch, …", color: "#7b4fb5" }],
+        items: [
+          { t: "Sprichst du Englisch? — …, sehr gut.", k: "ja", say: "Sprichst du Englisch? Ja, sehr gut." },
+          { t: "Sprichst du nicht Englisch? — …, ein bisschen!", k: "doch", say: "Sprichst du nicht Englisch? Doch, ein bisschen!" },
+          { t: "Bist du verheiratet? — …, ich bin ledig.", k: "nein", say: "Bist du verheiratet? Nein, ich bin ledig." },
+          { t: "Hast du keine Kinder? — …, zwei!", k: "doch", say: "Hast du keine Kinder? Doch, zwei!" },
+          { t: "Hast du keine Kinder? — …, ich habe keine Kinder.", k: "nein", say: "Hast du keine Kinder? Nein, ich habe keine Kinder." },
+          { t: "Wohnt ihr in Köln? — …, in Köln-Ehrenfeld.", k: "ja", say: "Wohnt ihr in Köln? Ja, in Köln-Ehrenfeld." }
+        ]
+      }
+    },
+    {
+      id: "g-vokal",
+      title: "Verbs with a vowel change: [[sprechen]] → [[du sprichst]], [[lesen]] → [[er liest]] · and [[haben]]",
+      body: [
+        "Some verbs change their stem vowel <b>only with du and er / sie / es</b>. The endings stay regular.",
+        "<b>e → i</b>: [[sprechen]] → [[du sprichst]], [[er spricht]] · also [[essen]] (du isst), [[helfen]], [[geben]].",
+        "<b>e → ie</b>: [[sehen]] → [[du siehst]], [[er sieht]] · [[lesen]] → [[du liest]], [[er liest]] (stem ends in s, so du adds only -t).",
+        "[[haben]] (to have) is slightly irregular: [[ich habe]], [[du hast]], [[er hat]], [[wir haben]], [[ihr habt]], [[sie haben]]."
+      ],
+      info: { type: "conj", title: "🔀 The vowel changes only with du and er/sie/es · quiz me", verbs: [
+        { inf: "sprechen", en: "to speak", forms: ["ich sprech|e", "du spr|ichst", "er spr|icht", "wir sprech|en", "ihr sprech|t", "sie sprech|en"] },
+        { inf: "lesen", en: "to read", forms: ["ich les|e", "du l|iest", "er l|iest", "wir les|en", "ihr les|t", "sie les|en"] },
+        { inf: "haben", en: "to have", forms: ["ich hab|e", "du ha|st", "er ha|t", "wir hab|en", "ihr hab|t", "sie hab|en"] }
+      ], note: "Highlighted = the part that changes. In the dictionary these verbs are often marked: <i>sprechen (spricht)</i>." },
+      widget: {
+        type: "combo", label: "Who speaks, reads, watches? · pick a person and a verb",
+        rows: [{ k: "ich", label: "ich" }, { k: "du", label: "du" }, { k: "er", label: "Tomás' Vater (er)" }, { k: "wir", label: "wir" }],
+        cols: [{ k: "spr", label: "🗣️ sprechen · Spanisch" }, { k: "les", label: "📖 lesen · die Zeitung" }, { k: "seh", label: "📺 sehen · Krimis" }],
+        out: {
+          "ich|spr": ["Ich spreche Spanisch.", "I speak Spanish."], "ich|les": ["Ich lese die Zeitung.", "I read the newspaper."], "ich|seh": ["Ich sehe gern Krimis.", "I like watching crime series."],
+          "du|spr": ["Du sprichst Spanisch.", "You speak Spanish.", "e → i"], "du|les": ["Du liest die Zeitung.", "You read the newspaper.", "e → ie; du lies<b>t</b> (no extra s)"], "du|seh": ["Du siehst gern Krimis.", "You like watching crime series.", "e → ie"],
+          "er|spr": ["Er spricht Spanisch.", "He speaks Spanish.", "e → i"], "er|les": ["Er liest die Zeitung.", "He reads the newspaper."], "er|seh": ["Er sieht gern Krimis.", "He likes watching crime series."],
+          "wir|spr": ["Wir sprechen Spanisch.", "We speak Spanish.", "no change with wir"], "wir|les": ["Wir lesen die Zeitung.", "We read the newspaper."], "wir|seh": ["Wir sehen gern Krimis.", "We like watching crime series."]
+        }
+      }
+    },
+    {
+      id: "g-sprachen",
+      title: "Languages and how well you speak them",
+      body: [
+        "Languages have no article and are written with a capital letter: [[Ich spreche Deutsch, Englisch und Arabisch.]] Most end in [[-isch]].",
+        "How well: [[sehr gut]] · [[gut]] · [[ganz gut]] · [[ein bisschen]] · [[nicht so gut]] · [[nur ein paar Wörter]]. Your first language: [[Meine Muttersprache ist Igbo.]]"
+      ],
+      info: { type: "scale", title: "🌐 Wie gut sprichst du Deutsch?", colors: ["#fbe3ee", "#1f8a4c"], items: [
+        { v: 5, fr: "nur ein paar Wörter", en: "only a few words", pic: "🌱" }, { v: 28, fr: "ein bisschen", en: "a little", pic: "🤏" }, { v: 52, fr: "ganz gut", en: "quite well", pic: "🙂" }, { v: 76, fr: "gut", en: "well", pic: "😃" }, { v: 96, fr: "sehr gut", en: "very well", pic: "🏆" }
+      ], ends: ["A1 🙂", "C2 🤩"] },
+      widget: {
+        type: "combo", label: "Talk about languages · pick a person and a level",
+        rows: [{ k: "ich", label: "Ich · Deutsch" }, { k: "yuki", label: "Yuki · Englisch" }, { k: "selin", label: "Selin · Türkisch" }],
+        cols: [{ k: "bis", label: "🤏 a little" }, { k: "gut", label: "🙂 quite well" }, { k: "sehr", label: "🏆 very well" }],
+        out: {
+          "ich|bis": ["Ich spreche ein bisschen Deutsch.", "I speak a little German."], "ich|gut": ["Ich spreche ganz gut Deutsch.", "I speak German quite well."], "ich|sehr": ["Ich spreche sehr gut Deutsch.", "I speak German very well."],
+          "yuki|bis": ["Yuki spricht ein bisschen Englisch.", "Yuki speaks a little English."], "yuki|gut": ["Yuki spricht ganz gut Englisch.", "Yuki speaks English quite well."], "yuki|sehr": ["Yuki spricht sehr gut Englisch.", "Yuki speaks English very well."],
+          "selin|bis": ["Selin spricht ein bisschen Türkisch.", "Selin speaks a little Turkish."], "selin|gut": ["Selin spricht ganz gut Türkisch.", "Selin speaks Turkish quite well."], "selin|sehr": ["Selin spricht sehr gut Türkisch. Das ist ihre Muttersprache.", "Selin speaks Turkish very well. It's her mother tongue."]
+        }
+      }
+    }
+  ],
+
+  expressions: [
+    { fn: "Über die Familie sprechen", fnEn: "family", icon: "👨‍👩‍👧", items: [
+      ["Das ist meine Mutter. · Das sind meine Eltern.", "This is my mother. · These are my parents.", "std", true],
+      ["Hast du Geschwister?", "Do you have brothers or sisters?", "du", true],
+      ["Ich habe einen Bruder und eine Schwester.", "I have a brother and a sister.", "std", true],
+      ["Ich habe keine Geschwister. Ich bin Einzelkind.", "I don't have siblings. I'm an only child.", "std"],
+      ["Haben Sie Kinder?", "Do you have children?", "sie"],
+      ["Wer ist das? · Ist das dein Vater?", "Who's that? · Is that your father?", "std", true]
+    ] },
+    { fn: "Über Sprachen sprechen", fnEn: "languages", icon: "🌐", items: [
+      ["Welche Sprachen sprechen Sie?", "Which languages do you speak?", "sie", true],
+      ["Sprichst du Englisch?", "Do you speak English?", "du", true],
+      ["Ich spreche sehr gut / ein bisschen Deutsch.", "I speak very good / a little German.", "std", true],
+      ["Meine Muttersprache ist …", "My mother tongue is …", "std"],
+      ["Ich lerne Deutsch.", "I'm learning German.", "std"]
+    ] },
+    { fn: "Antworten", fnEn: "answering", icon: "🔄", items: [
+      ["Ja, genau. · Ja, natürlich.", "Yes, exactly. · Yes, of course.", "std"],
+      ["Nein, leider nicht.", "No, unfortunately not.", "std", true],
+      ["Doch!", "Yes! (after a negative question)", "std", true]
+    ] }
+  ],
+  flow: { type: "flow", title: "🗺️ Conversation map · showing a photo", lanes: ["Yuki", "Emre"], av: ["f2", "m3"], steps: [
+    { s: 0, fr: "Ist das deine Familie?", en: "Is that your family?" },
+    { s: 1, fr: "Ja, das sind meine Eltern.", en: "Yes, those are my parents." },
+    { s: 0, fr: "Und wer ist das? Dein Bruder?", en: "And who's that? Your brother?" },
+    { s: 1, fr: "Nein, das ist mein Cousin.", en: "No, that's my cousin.", alt: ["Ja, das ist mein Bruder."] },
+    { s: 0, fr: "Hast du keine Geschwister?", en: "Haven't you got any siblings?" },
+    { s: 1, fr: "Doch, eine Schwester. Sie wohnt in Köln.", en: "Yes I have, a sister. She lives in Cologne." }
+  ] },
+
+  sounds: {
+    intro: "Melody matters: in a <b>W-question</b> the voice goes <b>down</b> at the end ↘ ([[Wo wohnst du?]]). In a <b>yes/no question</b> it goes <b>up</b> ↗ ([[Wohnst du in Köln?]]). Also: the German <b>r</b> and the ending <b>-er</b>.",
+    letters: [
+      { l: "↘", name: "W-Frage", tip: "Falling melody: [[Wer ist das?]] · [[Woher kommst du?]] · [[Was sprichst du?]]", ex: ["Wer ist das?", "Woher kommst du?", "Wie heißt deine Schwester?"] },
+      { l: "↗", name: "Ja/Nein-Frage", tip: "Rising melody: [[Ist das dein Bruder?]] · [[Hast du Kinder?]] · [[Sprichst du Englisch?]]", ex: ["Ist das dein Bruder?", "Hast du Kinder?", "Sprichst du Englisch?"] },
+      { l: "-er", name: "[ɐ] · Vater", tip: "At the end of a word, -er sounds like a short ‘uh’, no rolled r: [[Vater]], [[Mutter]], [[Bruder]], [[Schwester]], [[Kinder]].", ex: ["Vater", "Mutter", "Bruder", "Schwester"] }
+    ],
+    pairs: [
+      { a: ["Wo wohnst du?", "W-question ↘"], b: ["Wohnst du hier?", "yes/no question ↗"], note: "↘ / ↗" },
+      { a: ["Er spricht Englisch.", "statement"], b: ["Spricht er Englisch?", "question"], note: "verb 2 / verb 1" },
+      { a: ["der Bruder", "the brother"], b: ["die Brüder", "the brothers"], note: "u / ü" },
+      { a: ["die Mutter", "the mother"], b: ["die Mütter", "the mothers"], note: "u / ü" },
+      { a: ["der Sohn", "the son"], b: ["die Söhne", "the sons"], note: "o / ö" },
+      { a: ["mein", "my (der, das)"], b: ["meine", "my (die, plural)"], note: "mein / meine" }
+    ]
+  },
+  classify: {
+    label: "👂 Frage oder Aussage?", q: "Listen: is it a yes/no question ↗ or a statement ↘?",
+    options: ["Frage ↗", "Aussage ↘"],
+    items: [
+      { say: "Hast du Geschwister?", a: 0 }, { say: "Du hast Geschwister.", a: 1 }, { say: "Spricht sie Englisch?", a: 0 }, { say: "Sie spricht Englisch.", a: 1 },
+      { say: "Ist das deine Mutter?", a: 0 }, { say: "Das ist meine Mutter.", a: 1 }, { say: "Wohnen sie in Köln?", a: 0 }, { say: "Sie wohnen in Köln.", a: 1 }
+    ]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Emres Vater ist Taxifahrer.", ok: true },
+    { type: "mcq", tag: "Dialog 1", q: "Kerem ist Emres …", options: ["Cousin", "Bruder", "Onkel"], answer: 0 },
+    { type: "tf", tag: "Dialog 1", s: "Emres Schwester wohnt in Köln.", ok: true },
+    { type: "tf", tag: "Dialog 2", s: "Yuki spricht Spanisch.", ok: false, explain: "« Nein, leider nicht. »" },
+    { type: "mcq", tag: "Dialog 2", q: "Tomás' Mutter spricht auch …", options: ["Französisch", "Japanisch", "Türkisch"], answer: 0 },
+    { type: "tf", tag: "Dialog 3", s: "Amaka hat keine Freunde in Leipzig.", ok: false, explain: "« Doch! Ich habe schon viele Freunde. »" },
+    { type: "tf", tag: "Dialog 4", s: "Malte hat keine Geschwister.", ok: true },
+    { type: "fill", tag: "mein / meine", sentence: "Das ist ___ Mutter.", options: ["meine", "mein", "meinen"], answer: 0 },
+    { type: "fill", tag: "mein / meine", sentence: "Das ist ___ Bruder Chidi.", options: ["mein", "meine", "meiner"], answer: 0 },
+    { type: "fill", tag: "mein / meine", sentence: "Das sind ___ Eltern.", options: ["meine", "mein", "meinen"], answer: 0 },
+    { type: "fill", tag: "dein / deine", sentence: "Ist das ___ Kind?", options: ["dein", "deine", "deinen"], answer: 0, explain: "das Kind → dein Kind" },
+    { type: "fill", tag: "Ihr / Ihre", sentence: "Frau Lorenz, ist das ___ Tochter?", options: ["Ihre", "deine", "Ihr"], answer: 0 },
+    { type: "fill", tag: "Vokalwechsel", sentence: "Mein Vater ___ nur Spanisch.", options: ["spricht", "sprecht", "sprichst"], answer: 0 },
+    { type: "fill", tag: "Vokalwechsel", sentence: "___ du gern Krimis?", options: ["Siehst", "Sehst", "Sieht"], answer: 0 },
+    { type: "fill", tag: "Vokalwechsel", sentence: "Selin ___ schon!", options: ["liest", "lest", "lesst"], answer: 0 },
+    { type: "fill", tag: "haben", sentence: "___ du Geschwister?", options: ["Hast", "Habst", "Hat"], answer: 0 },
+    { type: "type", tag: "Vokalwechsel", q: "du-form: sprechen → du …", answers: ["sprichst", "du sprichst"] },
+    { type: "type", tag: "haben", q: "er-form: haben → er …", answers: ["hat", "er hat"] },
+    { type: "reply", tag: "ja · nein · doch", prompt: "Hast du keine Kinder?", options: ["Doch, eine Tochter.", "Ja, eine Tochter.", "Nein, eine Tochter."], answer: 0 },
+    { type: "reply", tag: "ja · nein · doch", prompt: "Sprechen Sie Englisch?", options: ["Ja, ein bisschen.", "Doch, ein bisschen.", "Nein, sehr gut."], answer: 0 },
+    { type: "reply", tag: "ja · nein · doch", prompt: "Wohnst du nicht in Leipzig?", options: ["Doch, in Leipzig-Gohlis.", "Ja, in Leipzig-Gohlis.", "Nein, in Leipzig-Gohlis."], answer: 0 },
+    { type: "order", tag: "Ja/Nein-Frage", en: "Do you speak Spanish?", words: ["Sprichst", "du", "Spanisch?"] },
+    { type: "order", tag: "Ja/Nein-Frage", en: "Is that your sister?", words: ["Ist", "das", "deine", "Schwester?"] },
+    { type: "mcq", tag: "Familie", q: "Die Mutter von meiner Mutter ist meine …", options: ["Großmutter", "Tante", "Schwester"], answer: 0 },
+    { type: "mcq", tag: "Familie", q: "Der Bruder von meinem Vater ist mein …", options: ["Onkel", "Neffe", "Cousin"], answer: 0 },
+    { type: "mcq", tag: "Familie", q: "Die Tochter von meinem Bruder ist meine …", options: ["Nichte", "Cousine", "Tante"], answer: 0 },
+    { type: "mcq", tag: "Plural", q: "Plural: der Bruder → die …", options: ["Brüder", "Bruders", "Brudern"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "How many siblings does the person have?", say: "Ich habe zwei Schwestern und einen Bruder.", options: ["three", "two", "one"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "Is it a question?", say: "Spricht deine Oma Deutsch?", options: ["yes, a yes/no question", "no, a statement"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "🖼️ Fotos zeigen", brief: "Show a friend a photo of your family. Answer her questions.", memo: ["Das ist mein…", "Das ist meine…", "Er / Sie wohnt in…", "Er / Sie spricht…"], partner: "f2", you: "m3",
+      turns: [
+        { them: "Ist das deine Familie?", themEn: "Is that your family?", hint: "Yes: your parents and your sister.", you: "Ja, das sind meine Eltern und meine Schwester.", youEn: "Yes, those are my parents and my sister." },
+        { them: "Wie heißt deine Schwester?", themEn: "What's your sister's name?", hint: "Her name is Ayşe; she's 25.", you: "Sie heißt Ayşe. Sie ist fünfundzwanzig.", youEn: "Her name is Ayşe. She's 25." },
+        { them: "Spricht sie Deutsch?", themEn: "Does she speak German?", hint: "Yes, very well; she lives in Cologne.", you: "Ja, sehr gut. Sie wohnt in Köln.", youEn: "Yes, very well. She lives in Cologne." },
+        { them: "Hast du keine Brüder?", themEn: "Haven't you got any brothers?", hint: "Yes you have: one brother.", you: "Doch, ich habe einen Bruder.", youEn: "Yes I have, one brother." }
+      ] },
+    { title: "🌐 Im Sprachcafé · Sprachen", brief: "At a language café, a stranger asks about your languages. Use Sie.", memo: ["Meine Muttersprache ist…", "Ich spreche … sehr gut / ein bisschen.", "Ich lerne…"], partner: "m6", you: "f4",
+      turns: [
+        { them: "Welche Sprachen sprechen Sie?", themEn: "Which languages do you speak?", hint: "English, Igbo and a bit of German.", you: "Ich spreche Englisch, Igbo und ein bisschen Deutsch.", youEn: "I speak English, Igbo and a little German." },
+        { them: "Was ist Ihre Muttersprache?", themEn: "What's your mother tongue?", hint: "Igbo.", you: "Meine Muttersprache ist Igbo.", youEn: "My mother tongue is Igbo." },
+        { them: "Sprechen Sie auch Französisch?", themEn: "Do you speak French too?", hint: "No, unfortunately not.", you: "Nein, leider nicht.", youEn: "No, unfortunately not." }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Mein Familienbaum", intro: "Draw your family tree (real or invented) and present it in German.",
+      steps: [["Vorbereitung", ["Draw three generations: grandparents, parents, aunts/uncles, you, siblings, cousins.", "Under each person write the name, the relationship and the town."]], ["Durchführung", ["Write 6–8 sentences: [[Das ist mein…]] / [[Das ist meine…]] + one detail (job, town, languages).", "Use at least one er/sie form of sprechen, lesen or sehen."]], ["Präsentation", ["Present your tree. The others ask yes/no questions: [[Hast du Geschwister?]] [[Spricht deine Oma Englisch?]]"]]],
+      phrases: ["Das ist mein Vater …", "Das ist meine Oma …", "Er wohnt in …", "Sie spricht …", "Ich habe keine…"] }
+  ],
+  pruefung: {
+    skill: "Sprechen, Teil 2", title: "Goethe A1, speaking part 2: asking and answering questions",
+    about: "In <b>Sprechen Teil 2</b>, everyone draws cards with a <b>topic</b> (e.g. Familie) and a <b>word</b> (e.g. Geschwister). You ask a partner a question with your word, and you answer your partner's question. Short questions are perfect: [[Hast du Geschwister?]]",
+    tips: ["Make a question with the word on your card: <b>Familie · Kinder</b> → [[Hast du Kinder?]]", "W-question or yes/no question: both are fine.", "Answer with one or two full sentences: [[Ja, ich habe zwei Kinder.]]", "Use du with your partner (or Sie if the examiner says so)."],
+    items: [
+      { type: "mcq", q: "Card: Familie · « Bruder ». Which question is good?", options: ["Hast du einen Bruder?", "Bruder?", "Du Bruder hast?"], answer: 0 },
+      { type: "mcq", q: "Card: Sprachen · « Englisch ». Which question is good?", options: ["Sprichst du Englisch?", "Sprechst du Englisch?", "Du sprichst Englisch?"], answer: 0 },
+      { type: "mcq", q: "Partner: « Wo wohnen deine Eltern? » Good answer:", options: ["Meine Eltern wohnen in Hamburg.", "Meine Eltern sind Hamburg.", "Ja, in Hamburg."], answer: 0 },
+      { type: "mcq", q: "Partner: « Hast du keine Kinder? » You have a son. You say:", options: ["Doch, ich habe einen Sohn.", "Ja, ich habe einen Sohn.", "Nein, ich habe einen Sohn."], answer: 0 },
+      { type: "listen", q: "What is the question about?", say: "Wie alt ist deine Mutter?", options: ["the mother's age", "the mother's job", "the mother's town"], answer: 0 }
+    ]
+  },
+  spiel: {
+    title: "Familienrätsel · family riddles",
+    intro: "Who am I talking about?",
+    items: [
+      { type: "mcq", q: "Der Sohn von meiner Tante ist mein …", options: ["Cousin", "Neffe", "Onkel"], answer: 0 },
+      { type: "mcq", q: "Die Eltern von meinen Eltern sind meine …", options: ["Großeltern", "Geschwister", "Enkelkinder"], answer: 0 },
+      { type: "mcq", q: "Der Sohn von meiner Schwester ist mein …", options: ["Neffe", "Cousin", "Bruder"], answer: 0 },
+      { type: "mcq", q: "Ich bin die Tochter von deinem Opa, aber nicht deine Mutter. Ich bin deine …", options: ["Tante", "Schwester", "Nichte"], answer: 0 },
+      { type: "mcq", q: "Ich habe keine Geschwister. Ich bin …", options: ["Einzelkind", "Enkelkind", "ledig"], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "bars", title: "🏠 How people live in Germany (households, rough shares)", items: [
+      { fr: "allein", en: "alone (single households)", v: 41, pic: "🧍" }, { fr: "zu zweit", en: "two people", v: 33, pic: "👫" }, { fr: "zu dritt", en: "three people", v: 12, pic: "👨‍👩‍👦" }, { fr: "zu viert oder mehr", en: "four or more", v: 14, pic: "👨‍👩‍👧‍👦" }
+    ], unit: " %", source: "Approximate figures; Germany's statistics office (Destatis) publishes the current numbers.", note: "Around four in ten households in Germany are single-person households, more in big cities." }
+  ],
+  culture: [
+    { icon: "👶", kind: "Landeskunde", t: "Small families", d: "Families in Germany are fairly small: on average fewer than two children per woman. Many families have one or two children, and many grandparents live in another town." },
+    { icon: "🍼", kind: "Landeskunde", t: "Elternzeit", d: "In Germany, mothers and fathers can take <b>Elternzeit</b> (parental leave) and get <b>Elterngeld</b> (parental allowance). More and more fathers take a few months off." },
+    { icon: "🌐", kind: "D-A-CH", t: "Mehrsprachig", d: "Switzerland has four official languages: German, French, Italian and Romansh. In Germany and Austria, many families speak another language at home too: Turkish, Russian, Polish, Arabic…" },
+    { icon: "👵", kind: "Sprache", t: "Oma, Opa, Mama, Papa", d: "In everyday German people say <b>Oma</b> and <b>Opa</b> (not Großmutter / Großvater), and children say <b>Mama</b> and <b>Papa</b>. The formal words appear in forms and documents." },
+    { icon: "🙃", kind: "Klischee?", t: "« German has no word for ‘siblings’. »", d: "It does: <b>die Geschwister</b>. It's very common: [[Hast du Geschwister?]] is a typical first question." }
+  ],
+  tips: [
+    { icon: "🎯", t: "mein = ein", d: "Possessives take the same endings as ein: [[ein Bruder]] → [[mein Bruder]], [[eine Schwester]] → [[meine Schwester]]." },
+    { icon: "🔄", t: "doch = ‘yes, actually!’", d: "Only after a negative question or statement: [[Du kommst nicht?]] — [[Doch!]]" },
+    { icon: "🗣️", t: "Vowel change only with du and er", d: "[[ich spreche]], [[du sprichst]], [[er spricht]], but [[wir sprechen]]." }
+  ],
+  mistakes: [
+    ["Das ist mein Mutter.", "Das ist meine Mutter.", "die Mutter → meine"],
+    ["Das ist meine Bruder.", "Das ist mein Bruder.", "der Bruder → mein"],
+    ["Du sprechst Englisch?", "Sprichst du Englisch?", "e → i; verb first"],
+    ["Er lest die Zeitung.", "Er liest die Zeitung.", "e → ie"],
+    ["Hast du keine Kinder? — Ja, zwei.", "Doch, zwei.", "doch after a negative question"],
+    ["Ich spreche deutsch.", "Ich spreche Deutsch.", "languages: capital letter"],
+    ["Du habst Geschwister?", "Hast du Geschwister?", "haben: du hast"],
+    ["Meine Eltern ist in Izmir.", "Meine Eltern sind in Izmir.", "plural → sind"]
+  ]
+});
+</script><script>// Wiederholung: one page to search and revise the whole course (vocabulary, grammar, expressions, common mistakes).
+// Reads window.LESSONS (all Lektionen) and the learner's saved word boxes from localStorage. Printable; vocabulary exports to CSV (Anki-friendly).
+(function () {
+  const L = (window.LESSONS || []).slice().sort((a, b) => a.num - b.num);
+  const KEY = "german-menschen-a1-v1";
+  let S = {}; try { S = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { S = {}; }
+  const W = S.words || {};
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const tz = h => String(h).replace(/\[\[(?:(m|f|n|pl):)?([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, g, say, show) => `<b class="say ${g ? "g-" + g : ""}" lang="de" data-say="${esc(say)}">${show || say}</b>`).replace(/~~([^~]+)~~/g, "<s>$1</s>");
+  const strip = h => String(h).replace(/<[^>]+>/g, "").replace(/\[\[(?:(?:m|f|pl):)?([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, a, b) => b || a);
+  const bare = s => String(s).toLocaleLowerCase("de").replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ae/g, "a").replace(/oe/g, "o").replace(/ue/g, "u").replace(/[’']/g, "'");
+  const G = { m: "der", f: "die", n: "das", pl: "Pl." };
+  const UC = window.UCOL || [];
+  const boxOf = t => Math.min(5, +W[t] || 0);
+  const home = window.COURSE_HOME ? `<a href="index.html">← Cours</a> · ` : "";
+
+  // ---- speech ----
+  let voice = null, rate = 0.9;
+  const pickVoice = () => { const vs = speechSynthesis.getVoices(); voice = vs.find(v => /^de(-|_)DE/i.test(v.lang)) || vs.find(v => /^de/i.test(v.lang)) || null; };
+  if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+  const speak = t => { if (!("speechSynthesis" in window)) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = "de-DE"; if (voice) u.voice = voice; u.rate = rate; speechSynthesis.speak(u); };
+  document.addEventListener("click", e => { const el = e.target.closest("[data-say]"); if (el) speak(el.dataset.say); });
+
+  // ---- data ----
+  const unitName = l => `Lektion ${l.num} · ${l.titleFr}`;
+  const VOC = []; L.forEach(l => l.vocab.forEach(v => VOC.push({ l, v })));
+  const GRAM = []; L.forEach(l => l.grammar.forEach(g => GRAM.push({ l, g })));
+  const EXP = []; L.forEach(l => (l.expressions || []).forEach(x => EXP.push({ l, x })));
+  const MIS = []; L.forEach(l => (l.mistakes || []).forEach(m => MIS.push({ l, m })));
+
+  document.title = "Wiederholung · Menschen A1";
+  document.body.innerHTML = `<header class="top"><div class="top-inner"><div class="brand"><small>${home}Menschen A1 · the whole course</small><b>Wiederholung · Revision</b></div>
+    <div class="row noprint" style="gap:6px"><button class="chip" id="rv-rate">🔊 Speed: normal</button><button class="chip" id="rv-print">🖨️ Print</button><button class="chip" id="rv-csv">⬇️ Vocabulary CSV</button></div></div>
+    <nav class="tabs noprint" id="rv-tabs"><a href="#vocab" data-t="vocab">🗂️ Vocabulaire</a><a href="#grammar" data-t="grammar">🧩 Grammaire</a><a href="#expr" data-t="expr">🗨️ Pour communiquer</a><a href="#mistakes" data-t="mistakes">⚠️ Erreurs fréquentes</a></nav></header>
+    <main id="rv-main"><div class="card noprint rv-bar">
+      <input id="rv-q" type="search" placeholder="Search in German or English… (umlauts optional)" autocomplete="off" spellcheck="false">
+      <select id="rv-u"><option value="">All Lektionen</option>${L.map(l => `<option value="${l.id}">${esc(unitName(l))}</option>`).join("")}</select>
+      <label class="rv-weak" id="rv-weak-l"><input type="checkbox" id="rv-weak"> Only words to review</label>
+      <span class="muted" id="rv-count"></span></div><div id="rv-out"></div></main>
+    <footer>Everything from the ${L.length} Lektionen in one place. Tap any German word to hear it. Word boxes (●) come from your flashcard reviews in each Lektion.</footer>`;
+
+  const $ = s => document.querySelector(s);
+  const RATES = [[0.9, "normal"], [0.7, "slow"], [1.05, "fast"]]; let ri = 0;
+  $("#rv-rate").onclick = () => { ri = (ri + 1) % RATES.length; rate = RATES[ri][0]; $("#rv-rate").textContent = "🔊 Speed: " + RATES[ri][1]; };
+  $("#rv-print").onclick = () => window.print();
+  $("#rv-csv").onclick = () => {
+    const rows = [["german", "english", "gender", "plural", "lektion", "category", "note"]].concat(filtVoc().map(({ l, v }) => [v.t, v.en, v.g || "", v.pl || "", unitName(l), v.cat, strip(v.note || "")]));
+    const csv = rows.map(r => r.map(c => `"${String(c).replace(/"/g, '""')}"`).join(",")).join("\n");
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["﻿" + csv], { type: "text/csv;charset=utf-8" })); a.download = "edito-a2-vocabulaire.csv"; document.body.appendChild(a); a.click(); a.remove();
+  };
+
+  let tab = (location.hash || "#vocab").slice(1);
+  const match = (q, ...fields) => !q || fields.some(f => bare(strip(f || "")).includes(q));
+  const unitOk = l => !$("#rv-u").value || $("#rv-u").value === l.id;
+  const badge = l => `<a class="ubadge rv-u" href="${l.id}.html" style="background:${UC[l.num] || "#2f9c8a"}">U${l.num}</a>`;
+  function filtVoc() { const q = bare($("#rv-q").value.trim()), weak = $("#rv-weak").checked; return VOC.filter(({ l, v }) => unitOk(l) && match(q, v.t, v.en, v.cat, v.note) && (!weak || boxOf(v.t) < 3)); }
+
+  const views = {
+    vocab() {
+      const list = filtVoc(); $("#rv-count").textContent = `${list.length} words`;
+      if (!list.length) return `<div class="card">No word matches.</div>`;
+      const byU = {}; list.forEach(x => (byU[x.l.id] = byU[x.l.id] || []).push(x));
+      return Object.keys(byU).map(id => { const l = byU[id][0].l; const cats = {}; byU[id].forEach(({ v }) => (cats[v.cat] = cats[v.cat] || []).push(v));
+        return `<section class="card rv-sec"><h2>${badge(l)} ${esc(unitName(l))} <span class="muted" style="font-size:14px;font-weight:400">· ${esc(l.title)}</span></h2>${Object.entries(cats).map(([c, vs]) => `<h3>${esc(c)}</h3><table class="g rv-voc">${vs.map(v => `<tr class="${v.g ? "vc-" + v.g : ""}"><td class="rv-pic">${v.pic || ""}</td><td><b class="say ${v.g ? "g-" + v.g : ""}" lang="de" data-say="${esc(v.t)}">${esc(v.t)}</b>${v.g ? ` <span class="tag g-tag-${v.g}">${G[v.g]}</span>` : ""}${v.pl ? ` <span class="vpl">Pl. ${esc(v.pl)}</span>` : ""}${v.note ? `<div class="muted" style="font-size:13px">${tz(v.note)}</div>` : ""}</td><td>${esc(v.en)}</td><td class="rv-box" title="flashcard box">${"●".repeat(boxOf(v.t))}${"○".repeat(5 - boxOf(v.t))}</td></tr>`).join("")}</table>`).join("")}</section>`; }).join("");
+    },
+    grammar() {
+      const q = bare($("#rv-q").value.trim());
+      const list = GRAM.filter(({ l, g }) => unitOk(l) && match(q, g.title, ...(g.body || [])));
+      $("#rv-count").textContent = `${list.length} grammar points`;
+      if (!list.length) return `<div class="card">No grammar point matches.</div>`;
+      return `<div class="rv-grid">${list.map(({ l, g }) => `<div class="card rv-g"><div>${badge(l)} <a class="muted" style="font-size:12px" href="${l.id}.html#grammar">open in the Lektion ↗</a></div><h3>${tz(g.title)}</h3>${(g.body || []).map(b => `<p>${tz(b)}</p>`).join("")}</div>`).join("")}</div>`;
+    },
+    expr() {
+      const q = bare($("#rv-q").value.trim());
+      const list = EXP.map(({ l, x }) => ({ l, x, items: x.items.filter(it => match(q, it[0], it[1], x.fn, x.fnEn)) })).filter(e => unitOk(e.l) && e.items.length);
+      $("#rv-count").textContent = `${list.reduce((a, e) => a + e.items.length, 0)} expressions`;
+      if (!list.length) return `<div class="card">No expression matches.</div>`;
+      return `<div class="rv-grid">${list.map(({ l, x, items }) => `<div class="card rv-g"><div>${badge(l)}</div><h3>${x.icon || ""} ${esc(x.fn)} <span class="muted" style="font-size:13px;font-weight:400">· ${esc(x.fnEn || "")}</span></h3><ul class="rv-ex">${items.map(([f, e, reg, star]) => `<li>${star ? "⭐ " : ""}<b class="say" lang="de" data-say="${esc(f)}">${esc(f)}</b> <span class="muted">${esc(e)}</span>${reg && reg !== "std" ? ` <span class="tag">${esc(reg)}</span>` : ""}</li>`).join("")}</ul></div>`).join("")}</div>`;
+    },
+    mistakes() {
+      const q = bare($("#rv-q").value.trim());
+      const list = MIS.filter(({ l, m }) => unitOk(l) && match(q, ...m));
+      $("#rv-count").textContent = `${list.length} common mistakes`;
+      if (!list.length) return `<div class="card">No mistake matches.</div>`;
+      return `<div class="card"><table class="g rv-mis"><tr><th></th><th>✗ Not this</th><th>✓ But this</th><th>Why</th></tr>${list.map(({ l, m: [w, r, why] }) => `<tr><td>${badge(l)}</td><td><s>${esc(w)}</s></td><td><b class="say" lang="de" data-say="${esc(r)}">${esc(r)}</b></td><td class="muted">${tz(esc(why))}</td></tr>`).join("")}</table></div>`;
+    }
+  };
+  function render() {
+    if (!views[tab]) tab = "vocab";
+    document.querySelectorAll("#rv-tabs a").forEach(a => a.classList.toggle("active", a.dataset.t === tab));
+    $("#rv-weak-l").style.display = tab === "vocab" ? "" : "none";
+    $("#rv-out").innerHTML = views[tab]();
+  }
+  document.querySelectorAll("#rv-tabs a").forEach(a => a.onclick = e => { e.preventDefault(); tab = a.dataset.t; history.replaceState(null, "", "#" + tab); render(); });
+  let timer; $("#rv-q").oninput = () => { clearTimeout(timer); timer = setTimeout(render, 120); };
+  $("#rv-u").onchange = render; $("#rv-weak").onchange = render;
+  render();
+})();
+</script></body></html>
