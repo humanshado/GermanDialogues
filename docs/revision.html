@@ -6849,6 +6849,1170 @@ LESSONS.push({
     ["Die Suppe gefällt mir. (eating)", "Die Suppe schmeckt mir.", "food → schmecken"]
   ]
 });
+</script><script>// Lektion 16 · Ich brauche einen Termin. (Menschen A1, Modul 6, book pp. 91–94: Termine, im Hotel)
+// Topic: problems in a hotel · offering and asking for help · apologising and reacting · making and moving appointments
+// Grammar: temporal prepositions vor, nach, in (+ Dativ) and für (+ Akkusativ)
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l16", rubrique: 6, num: 16,
+  title: "I need an appointment.",
+  titleFr: "Ich brauche einen Termin.",
+  pages: "Book pp. 91–94 · Termine, im Hotel",
+  opener: { fr: "Wir haben hier ein Problem: Die Heizung funktioniert nicht. — Oh, das tut mir leid! In zehn Minuten kommt ein Techniker.", en: "We have a problem here: the heating isn't working. — Oh, I'm sorry! A technician will come in ten minutes." },
+  hero: { scene: "hotel", staff: "Rezeptionistin", people: { "Rezeptionistin": "f7", "Herr Schulz": "m4", "Frau Schulz": "f6" } },
+  situations: [
+    ["🏨", "Im Hotel", "[[das Einzelzimmer]], [[die Rezeption]], [[der Schlüssel]], [[die Heizung]], [[das WLAN]], [[das Frühstück]]"],
+    ["🔧", "Ein Problem", "[[Die Dusche funktioniert nicht.]] · [[Das Zimmer ist zu laut.]] · [[Wir haben hier ein Problem.]]"],
+    ["🤝", "Hilfe", "offering and asking: [[Kann ich Ihnen helfen?]] · [[Könnten Sie mir bitte helfen?]] · [[Soll ich …?]]"],
+    ["🙇", "Entschuldigung", "apologising and reacting: [[Entschuldigung!]] · [[Das tut mir leid.]] · [[Kein Problem!]] · [[Schon gut.]]"],
+    ["📅", "Termine", "[[einen Termin vereinbaren]] · [[den Termin verschieben]] · [[in einer Woche]] · [[vor dem Kurs]] · [[nach der Arbeit]] · [[für zwei Nächte]]"]
+  ],
+  goals: [
+    "Book a hotel room and talk to reception: [[Ich möchte ein Doppelzimmer für drei Nächte.]]",
+    "Explain a problem politely: [[Die Heizung funktioniert nicht.]] · [[Im Zimmer ist es zu kalt.]]",
+    "Offer help and ask for help: [[Kann ich Ihnen helfen?]] · [[Könnten Sie mir bitte …?]]",
+    "Apologise and react to apologies: [[Entschuldigung, das war mein Fehler.]] — [[Kein Problem! / Schon gut.]]",
+    "Make, confirm and move appointments by phone and e-mail: [[Können wir den Termin verschieben?]]",
+    "Use [[vor]], [[nach]], [[in]] + Dativ and [[für]] + Akkusativ for time: [[vor einer Woche]], [[nach dem Essen]], [[in zwei Tagen]], [[für eine Nacht]]"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "at the hotel · problems and complaints · offering help · apologising · appointments"],
+    ["🧩", "Grammatik", "vor, nach, in + Dativ · für + Akkusativ · seit"],
+    ["🗂️", "Wortschatz", "hotel · rooms and equipment · appointments"],
+    ["🔊", "Aussprache", "polite intonation: Könnten Sie …? · ei (Heizung) vs eu (heute)"],
+    ["⭐", "The phrase to learn first", "[[Entschuldigung, können wir den Termin verschieben? — Kein Problem. Passt es Ihnen in einer Woche?]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "Checking in", titleFr: "An der Rezeption · Wir haben reserviert",
+      note: "Herr and Frau Schulz arrive at the Hotel Parkblick (Lektion 13). Listen to [[für]] + Akkusativ: [[für drei Nächte]], and to hotel words.",
+      scene: "hotel", staff: "Rezeptionistin", people: { "Rezeptionistin": "f7", "Herr Schulz": "m4", "Frau Schulz": "f6" },
+      lines: [
+        ["Rezeptionistin", "Guten Abend! Herzlich willkommen im Hotel Parkblick. Was kann ich für Sie tun?", "Good evening! Welcome to the Hotel Parkblick. What can I do for you?"],
+        ["Herr Schulz", "Guten Abend. Wir haben ein Doppelzimmer reserviert, auf den Namen Schulz. Für drei Nächte.", "Good evening. We've booked a double room, in the name of Schulz. For three nights."],
+        ["Rezeptionistin", "Ja, hier habe ich Sie. Zimmer 214, im zweiten Stock. Hier ist Ihr Schlüssel.", "Yes, here you are. Room 214, on the second floor. Here's your key."],
+        ["Frau Schulz", "Danke. Wann gibt es Frühstück?", "Thanks. When is breakfast?"],
+        ["Rezeptionistin", "Von sieben bis zehn Uhr, im Restaurant. Und das WLAN-Passwort steht auf der Karte.", "From seven to ten, in the restaurant. And the Wi-Fi password is on the card."],
+        ["Herr Schulz", "Gibt es einen Aufzug? Wir haben schwere Koffer.", "Is there a lift? We have heavy suitcases."],
+        ["Rezeptionistin", "Ja, gleich da links. Soll ich Ihnen mit dem Gepäck helfen?", "Yes, just there on the left. Shall I help you with your luggage?"],
+        ["Frau Schulz", "Das ist sehr nett, danke!", "That's very kind, thank you!"]
+      ],
+      glossary: [["reservieren", "to book"], ["das Doppelzimmer", "the double room"], ["für drei Nächte", "for three nights"], ["auf den Namen …", "in the name of …"], ["das WLAN", "the Wi-Fi"], ["Soll ich Ihnen helfen?", "Shall I help you?"]]
+    },
+    {
+      id: "d2", n: 2, title: "We have a problem", titleFr: "Am Telefon · Wir haben hier ein Problem",
+      note: "One hour later, Herr Schulz calls reception. Listen to describing a problem and to [[in]] + Dativ for the future: [[in zehn Minuten]].",
+      scene: "hotel", staff: "Rezeptionistin", people: { "Rezeptionistin": "f7", "Herr Schulz": "m4" }, phone: ["Rezeptionistin", "Herr Schulz"],
+      lines: [
+        ["Rezeptionistin", "Rezeption, guten Abend!", "Reception, good evening!"],
+        ["Herr Schulz", "Guten Abend, hier ist Schulz, Zimmer 214. Wir haben hier ein Problem: Die Heizung funktioniert nicht. Es ist sehr kalt.", "Good evening, this is Schulz, room 214. We have a problem here: the heating isn't working. It's very cold."],
+        ["Rezeptionistin", "Oh, das tut mir leid! Ich schicke Ihnen sofort einen Techniker. Er ist in zehn Minuten bei Ihnen.", "Oh, I'm sorry! I'll send you a technician straight away. He'll be with you in ten minutes."],
+        ["Herr Schulz", "Danke. Und noch etwas: Das Fenster geht nicht zu. Und von der Straße ist es sehr laut.", "Thanks. And one more thing: the window doesn't close. And it's very noisy from the street."],
+        ["Rezeptionistin", "Entschuldigen Sie bitte! Möchten Sie lieber ein anderes Zimmer? Zum Hof, da ist es ruhig.", "I do apologise! Would you rather have another room? Facing the courtyard, it's quiet there."],
+        ["Herr Schulz", "Ja, das wäre super. Vielen Dank für Ihre Hilfe!", "Yes, that would be great. Thank you very much for your help!"]
+      ],
+      glossary: [["Die Heizung funktioniert nicht.", "The heating doesn't work."], ["Das tut mir leid.", "I'm sorry."], ["in zehn Minuten", "in ten minutes"], ["Das Fenster geht nicht zu.", "The window doesn't close."], ["Entschuldigen Sie bitte!", "I do apologise!"], ["lieber", "rather"]]
+    },
+    {
+      id: "d3", n: 3, title: "An appointment at the hairdresser's", titleFr: "Am Telefon · Ich hätte gern einen Termin",
+      note: "Lisa calls her hairdresser. Listen to making an appointment and to [[vor]] / [[nach]] + Dativ: [[vor der Arbeit]], [[nach dem Mittagessen]].",
+      scene: "bureau", people: { "Friseurin": "f8", "Lisa": "f1" }, phone: ["Friseurin", "Lisa"],
+      lines: [
+        ["Friseurin", "Salon Schnittpunkt, guten Tag!", "Schnittpunkt salon, hello!"],
+        ["Lisa", "Guten Tag, hier ist Lisa Neumann. Ich hätte gern einen Termin zum Haareschneiden.", "Hello, this is Lisa Neumann. I'd like an appointment for a haircut."],
+        ["Friseurin", "Gern. Wann passt es Ihnen? Diese Woche ist leider alles voll. In einer Woche, am Dienstag?", "Sure. When suits you? This week is fully booked, I'm afraid. In a week, on Tuesday?"],
+        ["Lisa", "Dienstag ist gut. Geht es vor der Arbeit? So um halb acht?", "Tuesday's fine. Is it possible before work? At about half past seven?"],
+        ["Friseurin", "Tut mir leid, wir öffnen erst um neun. Aber nach der Arbeit geht es, um achtzehn Uhr?", "Sorry, we only open at nine. But after work is possible, at six p.m.?"],
+        ["Lisa", "Ja, perfekt. Dann bis Dienstag um achtzehn Uhr.", "Yes, perfect. Then see you on Tuesday at six."]
+      ],
+      glossary: [["Ich hätte gern einen Termin.", "I'd like an appointment."], ["Wann passt es Ihnen?", "When suits you?"], ["in einer Woche", "in a week"], ["vor der Arbeit", "before work"], ["nach der Arbeit", "after work"], ["erst um neun", "not until nine"]]
+    },
+    {
+      id: "d4", n: 4, title: "Sorry, my mistake!", titleFr: "Im Büro · Das war mein Fehler",
+      note: "Jonas forgot a meeting. Listen to apologising and reacting: [[Das tut mir wirklich leid.]] — [[Schon gut.]] · [[Das kann passieren.]]",
+      scene: "bureau", people: { "Frau Brandt": "f6", "Jonas": "m5" },
+      lines: [
+        ["Frau Brandt", "Herr Weber, wir hatten um zehn Uhr eine Besprechung. Wo waren Sie denn?", "Mr Weber, we had a meeting at ten. Where were you?"],
+        ["Jonas", "Oh nein! Entschuldigung, Frau Brandt. Das habe ich total vergessen. Das tut mir wirklich leid.", "Oh no! I'm sorry, Mrs Brandt. I completely forgot. I'm really sorry."],
+        ["Frau Brandt", "Na ja, schon gut. Das kann passieren. Aber wir brauchen einen neuen Termin.", "Well, never mind. It happens. But we need a new appointment."],
+        ["Jonas", "Natürlich. Passt es Ihnen nach der Mittagspause, um vierzehn Uhr?", "Of course. Does after the lunch break suit you, at two?"],
+        ["Frau Brandt", "Ja, das geht. Und bitte schreiben Sie es in Ihren Kalender!", "Yes, that works. And please write it in your diary!"],
+        ["Jonas", "Mache ich sofort. Danke für Ihr Verständnis!", "I'll do it right away. Thank you for your understanding!"]
+      ],
+      glossary: [["die Besprechung", "the meeting"], ["vergessen", "to forget"], ["Das tut mir wirklich leid.", "I'm really sorry."], ["Schon gut.", "Never mind. It's OK."], ["Das kann passieren.", "It happens."], ["Danke für Ihr Verständnis!", "Thank you for your understanding!"]]
+    },
+    {
+      id: "d5", n: 5, title: "Can we move the appointment?", titleFr: "Am Telefon · Können wir den Termin verschieben?",
+      note: "Amaka has an appointment at the Bürgeramt but her train is late. Listen to [[verschieben]], [[absagen]] and [[seit]].",
+      scene: "train", people: { "Amaka": "f4", "Herr Vogt": "m6" }, phone: ["Amaka", "Herr Vogt"],
+      lines: [
+        ["Herr Vogt", "Bürgeramt Leipzig, Vogt, guten Tag.", "Leipzig citizens' office, Vogt speaking, hello."],
+        ["Amaka", "Guten Tag, hier ist Amaka Okafor. Ich habe heute um elf einen Termin, aber mein Zug steht seit zwanzig Minuten. Ich schaffe es nicht.", "Hello, this is Amaka Okafor. I have an appointment today at eleven, but my train has been stopped for twenty minutes. I won't make it."],
+        ["Herr Vogt", "Kein Problem. Möchten Sie den Termin absagen oder verschieben?", "No problem. Would you like to cancel or move the appointment?"],
+        ["Amaka", "Lieber verschieben, bitte. Geht es in zwei oder drei Tagen?", "Move it, please. Is it possible in two or three days?"],
+        ["Herr Vogt", "Am Donnerstag um neun Uhr ist noch etwas frei. Bringen Sie bitte Ihren Pass und den Mietvertrag mit.", "On Thursday at nine there's still a slot. Please bring your passport and your rental contract."],
+        ["Amaka", "Donnerstag um neun, Pass und Mietvertrag. Vielen Dank und entschuldigen Sie!", "Thursday at nine, passport and rental contract. Thank you very much, and sorry!"]
+      ],
+      glossary: [["seit zwanzig Minuten", "for twenty minutes (and still)"], ["Ich schaffe es nicht.", "I won't make it."], ["absagen", "to cancel"], ["verschieben", "to postpone, move"], ["frei", "free, available"], ["der Mietvertrag", "the rental contract"]]
+    }
+  ],
+
+  vocab: [
+    { t: "das Hotel", pl: "die Hotels", g: "n", en: "the hotel", pic: "🏨", cat: "Im Hotel" },
+    { t: "die Rezeption", pl: "die Rezeptionen", g: "f", en: "the reception", pic: "🛎️", cat: "Im Hotel" },
+    { t: "das Einzelzimmer", pl: "die Einzelzimmer", g: "n", en: "the single room", pic: "🛏️", cat: "Im Hotel" },
+    { t: "das Doppelzimmer", pl: "die Doppelzimmer", g: "n", en: "the double room", pic: "🛌", cat: "Im Hotel" },
+    { t: "die Nacht", pl: "die Nächte", g: "f", en: "the night", pic: "🌙", cat: "Im Hotel", note: "[[für zwei Nächte]]" },
+    { t: "die Übernachtung", pl: "die Übernachtungen", g: "f", en: "the overnight stay", pic: "🏷️", cat: "Im Hotel" },
+    { t: "die Heizung", pl: "die Heizungen", g: "f", en: "the heating", pic: "🔥", cat: "Im Hotel" },
+    { t: "die Klimaanlage", pl: "die Klimaanlagen", g: "f", en: "the air conditioning", pic: "❄️", cat: "Im Hotel" },
+    { t: "die Dusche", pl: "die Duschen", g: "f", en: "the shower", pic: "🚿", cat: "Im Hotel" },
+    { t: "das Handtuch", pl: "die Handtücher", g: "n", en: "the towel", pic: "🧺", cat: "Im Hotel" },
+    { t: "der Fernseher", pl: "die Fernseher", g: "m", en: "the TV set", pic: "📺", cat: "Im Hotel" },
+    { t: "das WLAN", g: "n", en: "the Wi-Fi", pic: "📶", cat: "Im Hotel", note: "say: [[weh-lahn]]" },
+    { t: "das Problem", pl: "die Probleme", g: "n", en: "the problem", pic: "⚠️", cat: "Im Hotel" },
+    { t: "kaputt", en: "broken", pic: "💥", cat: "Im Hotel" },
+    { t: "funktionieren", en: "to work (machine)", pic: "⚙️", cat: "Im Hotel", note: "[[Das funktioniert nicht.]]" },
+    { t: "reservieren", en: "to book, reserve", pic: "📝", cat: "Im Hotel" },
+    { t: "der Termin", pl: "die Termine", g: "m", en: "the appointment", pic: "📌", cat: "Termine" },
+    { t: "vereinbaren", en: "to arrange (a date)", pic: "🤝", cat: "Termine", note: "[[einen Termin vereinbaren]]" },
+    { t: "verschieben", en: "to postpone, move", pic: "↪️", cat: "Termine" },
+    { t: "absagen", en: "to cancel", pic: "❌", cat: "Termine", note: "[[Ich sage den Termin ab.]]" },
+    { t: "bestätigen", en: "to confirm", pic: "✅", cat: "Termine" },
+    { t: "pünktlich", en: "on time", pic: "⏱️", cat: "Termine" },
+    { t: "die Verspätung", pl: "die Verspätungen", g: "f", en: "the delay", pic: "⏳", cat: "Termine" },
+    { t: "der Friseur", pl: "die Friseure", g: "m", en: "the hairdresser", pic: "💇", cat: "Termine", note: "[[die Friseurin]] · [[zum Friseur gehen]]" },
+    { t: "die Besprechung", pl: "die Besprechungen", g: "f", en: "the meeting", pic: "👥", cat: "Termine" },
+    { t: "das Amt", pl: "die Ämter", g: "n", en: "the (public) office", pic: "🏛️", cat: "Termine", note: "[[das Bürgeramt]]" },
+    { t: "die Woche", pl: "die Wochen", g: "f", en: "the week", pic: "🗓️", cat: "Zeit", note: "[[in einer Woche]]" },
+    { t: "der Monat", pl: "die Monate", g: "m", en: "the month", pic: "📆", cat: "Zeit", note: "[[vor einem Monat]]" },
+    { t: "die Stunde", pl: "die Stunden", g: "f", en: "the hour", pic: "⌛", cat: "Zeit" },
+    { t: "die Minute", pl: "die Minuten", g: "f", en: "the minute", pic: "⏱️", cat: "Zeit" },
+    { t: "der Fehler", pl: "die Fehler", g: "m", en: "the mistake", pic: "❗", cat: "Zeit", note: "[[Das war mein Fehler.]]" },
+    { t: "Entschuldigung!", en: "Sorry! / Excuse me!", pic: "🙇", cat: "Zeit" },
+    { t: "Das tut mir leid.", en: "I'm sorry.", pic: "😔", cat: "Zeit" },
+    { t: "Schon gut.", en: "It's OK. Never mind.", pic: "👌", cat: "Zeit" }
+  ],
+
+  grammar: [
+    {
+      id: "g-zeitprep",
+      title: "Time with [[vor]], [[nach]], [[in]] (+ Dativ) and [[für]] (+ Akkusativ)",
+      body: [
+        "[[vor]] + Dativ = <b>before</b> or <b>ago</b>: [[vor dem Kurs]] (before the course) · [[vor einer Woche]] (a week ago). [[nach]] + Dativ = <b>after</b>: [[nach der Arbeit]] · [[nach dem Essen]].",
+        "[[in]] + Dativ = <b>in</b> (from now, in the future): [[in zehn Minuten]] · [[in einer Woche]] · [[in zwei Tagen]]. Dativ plural: noun + <b>-n</b>: [[in zwei Tage<b>n</b>]], [[vor drei Monate<b>n</b>]].",
+        "[[für]] + Akkusativ = <b>for</b> (a planned period): [[für drei Nächte]] · [[für eine Woche]] · [[für einen Monat]]. And [[seit]] + Dativ = <b>for / since</b> (started in the past, still true): [[seit zwanzig Minuten]], [[seit einem Jahr]]: German uses the <b>present tense</b>: [[Ich wohne seit einem Jahr hier.]]"
+      ],
+      info: [
+        { type: "timeline", title: "⏳ vor · seit · jetzt · in · nach", ends: ["vorher", "jetzt", "später"], items: [
+          { x: 6, fr: "vor einer Woche", en: "a week ago", pic: "⏮️" }, { x: 28, fr: "seit einem Monat", en: "for a month (still)", pic: "↔️" },
+          { x: 52, fr: "jetzt", en: "now", pic: "📍" }, { x: 72, fr: "in zwei Tagen", en: "in two days", pic: "⏭️" }, { x: 92, fr: "für drei Nächte", en: "for three nights (planned)", pic: "🛏️" }
+        ], note: "Careful: English ‘in’ for duration (I did it in an hour) is [[in einer Stunde]] only for the future in German." },
+        { type: "gender", title: "🎨 vor / nach / in / seit + Dativ", cols: [
+          { g: "m", badge: "der → dem / einem", head: "maskulin", items: [["vor einem Monat", "a month ago"], ["nach dem Kurs", "after the course"], ["seit einem Jahr", "for a year"]] },
+          { g: "f", badge: "die → der / einer", head: "feminin", items: [["in einer Woche", "in a week"], ["nach der Arbeit", "after work"], ["vor einer Stunde", "an hour ago"]] },
+          { g: "n", badge: "das → dem / einem", head: "neutral", items: [["nach dem Essen", "after the meal"], ["vor dem Frühstück", "before breakfast"]] },
+          { g: "pl", badge: "die → den …n", head: "Plural", items: [["in zwei Tagen", "in two days"], ["vor drei Monaten", "three months ago"]] }
+        ] }
+      ],
+      widget: {
+        type: "combo", label: "When? · pick a preposition and a time",
+        rows: [{ k: "vor", label: "⏮️ vor (ago / before)" }, { k: "in", label: "⏭️ in (from now)" }, { k: "nach", label: "➡️ nach (after)" }, { k: "fuer", label: "🛏️ für (a period)" }],
+        cols: [{ k: "woche", label: "die Woche" }, { k: "monat", label: "der Monat" }, { k: "tage", label: "zwei Tage (Pl.)" }],
+        out: {
+          "vor|woche": ["vor einer Woche", "a week ago", "die → einer (Dativ)"], "vor|monat": ["vor einem Monat", "a month ago", "der → einem"], "vor|tage": ["vor zwei Tagen", "two days ago", "Dativ plural: Tage<b>n</b>"],
+          "in|woche": ["in einer Woche", "in a week"], "in|monat": ["in einem Monat", "in a month"], "in|tage": ["in zwei Tagen", "in two days"],
+          "nach|woche": ["nach einer Woche", "after a week"], "nach|monat": ["nach einem Monat", "after a month"], "nach|tage": ["nach zwei Tagen", "after two days"],
+          "fuer|woche": ["für eine Woche", "for a week", "für + <b>Akkusativ</b>: eine"], "fuer|monat": ["für einen Monat", "for a month", "der → einen (Akk.)"], "fuer|tage": ["für zwei Tage", "for two days", "no -n: Akkusativ"]
+        }
+      }
+    },
+    {
+      id: "g-problem",
+      title: "Problems, help and apologies",
+      body: [
+        "Describe a problem: [[Die Heizung / Das WLAN / Der Fernseher funktioniert nicht.]] · [[Die Dusche ist kaputt.]] · [[Im Zimmer ist es zu kalt / laut.]] · [[Es gibt kein Handtuch.]]",
+        "Offer help: [[Kann ich Ihnen helfen?]] · [[Soll ich Ihnen helfen?]] (Shall I …?) Ask for help very politely with [[könnten]]: [[Könnten Sie mir bitte ein Handtuch bringen?]]",
+        "Apologise: [[Entschuldigung!]] · [[Entschuldigen Sie bitte!]] · [[Das tut mir (sehr / wirklich) leid.]] · [[Das war mein Fehler.]] React: [[Kein Problem!]] · [[Schon gut.]] · [[Das macht nichts.]] · [[Das kann passieren.]]"
+      ],
+      info: [
+        { type: "flow", title: "🗺️ Conversation map · a complaint at reception", lanes: ["Gast", "Rezeption"], av: ["m4", "f7"], steps: [
+          { s: 0, fr: "Entschuldigung, wir haben ein Problem.", en: "Excuse me, we have a problem." },
+          { s: 1, fr: "Was ist denn los?", en: "What's the matter?" },
+          { s: 0, fr: "Das WLAN funktioniert nicht.", en: "The Wi-Fi isn't working.", alt: ["Die Dusche ist kaputt.", "Das Zimmer ist zu laut."] },
+          { s: 1, fr: "Oh, das tut mir leid! Ich schicke sofort jemanden.", en: "Oh, I'm sorry! I'll send someone right away." },
+          { s: 0, fr: "Vielen Dank für Ihre Hilfe!", en: "Thank you for your help!" },
+          { s: 1, fr: "Gern geschehen. Entschuldigen Sie bitte!", en: "You're welcome. I do apologise!" }
+        ] },
+        { type: "ladder", title: "🙇 Sorry! · from small to big", levels: [
+          { name: "klein", en: "small (you bump into someone)", color: "#9bb52a", ex: ["Entschuldigung!", "Oh, Verzeihung!"] },
+          { name: "mittel", en: "medium (you're late)", color: "#e8a317", ex: ["Entschuldigen Sie bitte die Verspätung.", "Tut mir leid!"] },
+          { name: "groß", en: "big (you forgot a meeting)", color: "#d0263d", ex: ["Das tut mir wirklich leid.", "Das war mein Fehler."] },
+          { name: "Reaktion", en: "reacting", color: "#2f6db5", ex: ["Kein Problem!", "Schon gut.", "Das kann passieren."] }
+        ] }
+      ],
+      widget: {
+        type: "sort", label: "Apologising or reacting?",
+        cols: [{ k: "e", label: "🙇 sich entschuldigen", color: "#d0263d" }, { k: "r", label: "👌 reagieren", color: "#2f6db5" }],
+        items: [{ t: "Das tut mir leid.", k: "e" }, { t: "Kein Problem!", k: "r" }, { t: "Das war mein Fehler.", k: "e" }, { t: "Schon gut.", k: "r" }, { t: "Entschuldigen Sie bitte!", k: "e" }, { t: "Das kann passieren.", k: "r" }, { t: "Das macht nichts.", k: "r" }, { t: "Verzeihung!", k: "e" }]
+      }
+    },
+    {
+      id: "g-termin",
+      title: "Appointments: making, moving and cancelling",
+      body: [
+        "Make one: [[Ich hätte gern einen Termin.]] · [[Wann passt es Ihnen?]] · [[Geht es am Montag um zehn?]] · [[Haben Sie am Freitag Zeit?]]",
+        "Move or cancel: [[Können wir den Termin verschieben?]] · [[Ich muss den Termin leider absagen.]] (separable: [[ab|sagen]] → [[Ich sage den Termin ab.]])",
+        "Confirm: [[Dann bis Dienstag um achtzehn Uhr.]] · [[Ich bestätige den Termin am …]] In an e-mail: [[Sehr geehrte Frau …, leider kann ich am … nicht kommen. Können wir den Termin auf … verschieben?]]"
+      ],
+      info: [
+        { type: "sms", title: "✉️ E-mail: moving an appointment · tap a line", with: "E-Mail an Frau Brandt", msgs: [
+          { t: "Betreff: Besprechung am Mittwoch", en: "Subject: Meeting on Wednesday" },
+          { t: "Sehr geehrte Frau Brandt,", en: "Dear Mrs Brandt," },
+          { t: "leider kann ich am Mittwoch um 10 Uhr nicht zur Besprechung kommen. Ich habe einen Arzttermin.", en: "unfortunately I can't come to the meeting on Wednesday at 10. I have a doctor's appointment." },
+          { t: "Können wir den Termin verschieben? Am Donnerstag nach der Mittagspause habe ich Zeit.", en: "Can we move the appointment? On Thursday after the lunch break I'm free." },
+          { t: "Vielen Dank für Ihr Verständnis! Mit freundlichen Grüßen, Jonas Weber", en: "Thank you for your understanding! Kind regards, Jonas Weber" }
+        ], note: "Formal e-mail: [[Sehr geehrte Frau …]] / [[Sehr geehrter Herr …]], comma, then start with a <b>small</b> letter. End: [[Mit freundlichen Grüßen]]." },
+        { type: "card", style: "receipt", caption: "🗓️ Lisa's week · tap a line", title: "TERMINE", sub: "KW 12", rows: [["Mo 9:00", "Zahnarzt", "Am Montag um neun habe ich einen Termin beim Zahnarzt."], ["Di 18:00", "Friseur (nach der Arbeit)", "Am Dienstag nach der Arbeit gehe ich zum Friseur."], ["Mi 10:00", "Besprechung → verschoben", "Die Besprechung am Mittwoch ist verschoben."], ["Do 14:00", "Besprechung (neu)", "Die neue Besprechung ist am Donnerstag um vierzehn Uhr."], ["Fr 19:30", "Kino mit Jonas – abgesagt", "Das Kino am Freitag ist abgesagt."]], foot: "KW = Kalenderwoche (week number)" }
+      ],
+      widget: { type: "date", label: "Termine · dates and days" }
+    }
+  ],
+
+  expressions: [
+    { fn: "Im Hotel", fnEn: "at the hotel", icon: "🏨", items: [
+      ["Ich habe ein Zimmer reserviert, auf den Namen …", "I've booked a room in the name of …", "std", true],
+      ["Ich möchte ein Einzelzimmer / Doppelzimmer für … Nächte.", "I'd like a single / double room for … nights.", "std", true],
+      ["Ist das Frühstück inklusive?", "Is breakfast included?", "std"],
+      ["Wann muss ich das Zimmer verlassen?", "When do I have to check out?", "std"]
+    ] },
+    { fn: "Ein Problem beschreiben", fnEn: "describing a problem", icon: "🔧", items: [
+      ["Wir haben hier ein Problem.", "We have a problem here.", "std", true],
+      ["Die Heizung / Die Dusche funktioniert nicht.", "The heating / shower doesn't work.", "std", true],
+      ["Im Zimmer ist es zu laut / zu kalt.", "It's too noisy / cold in the room.", "std"],
+      ["Könnten Sie mir bitte ein Handtuch bringen?", "Could you please bring me a towel?", "sie", true]
+    ] },
+    { fn: "Hilfe anbieten", fnEn: "offering help", icon: "🤝", items: [
+      ["Kann ich Ihnen helfen?", "Can I help you?", "sie", true],
+      ["Soll ich Ihnen helfen?", "Shall I help you?", "sie"],
+      ["Das ist sehr nett, danke!", "That's very kind, thanks!", "std", true]
+    ] },
+    { fn: "Sich entschuldigen und reagieren", fnEn: "apologising", icon: "🙇", items: [
+      ["Entschuldigung! / Entschuldigen Sie bitte!", "Sorry! / I do apologise!", "std", true],
+      ["Das tut mir (wirklich) leid.", "I'm (really) sorry.", "std", true],
+      ["Kein Problem! / Schon gut. / Das kann passieren.", "No problem! / Never mind. / It happens.", "std", true]
+    ] },
+    { fn: "Termine", fnEn: "appointments", icon: "📅", items: [
+      ["Ich hätte gern einen Termin.", "I'd like an appointment.", "std", true],
+      ["Wann passt es Ihnen?", "When suits you?", "sie", true],
+      ["Können wir den Termin verschieben?", "Can we move the appointment?", "std", true],
+      ["Ich muss den Termin leider absagen.", "Unfortunately I have to cancel the appointment.", "std"]
+    ] }
+  ],
+
+  sounds: {
+    intro: "Polite requests rise gently and stress the key words: [[KÖNNten Sie mir bitte HELfen?]] Also watch two diphthongs: <b>ei</b> sounds like ‘eye’ ([[die Heizung]], [[leider]]) and <b>eu / äu</b> like ‘oy’ ([[heute]], [[neun]]).",
+    letters: [
+      { l: "ei", name: "[aɪ] · Heizung", tip: "Like ‘eye’: [[die Heizung]], [[leider]], [[frei]], [[zwei Nächte]].", ex: ["die Heizung", "leider", "frei", "zwei Nächte"] },
+      { l: "eu · äu", name: "[ɔʏ] · heute", tip: "Like ‘oy’ in ‘boy’: [[heute]], [[neun]], [[der Euro]], [[die Häuser]].", ex: ["heute", "neun", "der Euro", "die Häuser"] },
+      { l: "Intonation", name: "polite ↗", tip: "Polite questions go up at the end and sound friendly: [[Könnten Sie mir bitte helfen?]] · [[Wann passt es Ihnen?]]", ex: ["Könnten Sie mir bitte helfen?", "Wann passt es Ihnen?", "Kann ich Ihnen helfen?", "Soll ich Ihnen helfen?"] }
+    ],
+    pairs: [
+      { a: ["vor einer Woche", "a week ago"], b: ["in einer Woche", "in a week"], note: "past / future" },
+      { a: ["vor dem Essen", "before the meal"], b: ["nach dem Essen", "after the meal"], note: "vor / nach" },
+      { a: ["für eine Woche", "for a week"], b: ["seit einer Woche", "for a week (still)"], note: "für / seit" },
+      { a: ["leider", "unfortunately"], b: ["Lieder", "songs"], note: "ei / ie" },
+      { a: ["absagen", "cancel"], b: ["verschieben", "postpone"], note: "" }
+    ]
+  },
+  classify: {
+    label: "👂 Vergangenheit oder Zukunft?", q: "Listen: is the time in the past (vor) or in the future (in)?",
+    options: ["⏮️ past", "⏭️ future"],
+    items: [{ say: "Vor einer Woche war ich in Berlin.", a: 0 }, { say: "In einer Woche fahre ich nach Berlin.", a: 1 }, { say: "Der Techniker kommt in zehn Minuten.", a: 1 }, { say: "Er hat vor zehn Minuten angerufen.", a: 0 }, { say: "Vor drei Jahren bin ich umgezogen.", a: 0 }, { say: "In drei Tagen habe ich Geburtstag.", a: 1 }, { say: "In einem Monat ist der Kurs zu Ende.", a: 1 }, { say: "Vor einem Monat hat der Kurs begonnen.", a: 0 }]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Herr und Frau Schulz bleiben drei Nächte.", ok: true },
+    { type: "mcq", tag: "Dialog 1", q: "Wann gibt es Frühstück?", options: ["von sieben bis zehn Uhr", "von sechs bis neun Uhr", "ab zehn Uhr"], answer: 0 },
+    { type: "tf", tag: "Dialog 2", s: "Die Dusche im Zimmer 214 ist kaputt.", ok: false, explain: "Die Heizung funktioniert nicht, das Fenster geht nicht zu." },
+    { type: "mcq", tag: "Dialog 2", q: "Was bekommen Herr und Frau Schulz?", options: ["ein anderes Zimmer zum Hof", "ein Handtuch", "ein Frühstück gratis"], answer: 0 },
+    { type: "mcq", tag: "Dialog 3", q: "Wann hat Lisa den Termin beim Friseur?", options: ["Dienstag, 18 Uhr", "Dienstag, 7:30 Uhr", "Montag, 18 Uhr"], answer: 0 },
+    { type: "tf", tag: "Dialog 4", s: "Jonas hat die Besprechung vergessen.", ok: true },
+    { type: "tf", tag: "Dialog 5", s: "Amaka sagt den Termin ab.", ok: false, explain: "Sie verschiebt ihn auf Donnerstag." },
+    { type: "fill", tag: "vor / in / nach", sentence: "Der Techniker kommt ___ zehn Minuten.", options: ["in", "vor", "seit"], answer: 0 },
+    { type: "fill", tag: "vor / in / nach", sentence: "Ich habe ___ einer Woche angerufen.", options: ["vor", "in", "für"], answer: 0 },
+    { type: "fill", tag: "vor / in / nach", sentence: "___ der Arbeit gehe ich zum Friseur.", options: ["Nach", "In", "Für"], answer: 0 },
+    { type: "fill", tag: "Dativ", sentence: "Wir sehen uns in zwei ___.", options: ["Tagen", "Tage", "Tag"], answer: 0 },
+    { type: "fill", tag: "Dativ", sentence: "Vor ___ Monat bin ich umgezogen.", options: ["einem", "einen", "einer"], answer: 0 },
+    { type: "fill", tag: "für", sentence: "Wir möchten ein Zimmer für ___ Woche.", options: ["eine", "einer", "einem"], answer: 0 },
+    { type: "fill", tag: "seit", sentence: "Ich wohne ___ einem Jahr in Leipzig.", options: ["seit", "vor", "für"], answer: 0 },
+    { type: "fill", tag: "Termin", sentence: "Können wir den Termin ___?", options: ["verschieben", "verschoben", "schieben ver"], answer: 0 },
+    { type: "fill", tag: "Termin", sentence: "Ich sage den Termin leider ___.", options: ["ab", "an", "aus"], answer: 0 },
+    { type: "type", tag: "Zeit", q: "Translate: in two weeks", answers: ["in zwei Wochen"] },
+    { type: "type", tag: "Zeit", q: "Translate: three days ago", answers: ["vor drei Tagen"] },
+    { type: "reply", tag: "Entschuldigung", prompt: "Entschuldigung, ich bin zu spät!", options: ["Schon gut. Kein Problem.", "Gern geschehen!", "Gute Reise!"], answer: 0 },
+    { type: "reply", tag: "Hotel", prompt: "Die Heizung funktioniert nicht.", options: ["Oh, das tut mir leid. Ich schicke sofort einen Techniker.", "Das macht nichts.", "Ja, sie ist kaputt, danke."], answer: 0 },
+    { type: "reply", tag: "Hilfe", prompt: "Soll ich Ihnen mit dem Koffer helfen?", options: ["Das ist sehr nett, danke!", "Ja, ich helfe Ihnen.", "Kein Problem!"], answer: 0 },
+    { type: "order", tag: "Bilden Sie den Satz", en: "Can we move the appointment?", words: ["Können", "wir", "den", "Termin", "verschieben?"] },
+    { type: "order", tag: "Bilden Sie den Satz", en: "I'd like a double room for two nights.", words: ["Ich", "möchte", "ein", "Doppelzimmer", "für", "zwei", "Nächte."] },
+    { type: "mcq", tag: "Wortschatz", q: "Was passt nicht?", options: ["der Termin", "die Dusche", "die Heizung", "das Handtuch"], answer: 0, explain: "The others are things in a hotel room." },
+    { type: "listen", tag: "Hören", q: "What's the problem?", say: "Guten Morgen, Zimmer 108. Das WLAN funktioniert leider nicht.", options: ["The Wi-Fi doesn't work.", "The heating doesn't work.", "There's no towel."], answer: 0 },
+    { type: "listen", tag: "Hören", q: "When is the new appointment?", say: "Am Montag geht es leider nicht. Wir verschieben den Termin auf Mittwoch um halb drei.", options: ["Wednesday 2:30", "Monday 2:30", "Wednesday 3:30"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "🏨 Ein Problem im Hotel", brief: "You're a hotel guest. The shower in your room doesn't work and there are no towels. Call reception.", memo: ["Wir haben hier ein Problem.", "… funktioniert nicht.", "Könnten Sie bitte …?", "Vielen Dank für Ihre Hilfe!"], partner: "f7", you: "m3",
+      turns: [
+        { them: "Rezeption, guten Abend!", themEn: "Reception, good evening!", hint: "Say who you are (room 305) and that there's a problem.", you: "Guten Abend, Zimmer 305. Wir haben hier ein Problem.", youEn: "Good evening, room 305. We have a problem here." },
+        { them: "Was ist denn los?", themEn: "What's the matter?", hint: "The shower doesn't work.", you: "Die Dusche funktioniert nicht.", youEn: "The shower doesn't work." },
+        { them: "Oh, das tut mir leid! Der Techniker kommt in fünfzehn Minuten.", themEn: "Oh, I'm sorry! The technician is coming in fifteen minutes.", hint: "Ask politely for towels.", you: "Danke. Und könnten Sie uns bitte Handtücher bringen?", youEn: "Thanks. And could you bring us towels, please?" },
+        { them: "Natürlich, sofort!", themEn: "Of course, right away!", hint: "Thank her for her help.", you: "Vielen Dank für Ihre Hilfe!", youEn: "Thank you for your help!" }
+      ] },
+    { title: "📅 Termin verschieben", brief: "You can't go to your appointment at the doctor's tomorrow. Phone and move it.", memo: ["Ich habe morgen einen Termin.", "Können wir den Termin verschieben?", "in einer Woche / nach der Arbeit"], partner: "f8", you: "f1",
+      turns: [
+        { them: "Praxis Dr. Klein, guten Tag!", themEn: "Dr Klein's practice, hello!", hint: "Say your name and that you have an appointment tomorrow at 9.", you: "Guten Tag, hier ist Lisa Neumann. Ich habe morgen um neun einen Termin.", youEn: "Hello, this is Lisa Neumann. I have an appointment tomorrow at nine." },
+        { them: "Ja, richtig.", themEn: "Yes, that's right.", hint: "Apologise and ask to move it.", you: "Es tut mir leid, ich kann nicht kommen. Können wir den Termin verschieben?", youEn: "I'm sorry, I can't come. Can we move the appointment?" },
+        { them: "Kein Problem. Geht es in einer Woche, am Mittwoch?", themEn: "No problem. Is it possible in a week, on Wednesday?", hint: "Yes, but after work, at 5 p.m.", you: "Ja, aber nach der Arbeit, um siebzehn Uhr?", youEn: "Yes, but after work, at 5 p.m.?" },
+        { them: "Das geht. Also Mittwoch um siebzehn Uhr.", themEn: "That works. So Wednesday at five.", hint: "Confirm and thank her.", you: "Prima, Mittwoch um siebzehn Uhr. Vielen Dank!", youEn: "Great, Wednesday at five. Thanks a lot!" }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Hotelbewertungen", intro: "Write a short online review of a (real or invented) hotel: what was good, what was a problem, how the staff reacted.",
+      steps: [["Vorbereitung", ["Invent a hotel: name, city, price per night.", "Think of 2 positive points and 1–2 problems."]], ["Durchführung", ["Write 5–6 sentences in the Perfekt: [[Wir waren drei Nächte im …]]", "Describe the problem and the reaction: [[Die Heizung hat nicht funktioniert, aber …]]", "Give stars ⭐ (1–5)."]], ["Präsentation", ["Read the reviews aloud.", "The class chooses the best and the worst hotel."]]],
+      phrases: ["Wir waren … Nächte im Hotel …", "Das Zimmer war …", "… hat nicht funktioniert.", "Das Personal war sehr nett / unfreundlich."],
+      model: { type: "card", style: "receipt", caption: "⭐ A hotel review · tap a line", title: "HOTEL PARKBLICK ⭐⭐⭐⭐", sub: "Bewertung von G. Schulz, Hamburg", rows: [["Aufenthalt", "3 Nächte, Doppelzimmer", "Wir waren drei Nächte im Doppelzimmer."], ["Lage", "sehr gut, zentral", "Die Lage ist sehr gut, ganz zentral."], ["Problem", "Heizung kaputt, Zimmer laut", "Am ersten Abend war die Heizung kaputt und das Zimmer war laut."], ["Service", "super! neues Zimmer in 10 Min.", "Der Service war super: In zehn Minuten hatten wir ein neues Zimmer."], ["Frühstück", "lecker, viel Auswahl", "Das Frühstück war lecker."]], foot: "Wir kommen gern wieder! 😊" } }
+  ],
+  pruefung: {
+    skill: "Schreiben, Teil 2", title: "Goethe A1 writing part 2: a formal message",
+    about: "In <b>Schreiben Teil 2</b> the message can also be <b>formal</b>: to a hotel, a school, a doctor, your landlord. You must cover three points and use <b>Sie</b>.",
+    tips: ["Formal opening: [[Sehr geehrte Damen und Herren,]] (unknown person) or [[Sehr geehrte Frau …, / Sehr geehrter Herr …,]].", "Closing: [[Mit freundlichen Grüßen]] + your full name.", "Use polite forms: [[Könnten Sie …?]] · [[Ich hätte gern …]] · [[leider]]."],
+    docs: [{ type: "card", style: "label", caption: "📝 The task", title: "AUFGABE", sub: "You have an appointment at a language school on Friday but can't come. Write to the school.", rows: [["1", "Entschuldigen Sie sich."], ["2", "Warum können Sie nicht?"], ["3", "Bitten Sie um einen neuen Termin."]], foot: "about 30 words" }],
+    items: [
+      { type: "mcq", q: "Opening:", options: ["Sehr geehrte Damen und Herren,", "Hallo Schule,", "Liebe Damen und Herren!"], answer: 0 },
+      { type: "mcq", q: "Point 1:", options: ["Leider kann ich am Freitag nicht zum Termin kommen. Entschuldigung!", "Ich komme Freitag nicht, kein Problem.", "Am Freitag habe ich gekommen nicht."], answer: 0 },
+      { type: "mcq", q: "Point 2:", options: ["Ich muss für zwei Tage nach Berlin fahren.", "Ich muss für zwei Tagen nach Berlin fahren.", "Ich fahre vor zwei Tagen nach Berlin."], answer: 0 },
+      { type: "mcq", q: "Point 3:", options: ["Könnten Sie mir bitte einen neuen Termin geben?", "Geben Sie mir neuen Termin!", "Ich will Termin."], answer: 0 },
+      { type: "mcq", q: "Closing:", options: ["Mit freundlichen Grüßen, Amaka Okafor", "Liebe Grüße, Amaka", "Tschüs!"], answer: 0 }
+    ]
+  },
+  spiel: {
+    title: "Zeitreise · ago, in, after or for?",
+    intro: "Choose the German that matches the English.",
+    items: [
+      { type: "mcq", q: "a month ago", options: ["vor einem Monat", "in einem Monat", "für einen Monat"], answer: 0 },
+      { type: "mcq", q: "in an hour", options: ["in einer Stunde", "vor einer Stunde", "nach einer Stunde"], answer: 0 },
+      { type: "mcq", q: "for two nights (hotel)", options: ["für zwei Nächte", "seit zwei Nächten", "vor zwei Nächten"], answer: 0 },
+      { type: "mcq", q: "after the course", options: ["nach dem Kurs", "vor dem Kurs", "in dem Kurs"], answer: 0 },
+      { type: "mcq", q: "I've lived here for a year.", options: ["Ich wohne seit einem Jahr hier.", "Ich wohne für ein Jahr hier.", "Ich wohne vor einem Jahr hier."], answer: 0 },
+      { type: "mcq", q: "before breakfast", options: ["vor dem Frühstück", "vor das Frühstück", "nach dem Frühstück"], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "signs", title: "🏨 Hotel signs · tap a sign", items: [
+      { pic: "🚭", type: "no", fr: "Nichtraucherzimmer", en: "non-smoking room" }, { pic: "🐕", type: "ok", fr: "Hunde willkommen", en: "dogs welcome" },
+      { pic: "🛎️", type: "ok", fr: "Rezeption 24 Stunden geöffnet", en: "reception open 24 hours" }, { pic: "🔕", type: "no", fr: "Bitte nicht stören", en: "do not disturb" },
+      { pic: "🥐", type: "ok", fr: "Frühstück 7–10 Uhr", en: "breakfast 7–10" }, { pic: "🧳", type: "ok", fr: "Gepäckaufbewahrung", en: "left luggage" }
+    ] }
+  ],
+  culture: [
+    { icon: "⏱️", kind: "Landeskunde", t: "Pünktlichkeit", d: "In German-speaking countries, being on time for appointments is important. If you'll be more than five minutes late, call or text. For doctors and offices, cancel at least 24 hours before; some private practices charge a fee if you don't come." },
+    { icon: "🏛️", kind: "Landeskunde", t: "Termine beim Amt", d: "For most offices (<b>Bürgeramt</b>, <b>Ausländerbehörde</b>), you need a <b>Termin</b>, usually booked online. Bring all documents (passport, rental contract, the <b>Wohnungsgeberbestätigung</b> from your landlord). Free slots can be rare in big cities: book early!" },
+    { icon: "✉️", kind: "Übrigens", t: "Formal e-mails", d: "Start with [[Sehr geehrte Frau Müller,]] and continue with a small letter. End with [[Mit freundlichen Grüßen]]. Use the title if someone has one: [[Sehr geehrter Herr Dr. Klein]]." },
+    { icon: "🇨🇭", kind: "D-A-CH", t: "Grüezi and Servus", d: "At a Swiss hotel reception you'll hear [[Grüezi]], in Austria [[Grüß Gott]] or [[Servus]] (informal). Austrian hotels often have <b>Halbpension</b> (breakfast and dinner included)." },
+    { icon: "🙃", kind: "Klischee?", t: "« Germans never apologise. »", d: "Germans may be direct, but [[Entschuldigung]] and [[Tut mir leid]] are used all the time, and [[Kein Problem]] / [[Schon gut]] are the standard friendly reactions." }
+  ],
+  tips: [
+    { icon: "⏳", t: "vor = ago", d: "[[vor einer Woche]] = a week ago. Never use ‘vor’ after the time like English." },
+    { icon: "🔁", t: "seit + present", d: "[[Ich lerne seit einem Jahr Deutsch.]] = I have been learning for a year (still)." },
+    { icon: "🙏", t: "könnten = extra polite", d: "[[Könnten Sie mir bitte helfen?]] is softer than [[Können Sie …?]]" }
+  ],
+  mistakes: [
+    ["eine Woche vor", "vor einer Woche", "vor before the time"],
+    ["in zwei Tage", "in zwei Tagen", "Dativ plural -n"],
+    ["für einer Woche", "für eine Woche", "für + Akkusativ"],
+    ["Ich wohne hier für ein Jahr. (still)", "Ich wohne seit einem Jahr hier.", "seit + present"],
+    ["Die Heizung arbeitet nicht.", "Die Heizung funktioniert nicht.", "machines: funktionieren"],
+    ["Ich sage ab den Termin.", "Ich sage den Termin ab.", "prefix at the end"],
+    ["Es tut mich leid.", "Es tut mir leid.", "mir (Dativ)"],
+    ["Sehr geehrte Frau Brandt, Leider …", "Sehr geehrte Frau Brandt, leider …", "small letter after the comma"]
+  ]
+});
+</script><script>// Lektion 17 · Was willst du werden? (Menschen A1, Modul 6, book pp. 95–98: Pläne und Wünsche)
+// Topic: wishes, dreams and plans · talking about the future · a newspaper text · creative writing
+// Grammar: the modal verb wollen · the prepositions mit (+ Dativ) and ohne (+ Akkusativ)
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l17", rubrique: 6, num: 17,
+  title: "What do you want to be?",
+  titleFr: "Was willst du werden?",
+  pages: "Book pp. 95–98 · Pläne und Wünsche",
+  opener: { fr: "Was willst du später machen? — Ich will mit meiner Band eine Weltreise machen, ohne Stress und ohne Termine!", en: "What do you want to do later? — I want to go on a world trip with my band, without stress and without appointments!" },
+  hero: { scene: "spectacle", people: { "Malte": "m2", "Amaka": "f4", "Selin": "k2" } },
+  situations: [
+    ["🌟", "Wünsche", "wishes: [[Ich will …]] · [[Ich möchte gern …]] · [[Mein Traum ist …]]"],
+    ["🗺️", "Pläne", "plans: [[Nächstes Jahr will ich …]] · [[In fünf Jahren …]] · [[Ich habe vor, …]]"],
+    ["👩‍🚀", "Traumberufe", "dream jobs: [[Popstar]], [[Pilotin]], [[Tierarzt]], [[Fußballspieler]], [[Astronautin]]…"],
+    ["🤝", "mit / ohne", "[[mit meiner Familie]] · [[mit dem Fahrrad]] · [[ohne meinen Freund]] · [[ohne Handy]]"],
+    ["🌳", "Der Wunschbaum", "writing your wishes on a wish tree"]
+  ],
+  goals: [
+    "Talk about wishes and dreams: [[Ich will einmal nach Australien reisen.]] · [[Mein Traum ist ein Haus am Meer.]]",
+    "Talk about plans for the future: [[Nächstes Jahr will ich den Führerschein machen.]]",
+    "Conjugate [[wollen]]: [[ich will]], [[du willst]], [[er will]] and use it in the Satzklammer",
+    "Compare [[wollen]] (strong will, plan) and [[möchte]] (polite wish)",
+    "Use [[mit]] + Dativ and [[ohne]] + Akkusativ: [[mit meinem Bruder]], [[ohne meinen Bruder]]",
+    "Read a short newspaper text about people's dreams and write your own"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "wishes · plans · dreams · dream jobs"],
+    ["🧩", "Grammatik", "Modalverb wollen · wollen vs möchte · mit + Dativ · ohne + Akkusativ"],
+    ["🗂️", "Wortschatz", "life goals · dream jobs · future time expressions"],
+    ["🔊", "Aussprache", "w = [v]: wollen, will, Wunsch · the short i in will, willst"],
+    ["⭐", "The phrase to learn first", "[[Was willst du später werden? — Ich will Tierärztin werden!]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "What do you want to be?", titleFr: "Im Park · Was willst du werden?",
+      note: "Yuki babysits Selin (Frau Kaya's daughter). Listen to [[wollen]] + infinitive at the end: [[Ich will … werden]].",
+      scene: "jardin", people: { "Yuki": "f2", "Selin": "k2" },
+      lines: [
+        ["Yuki", "Selin, was willst du später einmal werden?", "Selin, what do you want to be when you grow up?"],
+        ["Selin", "Ich will Tierärztin werden! Ich liebe Tiere. Und du?", "I want to be a vet! I love animals. And you?"],
+        ["Yuki", "Ich will Architektin werden. Ich will schöne und grüne Häuser bauen.", "I want to be an architect. I want to build beautiful, green houses."],
+        ["Selin", "Willst du in Deutschland bleiben oder nach Japan zurückgehen?", "Do you want to stay in Germany or go back to Japan?"],
+        ["Yuki", "Das weiß ich noch nicht. Vielleicht will ich zuerst ein paar Jahre hier arbeiten.", "I don't know yet. Maybe I'll want to work here for a few years first."],
+        ["Selin", "Dann bau mir bitte ein Haus mit einem großen Garten. Für meine Tiere!", "Then please build me a house with a big garden. For my animals!"]
+      ],
+      glossary: [["später einmal", "later on, one day"], ["werden", "to become"], ["die Tierärztin / der Tierarzt", "the vet"], ["bauen", "to build"], ["zurückgehen", "to go back"], ["Das weiß ich noch nicht.", "I don't know yet."]]
+    },
+    {
+      id: "d2", n: 2, title: "Plans for next year", titleFr: "Silvester · Gute Vorsätze",
+      note: "On New Year's Eve the friends talk about their New Year's resolutions. Listen to [[wollen]] in all persons and to future time expressions.",
+      scene: "fete", people: { "Tomás": "m1", "Lisa": "f1", "Jonas": "m5" },
+      lines: [
+        ["Tomás", "Und? Was sind eure guten Vorsätze für das neue Jahr?", "So? What are your New Year's resolutions?"],
+        ["Lisa", "Ich will mehr Sport machen und weniger Schokolade essen. Wie jedes Jahr!", "I want to do more sport and eat less chocolate. Like every year!"],
+        ["Jonas", "Ich will den Führerschein machen. Ich bin achtundzwanzig und kann noch nicht Auto fahren!", "I want to get my driving licence. I'm twenty-eight and still can't drive!"],
+        ["Tomás", "Wir wollen alle zusammen im Sommer an die Ostsee fahren, oder?", "We all want to go to the Baltic Sea together in summer, right?"],
+        ["Lisa", "Ja! Und du, Tomás? Was willst du?", "Yes! And you, Tomás? What do you want?"],
+        ["Tomás", "Ich will die B1-Prüfung schaffen und ein eigenes Restaurant eröffnen. Mit spanischen Tapas!", "I want to pass the B1 exam and open my own restaurant. With Spanish tapas!"]
+      ],
+      glossary: [["der gute Vorsatz", "the (New Year's) resolution"], ["mehr ↔ weniger", "more ↔ less"], ["den Führerschein machen", "to take one's driving test"], ["die Ostsee", "the Baltic Sea"], ["schaffen", "to manage, pass"], ["eröffnen", "to open (a business)"]]
+    },
+    {
+      id: "d3", n: 3, title: "With or without?", titleFr: "Im Reisebüro · Mit oder ohne Frühstück?",
+      note: "Emre plans a surprise trip for his parents' anniversary. Listen to [[mit]] + Dativ and [[ohne]] + Akkusativ.",
+      scene: "bureau", staff: "Reiseberaterin", people: { "Reiseberaterin": "f3", "Emre": "m3" },
+      lines: [
+        ["Emre", "Guten Tag! Meine Eltern haben Hochzeitstag. Ich will ihnen eine Reise schenken.", "Hello! It's my parents' wedding anniversary. I want to give them a trip."],
+        ["Reiseberaterin", "Wie schön! Wohin wollen sie denn fahren?", "How lovely! Where do they want to go?"],
+        ["Emre", "Ans Meer. Meine Mutter will schon lange nach Rügen. Mit dem Zug, nicht mit dem Auto.", "To the sea. My mother has wanted to go to Rügen for ages. By train, not by car."],
+        ["Reiseberaterin", "Gut. Und das Hotel: mit oder ohne Frühstück?", "Good. And the hotel: with or without breakfast?"],
+        ["Emre", "Mit Frühstück, bitte. Und mit Blick aufs Meer! Ohne Meerblick ist es nicht romantisch.", "With breakfast, please. And with a sea view! Without a sea view it's not romantic."],
+        ["Reiseberaterin", "Und fahren Sie mit?", "And are you going with them?"],
+        ["Emre", "Nein, nein! Meine Eltern fahren ohne mich. Sie wollen endlich mal Ruhe haben!", "No, no! My parents are going without me. They finally want some peace and quiet!"]
+      ],
+      glossary: [["der Hochzeitstag", "the wedding anniversary"], ["schenken", "to give as a present"], ["mit dem Zug", "by train"], ["ohne Frühstück", "without breakfast"], ["der Meerblick", "the sea view"], ["ohne mich", "without me"]]
+    },
+    {
+      id: "d4", n: 4, title: "A dream from the newspaper", titleFr: "Im Café · Hast du das gelesen?",
+      note: "Amaka reads Malte a newspaper story about a woman who made her dream come true. Listen to [[wollen]] in the past ([[wollte]]) and the Perfekt.",
+      scene: "cafe", people: { "Amaka": "f4", "Malte": "m2" },
+      lines: [
+        ["Amaka", "Hör mal: Eine Frau aus Dresden ist mit siebzig Jahren mit dem Fahrrad nach Rom gefahren!", "Listen: a woman from Dresden cycled to Rome at the age of seventy!"],
+        ["Malte", "Mit siebzig? Wow! Warum?", "At seventy? Wow! Why?"],
+        ["Amaka", "Sie wollte das schon immer machen. Aber sie hatte nie Zeit: Arbeit, Kinder, Haus …", "She'd always wanted to do it. But she never had time: work, children, house …"],
+        ["Malte", "Und ist sie allein gefahren?", "And did she go alone?"],
+        ["Amaka", "Ja, ohne ihren Mann. Er fährt nicht gern Fahrrad. Er ist mit dem Flugzeug nach Rom gekommen, und sie haben dort zusammen gefeiert.", "Yes, without her husband. He doesn't like cycling. He flew to Rome, and they celebrated there together."],
+        ["Malte", "Toll! Das zeigt: Man ist nie zu alt für seine Träume.", "Great! It shows you're never too old for your dreams."]
+      ],
+      glossary: [["Hör mal!", "Listen!"], ["mit siebzig Jahren", "at (the age of) seventy"], ["Sie wollte …", "She wanted …"], ["schon immer", "always (all along)"], ["allein", "alone"], ["der Traum", "the dream"]]
+    },
+    {
+      id: "d5", n: 5, title: "My big dream", titleFr: "Im Proberaum · Ich will auf die Bühne!",
+      note: "Malte plays guitar in a band. He talks to Amaka about their plans. Listen to the contrast between [[wollen]] and [[möchte]].",
+      scene: "spectacle", people: { "Malte": "m2", "Amaka": "f4" },
+      lines: [
+        ["Amaka", "Eure Band ist richtig gut! Was wollt ihr erreichen?", "Your band is really good! What do you want to achieve?"],
+        ["Malte", "Wir wollen nächstes Jahr ein Album aufnehmen. Und wir wollen auf großen Festivals spielen.", "We want to record an album next year. And we want to play at big festivals."],
+        ["Amaka", "Wollt ihr Popstars werden?", "Do you want to become pop stars?"],
+        ["Malte", "Nein, berühmt sein ist nicht so wichtig. Aber ich will von der Musik leben, ohne Büro und ohne Chef!", "No, being famous isn't that important. But I want to live from music, without an office and without a boss!"],
+        ["Amaka", "Und jetzt? Was möchtest du jetzt?", "And now? What would you like now?"],
+        ["Malte", "Jetzt möchte ich ein Bier. Und dann spielen wir noch ein Lied für dich!", "Now I'd like a beer. And then we'll play one more song for you!"]
+      ],
+      glossary: [["erreichen", "to achieve"], ["ein Album aufnehmen", "to record an album"], ["berühmt", "famous"], ["wichtig", "important"], ["von der Musik leben", "to live from music"], ["das Lied", "the song"]]
+    }
+  ],
+
+  vocab: [
+    { t: "der Wunsch", pl: "die Wünsche", g: "m", en: "the wish", pic: "🌠", cat: "Wünsche und Pläne" },
+    { t: "der Traum", pl: "die Träume", g: "m", en: "the dream", pic: "💭", cat: "Wünsche und Pläne" },
+    { t: "der Plan", pl: "die Pläne", g: "m", en: "the plan", pic: "🗺️", cat: "Wünsche und Pläne" },
+    { t: "das Ziel", pl: "die Ziele", g: "n", en: "the goal", pic: "🎯", cat: "Wünsche und Pläne" },
+    { t: "der Vorsatz", pl: "die Vorsätze", g: "m", en: "the resolution", pic: "📝", cat: "Wünsche und Pläne", note: "[[gute Vorsätze]] (for New Year)" },
+    { t: "die Zukunft", g: "f", en: "the future", pic: "🔮", cat: "Wünsche und Pläne", note: "[[in der Zukunft]]" },
+    { t: "die Weltreise", pl: "die Weltreisen", g: "f", en: "the world trip", pic: "🌍", cat: "Wünsche und Pläne" },
+    { t: "der Führerschein", pl: "die Führerscheine", g: "m", en: "the driving licence", pic: "🪪", cat: "Wünsche und Pläne" },
+    { t: "die Prüfung", pl: "die Prüfungen", g: "f", en: "the exam", pic: "📝", cat: "Wünsche und Pläne", note: "[[eine Prüfung machen / schaffen]]" },
+    { t: "der Beruf", pl: "die Berufe", g: "m", en: "the job, profession", pic: "💼", cat: "Traumberufe", note: "[[der Traumberuf]]" },
+    { t: "der Tierarzt", pl: "die Tierärzte", g: "m", en: "the vet", pic: "🐶", cat: "Traumberufe", note: "[[die Tierärztin]]" },
+    { t: "der Architekt", pl: "die Architekten", g: "m", en: "the architect", pic: "📐", cat: "Traumberufe", note: "[[die Architektin]]" },
+    { t: "der Pilot", pl: "die Piloten", g: "m", en: "the pilot", pic: "👨‍✈️", cat: "Traumberufe", note: "[[die Pilotin]]" },
+    { t: "der Sänger", pl: "die Sänger", g: "m", en: "the singer", pic: "🎤", cat: "Traumberufe", note: "[[die Sängerin]]" },
+    { t: "der Fußballspieler", pl: "die Fußballspieler", g: "m", en: "the footballer", pic: "⚽", cat: "Traumberufe" },
+    { t: "der Astronaut", pl: "die Astronauten", g: "m", en: "the astronaut", pic: "👩‍🚀", cat: "Traumberufe", note: "[[die Astronautin]]" },
+    { t: "die Band", pl: "die Bands", g: "f", en: "the band", pic: "🎸", cat: "Traumberufe" },
+    { t: "das Lied", pl: "die Lieder", g: "n", en: "the song", pic: "🎶", cat: "Traumberufe" },
+    { t: "die Bühne", pl: "die Bühnen", g: "f", en: "the stage", pic: "🎭", cat: "Traumberufe" },
+    { t: "wollen", en: "to want (to)", pic: "💪", cat: "Verben", note: "[[ich will]], [[du willst]], [[er will]]" },
+    { t: "werden", en: "to become", pic: "🦋", cat: "Verben", note: "[[du wirst]], [[er wird]]" },
+    { t: "reisen", en: "to travel", pic: "🧳", cat: "Verben" },
+    { t: "bauen", en: "to build", pic: "🏗️", cat: "Verben" },
+    { t: "lernen", en: "to learn", pic: "📚", cat: "Verben" },
+    { t: "schaffen", en: "to manage, achieve", pic: "🏆", cat: "Verben", note: "[[Du schaffst das!]]" },
+    { t: "gewinnen", en: "to win", pic: "🥇", cat: "Verben" },
+    { t: "berühmt", en: "famous", pic: "🌟", cat: "Adjektive" },
+    { t: "reich", en: "rich", pic: "💰", cat: "Adjektive" },
+    { t: "glücklich", en: "happy", pic: "😊", cat: "Adjektive" },
+    { t: "wichtig", en: "important", pic: "❗", cat: "Adjektive" },
+    { t: "gesund", en: "healthy", pic: "🍏", cat: "Adjektive" },
+    { t: "nächstes Jahr", en: "next year", pic: "➡️", cat: "Zukunft" },
+    { t: "später", en: "later", pic: "⏩", cat: "Zukunft" },
+    { t: "einmal", en: "once, one day", pic: "1️⃣", cat: "Zukunft", note: "[[Ich will einmal nach Japan.]]" },
+    { t: "mit", en: "with (+ Dativ)", pic: "🤝", cat: "Präpositionen" },
+    { t: "ohne", en: "without (+ Akkusativ)", pic: "🚫", cat: "Präpositionen" }
+  ],
+
+  grammar: [
+    {
+      id: "g-wollen",
+      title: "The modal verb [[wollen]]: [[Ich will Tierärztin werden.]]",
+      body: [
+        "[[wollen]] = to want (to), to plan to. Like all modal verbs: no ending in [[ich]] and [[er]] ([[ich will]], [[er will]]), and the vowel changes in the singular ([[i]]) but not the plural ([[o]]).",
+        "Satzklammer: [[wollen]] in position 2, infinitive at the end: [[Ich <b>will</b> nächstes Jahr den Führerschein <b>machen</b>.]] · [[<b>Willst</b> du nach Japan <b>zurückgehen</b>?]]",
+        "With a noun alone it's possible too, but more direct: [[Ich will ein Eis!]] (a child). Careful: German [[will]] ≠ English ‘will’! [[Ich will reisen.]] = I <b>want</b> to travel."
+      ],
+      info: [
+        { type: "conj", title: "💪 wollen · tap a form · quiz me", verbs: [
+          { inf: "wollen", en: "to want (to)", forms: ["ich |will", "du |willst", "er |will", "wir |wollen", "ihr |wollt", "sie |wollen"] },
+          { inf: "werden", en: "to become", forms: ["ich |werde", "du |wirst", "er |wird", "wir |werden", "ihr |werdet", "sie |werden"] }
+        ], note: "Modal verbs you know: [[können]] (L7), [[möchte]] (L9), [[wollen]] (L17). Next: [[sollen]] (L18), [[müssen]], [[dürfen]] (L21)." },
+        { type: "sk", title: "🧱 wollen + infinitive at the end", rows: [
+          { parts: [["Ich", "p1"], ["will", "v"], ["Tierärztin", "mf"], ["werden.", "end"]], en: "I want to be a vet." },
+          { parts: [["Nächstes Jahr", "p1"], ["will", "v"], ["Jonas den Führerschein", "mf"], ["machen.", "end"]], en: "Next year Jonas wants to take his driving test." },
+          { parts: [["Was", "p1"], ["willst", "v"], ["du später", "mf"], ["werden?", "end"]], en: "What do you want to be later?" },
+          { parts: [["Wollt", "v"], ["ihr ein Album", "mf"], ["aufnehmen?", "end"]], en: "Do you want to record an album?" }
+        ], note: "Separable verbs stay in one piece at the end: [[aufnehmen]], [[zurückgehen]]." }
+      ],
+      widget: {
+        type: "combo", label: "Who wants what? · pick a person and a dream",
+        rows: [{ k: "ich", label: "ich" }, { k: "du", label: "du (Frage)" }, { k: "selin", label: "Selin" }, { k: "wir", label: "wir" }],
+        cols: [{ k: "reise", label: "🌍 eine Weltreise machen" }, { k: "beruf", label: "🐶 Tierärztin werden" }, { k: "fs", label: "🪪 den Führerschein machen" }],
+        out: {
+          "ich|reise": ["Ich will eine Weltreise machen.", "I want to go on a world trip.", "ich <b>will</b> (no ending)"], "ich|beruf": ["Ich will Tierärztin werden.", "I want to become a vet."], "ich|fs": ["Ich will den Führerschein machen.", "I want to take my driving test."],
+          "du|reise": ["Willst du eine Weltreise machen?", "Do you want to travel round the world?", "du <b>willst</b>"], "du|beruf": ["Willst du Tierärztin werden?", "Do you want to be a vet?"], "du|fs": ["Willst du den Führerschein machen?", "Do you want to get your licence?"],
+          "selin|reise": ["Selin will eine Weltreise machen.", "Selin wants to travel the world."], "selin|beruf": ["Selin will Tierärztin werden.", "Selin wants to be a vet.", "er / sie <b>will</b> (= ich)"], "selin|fs": ["Selin will den Führerschein machen.", "Selin wants to get her licence."],
+          "wir|reise": ["Wir wollen eine Weltreise machen.", "We want to go round the world.", "plural: <b>wollen</b>"], "wir|beruf": ["Wir wollen Tierärzte werden.", "We want to be vets."], "wir|fs": ["Wir wollen den Führerschein machen.", "We want to take our driving test."]
+        }
+      }
+    },
+    {
+      id: "g-wollen-moechte",
+      title: "[[wollen]] or [[möchte]]? · will and plan vs polite wish",
+      body: [
+        "[[wollen]] expresses a strong wish, a decision or a plan: [[Ich will Popstar werden.]] · [[Wir wollen im Sommer an die Ostsee.]]",
+        "[[möchte]] is a softer, polite wish, especially when you ask for something: [[Ich möchte einen Kaffee, bitte.]] In a shop or café, [[Ich will …]] sounds rude!",
+        "Past: [[wollen]] → [[wollte]]: [[Sie wollte das schon immer machen.]] (more in Lektion 19)."
+      ],
+      info: [
+        { type: "compare", title: "💪 wollen or 🙏 möchte?", cols: [
+          { head: "wollen", en: "will, plan, decision", color: "#d0263d", pic: "💪", lines: [["Ich will Ärztin werden.", "I want to be a doctor."], ["Wir wollen nächstes Jahr heiraten.", "We want to get married next year."], ["Ich will das nicht!", "I don't want that!"]] },
+          { head: "möchte", en: "polite wish, request", color: "#0f7b6c", pic: "🙏", lines: [["Ich möchte einen Tee, bitte.", "I'd like a tea, please."], ["Möchten Sie noch etwas?", "Would you like anything else?"], ["Ich möchte gern Ärztin werden.", "I'd like to be a doctor."]] }
+        ], note: "In the café: [[Ich möchte …]], never [[Ich will …]]." },
+        { type: "timeline", title: "🔮 Talking about the future", ends: ["jetzt", "bald", "später"], items: [
+          { x: 8, fr: "heute Abend", en: "this evening", pic: "🌆" }, { x: 26, fr: "nächste Woche", en: "next week", pic: "📅" }, { x: 44, fr: "nächsten Monat", en: "next month", pic: "🗓️" },
+          { x: 62, fr: "nächstes Jahr", en: "next year", pic: "🎆" }, { x: 80, fr: "in fünf Jahren", en: "in five years", pic: "🖐️" }, { x: 96, fr: "später einmal", en: "one day", pic: "🌠" }
+        ], note: "German usually talks about the future with the <b>present tense</b> + a time word: [[Nächstes Jahr mache ich den Führerschein.]]" }
+      ],
+      widget: {
+        type: "sort", label: "Which fits better: wollen or möchte?",
+        cols: [{ k: "w", label: "💪 wollen (plan / will)", color: "#d0263d" }, { k: "m", label: "🙏 möchte (polite)", color: "#0f7b6c" }],
+        items: [{ t: "Ich ___ einen Kaffee, bitte.", k: "m" }, { t: "Nächstes Jahr ___ ich heiraten.", k: "w" }, { t: "___ Sie noch Wasser?", k: "m" }, { t: "Ich ___ Popstar werden!", k: "w" }, { t: "Ich ___ ein Doppelzimmer, bitte.", k: "m" }, { t: "Wir ___ ein Album aufnehmen.", k: "w" }]
+      }
+    },
+    {
+      id: "g-mit-ohne",
+      title: "[[mit]] + Dativ · [[ohne]] + Akkusativ",
+      body: [
+        "[[mit]] always takes the <b>Dativ</b>: [[mit meinem Bruder]] (der), [[mit meiner Schwester]] (die), [[mit dem Kind]] (das), [[mit meinen Freunden]] (Pl. + -n). Also for transport (L10): [[mit dem Zug]], [[mit der U-Bahn]].",
+        "[[ohne]] always takes the <b>Akkusativ</b>: [[ohne meinen Bruder]] (der → <b>-en</b>!), [[ohne meine Schwester]], [[ohne das Kind]], [[ohne meine Freunde]].",
+        "Often without an article: [[mit Milch]], [[ohne Zucker]], [[mit Frühstück]], [[ohne Stress]]. Pronouns: [[mit mir]], [[mit dir]] (Dativ) · [[ohne mich]], [[ohne dich]] (Akkusativ)."
+      ],
+      info: [
+        { type: "compare", title: "🤝 mit (Dativ) · 🚫 ohne (Akkusativ)", cols: [
+          { head: "mit + Dativ", color: "#2f6db5", pic: "🤝", lines: [["mit meinem Freund", "with my boyfriend (der)"], ["mit meiner Mutter", "with my mother (die)"], ["mit dem Baby", "with the baby (das)"], ["mit meinen Eltern", "with my parents (Pl.)"], ["mit mir", "with me"]] },
+          { head: "ohne + Akkusativ", color: "#d0263d", pic: "🚫", lines: [["ohne meinen Freund", "without my boyfriend (der)"], ["ohne meine Mutter", "without my mother (die)"], ["ohne das Baby", "without the baby (das)"], ["ohne meine Eltern", "without my parents (Pl.)"], ["ohne mich", "without me"]] }
+        ], note: "Easiest way to remember: learn two chunks by heart, [[mit dem Zug]] (Dativ) and [[ohne mich]] (Akkusativ)." }
+      ],
+      widget: {
+        type: "combo", label: "mit or ohne? · pick a preposition and a person",
+        rows: [{ k: "mit", label: "🤝 mit (+ Dativ)" }, { k: "ohne", label: "🚫 ohne (+ Akk.)" }],
+        cols: [{ k: "bruder", label: "👦 mein Bruder (der)" }, { k: "schwester", label: "👧 meine Schwester (die)" }, { k: "kind", label: "👶 das Kind" }, { k: "eltern", label: "👫 meine Eltern (Pl.)" }, { k: "ich", label: "🙋 ich" }],
+        out: {
+          "mit|bruder": ["Ich fahre mit meinem Bruder.", "I'm going with my brother.", "der → mein<b>em</b> (Dativ)"], "mit|schwester": ["Ich fahre mit meiner Schwester.", "I'm going with my sister.", "die → mein<b>er</b>"], "mit|kind": ["Ich fahre mit dem Kind.", "I'm going with the child.", "das → d<b>em</b>"], "mit|eltern": ["Ich fahre mit meinen Eltern.", "I'm going with my parents.", "Pl. → mein<b>en</b> + -n"], "mit|ich": ["Kommst du mit mir?", "Are you coming with me?", "ich → <b>mir</b>"],
+          "ohne|bruder": ["Ich fahre ohne meinen Bruder.", "I'm going without my brother.", "der → mein<b>en</b> (Akkusativ)"], "ohne|schwester": ["Ich fahre ohne meine Schwester.", "I'm going without my sister.", "die → mein<b>e</b>"], "ohne|kind": ["Ich fahre ohne das Kind.", "I'm going without the child."], "ohne|eltern": ["Ich fahre ohne meine Eltern.", "I'm going without my parents."], "ohne|ich": ["Fahrt ihr ohne mich?", "Are you going without me?", "ich → <b>mich</b>"]
+        }
+      }
+    }
+  ],
+
+  expressions: [
+    { fn: "Wünsche äußern", fnEn: "expressing wishes", icon: "🌠", items: [
+      ["Ich will (später einmal) … werden.", "I want to be … (one day).", "std", true],
+      ["Mein Traum ist …", "My dream is …", "std", true],
+      ["Ich möchte gern …", "I'd like to …", "std", true],
+      ["Das wollte ich schon immer machen.", "I've always wanted to do that.", "std"]
+    ] },
+    { fn: "Über Pläne sprechen", fnEn: "talking about plans", icon: "🗺️", items: [
+      ["Was willst du nächstes Jahr machen?", "What do you want to do next year?", "du", true],
+      ["Was sind Ihre Pläne für die Zukunft?", "What are your plans for the future?", "sie"],
+      ["Nächstes Jahr will ich …", "Next year I want to …", "std", true],
+      ["Das weiß ich noch nicht.", "I don't know yet.", "std", true],
+      ["Vielleicht …", "Maybe …", "std"]
+    ] },
+    { fn: "Reagieren", fnEn: "reacting", icon: "👏", items: [
+      ["Toll! Viel Glück!", "Great! Good luck!", "std", true],
+      ["Du schaffst das!", "You can do it!", "du", true],
+      ["Wirklich? Warum?", "Really? Why?", "std"]
+    ] }
+  ],
+
+  sounds: {
+    intro: "German <b>w</b> is always [v]: [[wollen]], [[will]], [[der Wunsch]], [[werden]]. And the <b>i</b> in [[will]], [[willst]] is short; the <b>o</b> in [[wollen]] is short too.",
+    letters: [
+      { l: "w", name: "[v] · wollen", tip: "Top teeth on the lower lip, like English v: [[wollen]], [[wichtig]], [[die Weltreise]], [[der Wunsch]].", ex: ["wollen", "wichtig", "die Weltreise", "der Wunsch"] },
+      { l: "i (short)", name: "[ɪ] · will", tip: "Short and relaxed, like ‘bit’: [[will]], [[willst]], [[mit]], [[wichtig]].", ex: ["ich will", "du willst", "mit", "wichtig"] },
+      { l: "ü / ü", name: "Wunsch → Wünsche", tip: "Plurals with Umlaut: [[der Wunsch]] → [[die Wünsche]], [[der Traum]] → [[die Träume]], [[der Plan]] → [[die Pläne]].", ex: ["die Wünsche", "die Träume", "die Pläne", "die Vorsätze"] }
+    ],
+    pairs: [
+      { a: ["Ich will.", "I want to."], b: ["Ich will nicht.", "I don't want to."], note: "" },
+      { a: ["mit mir", "with me"], b: ["ohne mich", "without me"], note: "Dat / Akk" },
+      { a: ["der Traum", "the dream"], b: ["die Träume", "the dreams"], note: "au / äu" },
+      { a: ["er will", "he wants"], b: ["er wird", "he becomes"], note: "will / wird" },
+      { a: ["mit meinem Bruder", "with my brother"], b: ["ohne meinen Bruder", "without my brother"], note: "-em / -en" }
+    ]
+  },
+  classify: {
+    label: "👂 mit oder ohne?", q: "Listen: is it with (mit) or without (ohne)?",
+    options: ["🤝 mit", "🚫 ohne"],
+    items: [{ say: "Ich trinke Kaffee ohne Zucker.", a: 1 }, { say: "Ein Zimmer mit Frühstück, bitte.", a: 0 }, { say: "Sie fährt ohne ihren Mann.", a: 1 }, { say: "Ich komme mit meiner Schwester.", a: 0 }, { say: "Wir fahren mit dem Zug.", a: 0 }, { say: "Ohne dich ist es langweilig.", a: 1 }, { say: "Er lebt ohne Handy.", a: 1 }, { say: "Kommst du mit mir?", a: 0 }]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Selin will Tierärztin werden.", ok: true },
+    { type: "mcq", tag: "Dialog 1", q: "Was will Yuki werden?", options: ["Architektin", "Tierärztin", "Lehrerin"], answer: 0 },
+    { type: "tf", tag: "Dialog 2", s: "Jonas kann schon Auto fahren.", ok: false, explain: "Er will den Führerschein machen." },
+    { type: "mcq", tag: "Dialog 2", q: "Was will Tomás eröffnen?", options: ["ein Restaurant", "eine Bar", "eine Sprachschule"], answer: 0 },
+    { type: "tf", tag: "Dialog 3", s: "Emre fährt mit seinen Eltern nach Rügen.", ok: false, explain: "« Meine Eltern fahren ohne mich. »" },
+    { type: "mcq", tag: "Dialog 4", q: "Wie ist die Frau aus Dresden nach Rom gekommen?", options: ["mit dem Fahrrad", "mit dem Flugzeug", "mit dem Zug"], answer: 0 },
+    { type: "tf", tag: "Dialog 5", s: "Malte will berühmt werden.", ok: false, explain: "« Berühmt sein ist nicht so wichtig. »" },
+    { type: "fill", tag: "wollen", sentence: "Ich ___ nach Australien reisen.", options: ["will", "wolle", "willst"], answer: 0 },
+    { type: "fill", tag: "wollen", sentence: "Was ___ du später werden?", options: ["willst", "wollst", "will"], answer: 0 },
+    { type: "fill", tag: "wollen", sentence: "Malte ___ von der Musik leben.", options: ["will", "willt", "wollt"], answer: 0 },
+    { type: "fill", tag: "wollen", sentence: "___ ihr im Sommer an die Ostsee fahren?", options: ["Wollt", "Wollen", "Willt"], answer: 0 },
+    { type: "fill", tag: "wollen / möchte", sentence: "Im Café: Ich ___ einen Tee, bitte.", options: ["möchte", "will", "wolle"], answer: 0 },
+    { type: "fill", tag: "mit", sentence: "Ich fahre mit ___ Freundin nach Wien.", options: ["meiner", "meine", "meinem"], answer: 0 },
+    { type: "fill", tag: "mit", sentence: "Wir wohnen mit ___ Hund zusammen.", options: ["unserem", "unseren", "unser"], answer: 0 },
+    { type: "fill", tag: "ohne", sentence: "Er fährt ohne ___ Bruder.", options: ["seinen", "seinem", "sein"], answer: 0 },
+    { type: "fill", tag: "ohne", sentence: "Fahrt ihr ohne ___?", options: ["mich", "mir", "ich"], answer: 0 },
+    { type: "type", tag: "wollen", q: "Make a sentence: Lisa / wollen / mehr Sport machen", answers: ["Lisa will mehr Sport machen."] },
+    { type: "type", tag: "mit", q: "with my parents = mit ___", answers: ["meinen Eltern", "mit meinen Eltern"] },
+    { type: "reply", tag: "Pläne", prompt: "Was willst du nächstes Jahr machen?", options: ["Ich will den Führerschein machen.", "Ich habe den Führerschein gemacht.", "Ich will nächstes Jahr."], answer: 0 },
+    { type: "reply", tag: "Reagieren", prompt: "Ich will die B1-Prüfung schaffen!", options: ["Du schaffst das! Viel Glück!", "Gute Besserung!", "Guten Appetit!"], answer: 0 },
+    { type: "order", tag: "Bilden Sie den Satz", en: "I want to become a pilot.", words: ["Ich", "will", "Pilotin", "werden."] },
+    { type: "order", tag: "Bilden Sie den Satz", en: "Next year we want to travel round the world.", words: ["Nächstes", "Jahr", "wollen", "wir", "eine", "Weltreise", "machen."] },
+    { type: "mcq", tag: "Wortschatz", q: "Plural: der Traum → die …", options: ["Träume", "Traume", "Träumen"], answer: 0 },
+    { type: "mcq", tag: "Wortschatz", q: "« Ich will » in English is …", options: ["I want (to)", "I will", "I would"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What does the man want?", say: "Ich will endlich mal Urlaub machen, zwei Wochen ohne Handy und ohne Computer.", options: ["a holiday without phone and computer", "a new phone", "a new job"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "Who is the woman going with?", say: "Im August fahre ich mit meiner Schwester nach Italien. Mein Mann bleibt zu Hause.", options: ["her sister", "her husband", "her mother"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "🌠 Träume und Pläne", brief: "A new classmate asks about your plans and dreams.", memo: ["Ich will … werden / machen.", "Nächstes Jahr …", "Mein Traum ist …", "mit / ohne …"], partner: "f2", you: "m3",
+      turns: [
+        { them: "Was willst du nächstes Jahr machen?", themEn: "What do you want to do next year?", hint: "You want to do the A2 exam.", you: "Nächstes Jahr will ich die A2-Prüfung machen.", youEn: "Next year I want to do the A2 exam." },
+        { them: "Super! Und was ist dein großer Traum?", themEn: "Great! And what's your big dream?", hint: "Your dream is a trip round the world.", you: "Mein Traum ist eine Weltreise.", youEn: "My dream is a trip round the world." },
+        { them: "Allein oder mit deiner Familie?", themEn: "Alone or with your family?", hint: "With your wife, without the children!", you: "Mit meiner Frau, ohne die Kinder!", youEn: "With my wife, without the children!" }
+      ] },
+    { title: "🧳 Im Reisebüro", brief: "Book a short trip as a present for a friend.", memo: ["Ich will … schenken.", "mit Frühstück / ohne …", "mit dem Zug"], partner: "f3", you: "f4",
+      turns: [
+        { them: "Guten Tag! Wie kann ich Ihnen helfen?", themEn: "Hello! How can I help you?", hint: "You want to give your friend a trip to Vienna.", you: "Ich will meiner Freundin eine Reise nach Wien schenken.", youEn: "I want to give my friend a trip to Vienna." },
+        { them: "Wie schön! Mit dem Zug oder mit dem Flugzeug?", themEn: "How lovely! By train or by plane?", hint: "By train.", you: "Mit dem Zug, bitte.", youEn: "By train, please." },
+        { them: "Und das Hotel mit oder ohne Frühstück?", themEn: "And the hotel with or without breakfast?", hint: "With breakfast.", you: "Mit Frühstück, bitte.", youEn: "With breakfast, please." }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Unser Wunschbaum", intro: "Make a class wish tree: everyone writes wishes on paper leaves and hangs them on a drawn or real tree.",
+      steps: [["Vorbereitung", ["Draw a big tree or bring a branch.", "Cut out paper leaves."]], ["Durchführung", ["Write 3 wishes: one for you, one for your family, one for the world: [[Ich will …]] · [[Ich möchte …]] · [[Mein Wunsch für die Welt: …]]", "Use mit / ohne at least once: [[ein Leben ohne Stress]]."]], ["Präsentation", ["Read the leaves aloud (anonymously). The class guesses who wrote them.", "Which wishes are the same for many people?"]]],
+      phrases: ["Ich will …", "Ich möchte gern …", "Mein Wunsch ist …", "… mit … / ohne …"],
+      model: { type: "card", style: "label", caption: "🌳 Leaves from the class wish tree · tap a leaf", title: "UNSER WUNSCHBAUM", sub: "Kurs A1.2 · Leipzig", rows: [["🍃", "Ich will gut Deutsch sprechen.", "Ich will gut Deutsch sprechen."], ["🍃", "Ich möchte meine Familie in Lagos besuchen.", "Ich möchte meine Familie in Lagos besuchen."], ["🍃", "Ich will ein Restaurant eröffnen.", "Ich will ein Restaurant eröffnen."], ["🍃", "Ein Leben ohne Stress und mit viel Musik!", "Ein Leben ohne Stress und mit viel Musik!"], ["🍃", "Frieden für alle Menschen.", "Frieden für alle Menschen."]], foot: "🌍 Wünsche für die Welt" } }
+  ],
+  pruefung: {
+    skill: "Sprechen, Teil 2", title: "Goethe A1 speaking part 2: asking and answering on a topic",
+    about: "In <b>Sprechen Teil 2</b> you get a card with a <b>topic</b> (e.g. <i>Wochenende</i>, <i>Urlaub</i>, <i>Pläne</i>) and a <b>key word</b>. You ask another candidate a question with that word; they answer. Then it's your turn to answer.",
+    tips: ["Make a full question with a W-word or a yes/no question: [[Was willst du am Wochenende machen?]]", "Answer in one or two full sentences.", "If the key word is a noun, use it in the question: <i>Reise?</i> → [[Wohin willst du reisen?]]"],
+    docs: [{ type: "card", style: "label", caption: "🃏 Example cards · Thema: Pläne", title: "THEMA: PLÄNE", sub: "Ask a question with the word", rows: [["Karte 1", "Sommer?"], ["Karte 2", "Beruf?"], ["Karte 3", "Reise?"], ["Karte 4", "Sprachen?"]] }],
+    items: [
+      { type: "mcq", q: "Card « Sommer? » — a good question:", options: ["Was willst du im Sommer machen?", "Sommer, was?", "Wann ist Sommer machen?"], answer: 0 },
+      { type: "mcq", q: "Card « Beruf? » — a good question:", options: ["Was willst du später von Beruf werden?", "Beruf du willst?", "Was ist Beruf?"], answer: 0 },
+      { type: "mcq", q: "Card « Reise? » — a good answer to « Wohin willst du reisen? »:", options: ["Ich will nach Kanada reisen.", "Ja, Reise.", "Ich bin gereist Kanada."], answer: 0 },
+      { type: "mcq", q: "Card « Sprachen? » — a good question:", options: ["Welche Sprachen willst du noch lernen?", "Sprachen willst?", "Was Sprachen du?"], answer: 0 }
+    ]
+  },
+  spiel: {
+    title: "Traumberufe · who wants to be what?",
+    intro: "Read the clue: which dream job is it?",
+    items: [
+      { type: "mcq", q: "Ich will Tiere gesund machen.", options: ["Tierärztin", "Pilotin", "Sängerin"], answer: 0 },
+      { type: "mcq", q: "Ich will Häuser planen und bauen.", options: ["Architekt", "Koch", "Lehrer"], answer: 0 },
+      { type: "mcq", q: "Ich will ins All fliegen.", options: ["Astronautin", "Fußballspielerin", "Friseurin"], answer: 0 },
+      { type: "mcq", q: "Ich will auf der Bühne singen.", options: ["Sänger", "Pilot", "Tierarzt"], answer: 0 },
+      { type: "mcq", q: "Ich will ein Flugzeug fliegen.", options: ["Pilotin", "Astronautin", "Architektin"], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "bars", title: "📊 Dream jobs of children in Germany (example survey)", unit: " %", items: [
+      { fr: "Tierärztin / Tierarzt", en: "vet", v: 14, pic: "🐶" }, { fr: "Fußballspieler/in", en: "footballer", v: 12, pic: "⚽" }, { fr: "Lehrer/in", en: "teacher", v: 10, pic: "👩‍🏫" },
+      { fr: "Polizist/in", en: "police officer", v: 9, pic: "👮" }, { fr: "Ärztin / Arzt", en: "doctor", v: 8, pic: "🩺" }, { fr: "YouTuber/in", en: "YouTuber", v: 6, pic: "📹" }
+    ], source: "Illustrative figures inspired by typical children's surveys; results differ from survey to survey.", note: "Ask your class: [[Was wolltest du als Kind werden?]]" }
+  ],
+  culture: [
+    { icon: "🎆", kind: "Landeskunde", t: "Gute Vorsätze", d: "At New Year many Germans make <b>gute Vorsätze</b>: more sport, healthier food, less stress, less screen time. Surveys every year show that ‘less stress’ is a top resolution: and that many people have given up by February!" },
+    { icon: "🎓", kind: "Landeskunde", t: "Ausbildung oder Studium?", d: "After school, about half of young Germans do an <b>Ausbildung</b> (vocational training: part school, part company) instead of going to university. Nurses, mechanics, bank clerks and cooks all train this way: the ‘dual system’ is a model for many countries." },
+    { icon: "🌳", kind: "Übrigens", t: "Wunschbäume", d: "Wish trees, where people hang their wishes on ribbons or paper, are found at festivals, churches and in parks. In Japan they're part of <b>Tanabata</b>: Yuki knows them well!" },
+    { icon: "🇦🇹", kind: "D-A-CH", t: "Matura und Matur", d: "The final school exam is the <b>Abitur</b> (Abi) in Germany, the <b>Matura</b> in Austria and the <b>Matur / Maturität</b> in Switzerland." },
+    { icon: "🙃", kind: "Klischee?", t: "« Germans plan everything for years. »", d: "Many do like plans and long-term goals (savings, career). But spontaneous dreams are just as common: think of the many Germans who take a <b>Sabbatical</b> or a world trip after school (<b>Work and Travel</b>)." }
+  ],
+  tips: [
+    { icon: "⚠️", t: "will ≠ will", d: "German [[ich will]] = I <b>want</b>. For the future, use the present: [[Morgen fahre ich.]]" },
+    { icon: "🤝", t: "mit → Dativ", d: "[[mit dem Zug]], [[mit meiner Mutter]], [[mit mir]]." },
+    { icon: "🚫", t: "ohne → Akkusativ", d: "[[ohne meinen Bruder]], [[ohne mich]], [[ohne Zucker]]." }
+  ],
+  mistakes: [
+    ["Ich wille reisen.", "Ich will reisen.", "ich will (no ending)"],
+    ["Er willt Arzt werden.", "Er will Arzt werden.", "er will"],
+    ["Ich will werden Pilot.", "Ich will Pilot werden.", "infinitive at the end"],
+    ["Ich will einen Kaffee. (ordering)", "Ich möchte einen Kaffee, bitte.", "polite: möchte"],
+    ["Ich will morgen kommen. (= I will)", "Ich komme morgen.", "future: present tense"],
+    ["mit meine Mutter", "mit meiner Mutter", "mit + Dativ"],
+    ["ohne meinem Bruder", "ohne meinen Bruder", "ohne + Akkusativ"],
+    ["Kommst du mit mich?", "Kommst du mit mir?", "mit + Dativ: mir"]
+  ]
+});
+</script><script>// Lektion 18 · Gute Besserung! (Menschen A1, Modul 6, book pp. 99–102: Gesundheit und Krankheit)
+// Topic: parts of the body · describing pain and illness · at the doctor's · giving advice · a health guide
+// Grammar: the imperative with Sie · the modal verb sollen
+// Dialogues, characters and exercises are original, built on the book's topic, communication goals, grammar and vocabulary.
+LESSONS.push({
+  id: "l18", rubrique: 6, num: 18,
+  title: "Get well soon!",
+  titleFr: "Gute Besserung!",
+  pages: "Book pp. 99–102 · Gesundheit und Krankheit",
+  opener: { fr: "Was fehlt Ihnen denn? — Mein Hals tut weh und ich habe Fieber. — Bleiben Sie im Bett und trinken Sie viel Tee!", en: "What's the matter? — My throat hurts and I have a temperature. — Stay in bed and drink lots of tea!" },
+  hero: { scene: "medecin", staff: "Dr. Klein", people: { "Dr. Klein": "m6", "Tomás": "m1" } },
+  situations: [
+    ["🧍", "Der Körper", "the body: [[der Kopf]], [[der Hals]], [[der Bauch]], [[der Rücken]], [[das Bein]], [[die Hand]]…"],
+    ["🤒", "Krank sein", "[[Mein Kopf tut weh.]] · [[Ich habe Fieber / Husten / Schnupfen.]] · [[Ich bin erkältet.]]"],
+    ["🩺", "Beim Arzt", "[[Was fehlt Ihnen?]] · [[Seit wann haben Sie Schmerzen?]] · [[Ich schreibe Sie krank.]]"],
+    ["💊", "Ratschläge", "advice: [[Trinken Sie viel Wasser!]] · [[Du sollst im Bett bleiben.]] · [[Nehmen Sie die Tabletten dreimal am Tag.]]"],
+    ["🍵", "Hausmittel", "home remedies: tea with honey, chicken soup, a walk in the fresh air"]
+  ],
+  goals: [
+    "Name parts of the body with their articles and plurals",
+    "Say what hurts: [[Mein Rücken tut weh.]] · [[Meine Füße tun weh.]] · [[Ich habe Kopfschmerzen.]]",
+    "Describe common illnesses: [[Ich habe Fieber.]] · [[Ich habe eine Erkältung.]] · [[Mir ist schlecht.]]",
+    "Understand the doctor and make an appointment at a practice",
+    "Give advice with the Sie-imperative: [[Gehen Sie zum Arzt!]] · [[Bleiben Sie zu Hause!]] · [[Nehmen Sie doch …!]]",
+    "Report advice with [[sollen]]: [[Der Arzt sagt, ich soll viel schlafen.]]"
+  ],
+  glance: [
+    ["🗣️", "Kommunikation", "describing pain · at the doctor's · giving and reporting advice · get-well wishes"],
+    ["🧩", "Grammatik", "Imperativ (Sie) · Modalverb sollen · weh tun (singular / plural)"],
+    ["🗂️", "Wortschatz", "body parts · illnesses · medicine · the doctor's practice"],
+    ["🔊", "Aussprache", "the ‘ch’ in Bauch vs ich · long and short vowels: Fuß / Fluss"],
+    ["⭐", "The phrase to learn first", "[[Was fehlt dir? — Ich habe Kopfschmerzen. — Oh, gute Besserung!]]"]
+  ],
+
+  dialogues: [
+    {
+      id: "d1", n: 1, title: "I don't feel well", titleFr: "Im Kurs · Mir geht es nicht gut",
+      note: "Tomás comes to class looking ill. Listen to [[tut weh]] / [[tun weh]], and to Frau Lorenz's advice in the imperative.",
+      scene: "classe", staff: "Frau Lorenz", people: { "Frau Lorenz": "f3", "Tomás": "m1", "Yuki": "f2" },
+      lines: [
+        ["Yuki", "Tomás, du siehst aber nicht gut aus! Was ist los?", "Tomás, you don't look well! What's up?"],
+        ["Tomás", "Mir geht es nicht gut. Mein Kopf tut weh, und mein Hals auch.", "I don't feel well. My head hurts, and my throat too."],
+        ["Frau Lorenz", "Haben Sie Fieber?", "Do you have a temperature?"],
+        ["Tomás", "Ich glaube schon. Mir ist so kalt, und meine Beine tun weh.", "I think so. I feel so cold, and my legs ache."],
+        ["Frau Lorenz", "Tomás, gehen Sie nach Hause und legen Sie sich ins Bett! Und gehen Sie morgen zum Arzt.", "Tomás, go home and go to bed! And go to the doctor's tomorrow."],
+        ["Yuki", "Gute Besserung! Ich schicke dir die Hausaufgaben.", "Get well soon! I'll send you the homework."]
+      ],
+      glossary: [["Du siehst nicht gut aus.", "You don't look well."], ["Mir geht es nicht gut.", "I don't feel well."], ["… tut weh / … tun weh", "… hurts / … hurt"], ["das Fieber", "the fever, temperature"], ["sich ins Bett legen", "to go to bed (lie down)"], ["Gute Besserung!", "Get well soon!"]]
+    },
+    {
+      id: "d2", n: 2, title: "An appointment at the doctor's", titleFr: "Am Telefon · Praxis Dr. Klein",
+      note: "Tomás calls the doctor's practice. Listen to the receptionist's questions and to [[die Versichertenkarte]].",
+      scene: "medecin", staff: "Arzthelferin", people: { "Arzthelferin": "f8", "Tomás": "m1" }, phone: ["Arzthelferin", "Tomás"],
+      lines: [
+        ["Arzthelferin", "Praxis Dr. Klein, guten Morgen!", "Dr Klein's practice, good morning!"],
+        ["Tomás", "Guten Morgen, mein Name ist Tomás García. Ich bin krank und brauche heute einen Termin.", "Good morning, my name's Tomás García. I'm ill and need an appointment today."],
+        ["Arzthelferin", "Was haben Sie denn?", "What's wrong with you?"],
+        ["Tomás", "Ich habe Fieber, Halsschmerzen und Husten. Seit gestern.", "I have a temperature, a sore throat and a cough. Since yesterday."],
+        ["Arzthelferin", "Kommen Sie um elf Uhr zur offenen Sprechstunde. Waren Sie schon einmal bei uns?", "Come at eleven to the open surgery. Have you been to us before?"],
+        ["Tomás", "Nein, das ist das erste Mal.", "No, it's the first time."],
+        ["Arzthelferin", "Dann bringen Sie bitte Ihre Versichertenkarte mit. Bis später!", "Then please bring your health insurance card. See you later!"]
+      ],
+      glossary: [["die Praxis", "the (doctor's) practice"], ["krank ↔ gesund", "ill ↔ healthy"], ["die Halsschmerzen", "the sore throat"], ["der Husten", "the cough"], ["die Sprechstunde", "the consultation hours"], ["die Versichertenkarte", "the health insurance card"]]
+    },
+    {
+      id: "d3", n: 3, title: "What's the matter?", titleFr: "Beim Arzt · Was fehlt Ihnen?",
+      note: "Dr Klein examines Tomás. Listen to the doctor's imperatives: [[Machen Sie den Mund auf!]] · [[Nehmen Sie …!]] · [[Bleiben Sie …!]]",
+      scene: "medecin", staff: "Dr. Klein", people: { "Dr. Klein": "m6", "Tomás": "m1" },
+      lines: [
+        ["Dr. Klein", "Guten Tag, Herr García. Was fehlt Ihnen denn?", "Hello, Mr García. What seems to be the problem?"],
+        ["Tomás", "Ich habe Fieber und mein Hals tut sehr weh. Ich kann kaum schlucken.", "I have a temperature and my throat really hurts. I can hardly swallow."],
+        ["Dr. Klein", "Machen Sie bitte den Mund auf und sagen Sie ‚Aaah'. Hm, der Hals ist ganz rot. Sie haben eine Grippe.", "Open your mouth, please, and say ‘Aaah’. Hm, your throat is very red. You've got flu."],
+        ["Tomás", "Muss ich Tabletten nehmen?", "Do I have to take tablets?"],
+        ["Dr. Klein", "Nehmen Sie diese Tabletten dreimal am Tag, nach dem Essen. Trinken Sie viel und bleiben Sie drei Tage im Bett.", "Take these tablets three times a day, after meals. Drink a lot and stay in bed for three days."],
+        ["Tomás", "Drei Tage? Aber ich muss arbeiten!", "Three days? But I have to work!"],
+        ["Dr. Klein", "Nein, Sie arbeiten nicht. Ich schreibe Sie krank. Hier ist die Krankmeldung für Ihren Chef. Gute Besserung!", "No, you're not working. I'm signing you off sick. Here's the sick note for your boss. Get well soon!"]
+      ],
+      glossary: [["Was fehlt Ihnen?", "What's the matter with you?"], ["schlucken", "to swallow"], ["den Mund aufmachen", "to open your mouth"], ["die Grippe", "the flu"], ["die Tablette", "the tablet"], ["jemanden krankschreiben", "to sign someone off sick"]]
+    },
+    {
+      id: "d4", n: 4, title: "The doctor says I should …", titleFr: "Am Telefon · Ich soll im Bett bleiben",
+      note: "Malte calls Tomás. Tomás reports the doctor's advice with [[sollen]]: [[Ich soll viel trinken.]]",
+      scene: "appartement", people: { "Malte": "m2", "Tomás": "m1" }, phone: ["Malte", "Tomás"],
+      lines: [
+        ["Malte", "Hey Tomás, wie geht's dir? Warst du beim Arzt?", "Hey Tomás, how are you? Did you go to the doctor?"],
+        ["Tomás", "Ja. Ich habe eine Grippe. Ich soll drei Tage im Bett bleiben.", "Yes. I have flu. I'm supposed to stay in bed for three days."],
+        ["Malte", "Oh je. Und was sagt der Arzt noch?", "Oh dear. And what else does the doctor say?"],
+        ["Tomás", "Ich soll viel Tee trinken und die Tabletten nach dem Essen nehmen. Und ich soll nicht rauchen. Ich rauche aber gar nicht!", "I'm supposed to drink lots of tea and take the tablets after meals. And I mustn't smoke. But I don't smoke at all!"],
+        ["Malte", "Soll ich dir etwas bringen? Hühnersuppe von meiner Mutter vielleicht?", "Shall I bring you something? My mother's chicken soup maybe?"],
+        ["Tomás", "Oh ja, bitte! Das ist das beste Medikament.", "Oh yes, please! That's the best medicine."]
+      ],
+      glossary: [["Ich soll …", "I'm supposed to …"], ["Was sagt der Arzt noch?", "What else does the doctor say?"], ["rauchen", "to smoke"], ["Soll ich …?", "Shall I …?"], ["die Hühnersuppe", "the chicken soup"], ["das Medikament", "the medicine"]]
+    },
+    {
+      id: "d5", n: 5, title: "Back pain", titleFr: "Im Büro · Mein Rücken tut weh",
+      note: "Jonas sits at his computer all day. Lisa gives him tips with [[doch]] (a friendly push). Listen to the imperative + [[doch]] / [[mal]].",
+      scene: "bureau", people: { "Jonas": "m5", "Lisa": "f1" },
+      lines: [
+        ["Jonas", "Au! Mein Rücken tut so weh. Und meine Augen auch.", "Ouch! My back hurts so much. And my eyes too."],
+        ["Lisa", "Kein Wunder! Du sitzt den ganzen Tag am Computer. Mach doch mal eine Pause!", "No wonder! You sit at the computer all day. Why don't you take a break!"],
+        ["Jonas", "Ich habe aber so viel Arbeit.", "But I have so much work."],
+        ["Lisa", "Trotzdem. Steh jede Stunde auf und geh ein bisschen. Und mach doch Yoga! Ich mache das seit einem Jahr: Ich habe keine Rückenschmerzen mehr.", "Even so. Get up every hour and walk a bit. And why not do yoga! I've been doing it for a year: I don't have back pain any more."],
+        ["Jonas", "Yoga? Ich? Hm … Vielleicht soll ich es mal probieren.", "Yoga? Me? Hm … Maybe I should give it a try."],
+        ["Lisa", "Genau! Am Donnerstag ist ein Kurs. Komm doch mit!", "Exactly! There's a class on Thursday. Come along!"]
+      ],
+      glossary: [["Au!", "Ouch!"], ["Kein Wunder!", "No wonder!"], ["eine Pause machen", "to take a break"], ["trotzdem", "even so"], ["die Rückenschmerzen", "the backache"], ["probieren", "to try"]]
+    }
+  ],
+
+  vocab: [
+    { t: "der Körper", pl: "die Körper", g: "m", en: "the body", pic: "🧍", cat: "Der Körper" },
+    { t: "der Kopf", pl: "die Köpfe", g: "m", en: "the head", pic: "🗣️", cat: "Der Körper" },
+    { t: "das Gesicht", pl: "die Gesichter", g: "n", en: "the face", pic: "🙂", cat: "Der Körper" },
+    { t: "das Auge", pl: "die Augen", g: "n", en: "the eye", pic: "👁️", cat: "Der Körper" },
+    { t: "das Ohr", pl: "die Ohren", g: "n", en: "the ear", pic: "👂", cat: "Der Körper" },
+    { t: "die Nase", pl: "die Nasen", g: "f", en: "the nose", pic: "👃", cat: "Der Körper" },
+    { t: "der Mund", pl: "die Münder", g: "m", en: "the mouth", pic: "👄", cat: "Der Körper" },
+    { t: "der Zahn", pl: "die Zähne", g: "m", en: "the tooth", pic: "🦷", cat: "Der Körper" },
+    { t: "der Hals", pl: "die Hälse", g: "m", en: "the neck; throat", pic: "🧣", cat: "Der Körper" },
+    { t: "die Schulter", pl: "die Schultern", g: "f", en: "the shoulder", pic: "🤷", cat: "Der Körper" },
+    { t: "der Arm", pl: "die Arme", g: "m", en: "the arm", pic: "💪", cat: "Der Körper" },
+    { t: "die Hand", pl: "die Hände", g: "f", en: "the hand", pic: "✋", cat: "Der Körper" },
+    { t: "der Finger", pl: "die Finger", g: "m", en: "the finger", pic: "☝️", cat: "Der Körper" },
+    { t: "der Rücken", pl: "die Rücken", g: "m", en: "the back", pic: "🔙", cat: "Der Körper" },
+    { t: "der Bauch", pl: "die Bäuche", g: "m", en: "the stomach, belly", pic: "🫃", cat: "Der Körper" },
+    { t: "das Bein", pl: "die Beine", g: "n", en: "the leg", pic: "🦵", cat: "Der Körper" },
+    { t: "das Knie", pl: "die Knie", g: "n", en: "the knee", pic: "🦿", cat: "Der Körper" },
+    { t: "der Fuß", pl: "die Füße", g: "m", en: "the foot", pic: "🦶", cat: "Der Körper" },
+    { t: "die Schmerzen", g: "pl", en: "the pain", pic: "⚡", cat: "Krankheiten", note: "[[Kopfschmerzen]], [[Bauchschmerzen]]…" },
+    { t: "das Fieber", g: "n", en: "the fever, temperature", pic: "🌡️", cat: "Krankheiten" },
+    { t: "der Husten", g: "m", en: "the cough", pic: "😷", cat: "Krankheiten" },
+    { t: "der Schnupfen", g: "m", en: "the cold (runny nose)", pic: "🤧", cat: "Krankheiten" },
+    { t: "die Erkältung", pl: "die Erkältungen", g: "f", en: "the cold", pic: "🤒", cat: "Krankheiten", note: "[[erkältet sein]]" },
+    { t: "die Grippe", g: "f", en: "the flu", pic: "🦠", cat: "Krankheiten" },
+    { t: "krank", en: "ill, sick", pic: "🤢", cat: "Krankheiten" },
+    { t: "gesund", en: "healthy", pic: "💚", cat: "Krankheiten" },
+    { t: "der Arzt", pl: "die Ärzte", g: "m", en: "the doctor", pic: "🩺", cat: "Beim Arzt", note: "[[die Ärztin]] · [[zum Arzt gehen]]" },
+    { t: "die Praxis", pl: "die Praxen", g: "f", en: "the doctor's practice", pic: "🏥", cat: "Beim Arzt" },
+    { t: "die Sprechstunde", pl: "die Sprechstunden", g: "f", en: "consultation hours", pic: "🕘", cat: "Beim Arzt" },
+    { t: "die Versichertenkarte", pl: "die Versichertenkarten", g: "f", en: "the health insurance card", pic: "💳", cat: "Beim Arzt" },
+    { t: "das Rezept", pl: "die Rezepte", g: "n", en: "the prescription", pic: "📄", cat: "Beim Arzt", note: "also = recipe!" },
+    { t: "die Tablette", pl: "die Tabletten", g: "f", en: "the tablet, pill", pic: "💊", cat: "Beim Arzt" },
+    { t: "das Medikament", pl: "die Medikamente", g: "n", en: "the medicine", pic: "🧴", cat: "Beim Arzt" },
+    { t: "die Krankmeldung", pl: "die Krankmeldungen", g: "f", en: "the sick note", pic: "📝", cat: "Beim Arzt" },
+    { t: "weh tun", en: "to hurt", pic: "😣", cat: "Verben", note: "[[Mein Kopf tut weh.]] · [[Meine Füße tun weh.]]" },
+    { t: "sollen", en: "should, be supposed to", pic: "☝️", cat: "Verben", note: "[[ich soll]], [[du sollst]], [[er soll]]" },
+    { t: "Gute Besserung!", en: "Get well soon!", pic: "💐", cat: "Verben" }
+  ],
+
+  grammar: [
+    {
+      id: "g-koerper",
+      title: "The body and saying what hurts: [[Mein Kopf tut weh.]] · [[Ich habe Kopfschmerzen.]]",
+      body: [
+        "Two ways: <b>1.</b> body part + [[tut weh]] (singular) / [[tun weh]] (plural): [[Mein Bauch tut weh.]] · [[Meine Füße tun weh.]] <b>2.</b> body part + [[-schmerzen]]: [[Ich habe Kopfschmerzen / Halsschmerzen / Rückenschmerzen.]]",
+        "Other symptoms with [[haben]]: [[Ich habe Fieber / Husten / Schnupfen / eine Erkältung / Grippe.]] With the Dativ: [[Mir ist schlecht.]] (I feel sick) · [[Mir ist kalt / heiß.]]",
+        "Ask: [[Was fehlt dir / Ihnen?]] · [[Was hast du?]] · [[Tut es weh?]] · [[Seit wann haben Sie Schmerzen?]] And wish: [[Gute Besserung!]]"
+      ],
+      info: [
+        { type: "body", title: "🧍 Der Körper · tap a body part · then play « Was tut weh? »", note: "Colours show the gender: <span class='g-m'>blue = der</span>, <span class='g-f'>red = die</span>, <span class='g-n'>green = das</span>. Plurals: [[die Augen]], [[die Ohren]], [[die Zähne]], [[die Hände]], [[die Beine]], [[die Füße]]." },
+        { type: "merge", title: "🧩 Body part + Schmerzen = a compound", rows: [
+          { a: "der Kopf", b: "die Schmerzen", r: "die Kopfschmerzen", g: "f", ex: "Ich habe Kopfschmerzen.", en: "headache" },
+          { a: "der Hals", b: "die Schmerzen", r: "die Halsschmerzen", g: "f", ex: "Ich habe Halsschmerzen.", en: "sore throat" },
+          { a: "der Bauch", b: "die Schmerzen", r: "die Bauchschmerzen", g: "f", ex: "Er hat Bauchschmerzen.", en: "stomach ache" },
+          { a: "der Rücken", b: "die Schmerzen", r: "die Rückenschmerzen", g: "f", ex: "Sie hat Rückenschmerzen.", en: "backache" },
+          { a: "der Zahn", b: "die Schmerzen", r: "die Zahnschmerzen", g: "f", ex: "Ich habe Zahnschmerzen.", en: "toothache" }
+        ], note: "Always plural in German: [[Ich habe Kopfschmerzen.]] (no article)." }
+      ],
+      widget: {
+        type: "combo", label: "What hurts? · pick a body part and a way to say it",
+        rows: [{ k: "kopf", label: "🗣️ der Kopf" }, { k: "fuesse", label: "🦶 die Füße (Pl.)" }, { k: "bauch", label: "🫃 der Bauch" }, { k: "auge", label: "👁️ das Auge" }],
+        cols: [{ k: "weh", label: "… tut / tun weh" }, { k: "schm", label: "… -schmerzen" }, { k: "frage", label: "❓ question" }],
+        out: {
+          "kopf|weh": ["Mein Kopf tut weh.", "My head hurts.", "singular → <b>tut</b> weh"], "kopf|schm": ["Ich habe Kopfschmerzen.", "I have a headache."], "kopf|frage": ["Tut dein Kopf weh?", "Does your head hurt?"],
+          "fuesse|weh": ["Meine Füße tun weh.", "My feet hurt.", "plural → <b>tun</b> weh"], "fuesse|schm": ["Ich habe Fußschmerzen.", "My feet hurt.", "rarer, but possible"], "fuesse|frage": ["Tun deine Füße weh?", "Do your feet hurt?"],
+          "bauch|weh": ["Mein Bauch tut weh.", "My stomach hurts."], "bauch|schm": ["Ich habe Bauchschmerzen.", "I have stomach ache."], "bauch|frage": ["Hast du Bauchschmerzen?", "Do you have stomach ache?"],
+          "auge|weh": ["Mein Auge tut weh.", "My eye hurts.", "das Auge → <b>mein</b>"], "auge|schm": ["Meine Augen tun weh.", "My eyes hurt.", "for eyes we say <b>tun weh</b>"], "auge|frage": ["Tun deine Augen weh?", "Do your eyes hurt?"]
+        }
+      }
+    },
+    {
+      id: "g-imperativ-sie",
+      title: "The imperative with [[Sie]]: [[Bleiben Sie im Bett!]] · [[Nehmen Sie die Tabletten!]]",
+      body: [
+        "The formal imperative is easy: take the [[Sie]]-question and say it as an instruction: [[Bleiben Sie im Bett?]] → [[Bleiben Sie im Bett!]] Verb <b>first</b>, then [[Sie]].",
+        "Separable verbs: prefix at the end: [[Machen Sie den Mund auf!]] · [[Rufen Sie morgen an!]] [[sein]] is special: [[Seien Sie vorsichtig!]] (Be careful!)",
+        "Make it softer and friendlier with [[bitte]], [[doch]], [[mal]]: [[Trinken Sie bitte viel Wasser.]] · [[Nehmen Sie doch einen Tee!]] (= Why don't you …) · [[Machen Sie mal eine Pause!]] (For [[du]] and [[ihr]] see Lektion 20; you've already heard [[Mach doch mal eine Pause!]])"
+      ],
+      info: [
+        { type: "sk", title: "🧱 Imperativ (Sie): verb first", head: { v: "Verb · Pos. 1", p1: "Sie", mf: "Mittelfeld", end: "Satzende" }, cols: ["v", "p1", "mf", "end"], rows: [
+          { parts: [["Bleiben", "v"], ["Sie", "p1"], ["drei Tage im Bett!", "mf"]], en: "Stay in bed for three days!" },
+          { parts: [["Nehmen", "v"], ["Sie", "p1"], ["die Tabletten nach dem Essen!", "mf"]], en: "Take the tablets after meals!" },
+          { parts: [["Machen", "v"], ["Sie", "p1"], ["bitte den Mund", "mf"], ["auf!", "end"]], en: "Open your mouth, please!" },
+          { parts: [["Trinken", "v"], ["Sie", "p1"], ["doch einen Tee!", "mf"]], en: "Why don't you have a tea!" }
+        ], note: "Compare the question: [[Trinken Sie Tee?]] ↗ and the imperative: [[Trinken Sie Tee!]] ↘: the difference is the tone." },
+        { type: "pics", title: "🩺 Tips from the doctor · tap", items: [
+          { t: "Bleiben Sie im Bett!", pic: "🛏️", en: "Stay in bed!" }, { t: "Trinken Sie viel Tee!", pic: "🍵", en: "Drink lots of tea!" }, { t: "Nehmen Sie die Tabletten!", pic: "💊", en: "Take the tablets!" },
+          { t: "Schlafen Sie viel!", pic: "😴", en: "Sleep a lot!" }, { t: "Gehen Sie spazieren!", pic: "🚶", en: "Go for a walk!" }, { t: "Rauchen Sie nicht!", pic: "🚭", en: "Don't smoke!" }
+        ] }
+      ],
+      widget: {
+        type: "combo", label: "Problem → advice (Sie) · pick a problem and a tone",
+        rows: [{ k: "kopf", label: "🗣️ Kopfschmerzen" }, { k: "erk", label: "🤧 Erkältung" }, { k: "ruecken", label: "🔙 Rückenschmerzen" }, { k: "stress", label: "😫 Stress" }],
+        cols: [{ k: "neutral", label: "neutral" }, { k: "doch", label: "friendly · doch" }],
+        out: {
+          "kopf|neutral": ["Trinken Sie viel Wasser.", "Drink plenty of water."], "kopf|doch": ["Gehen Sie doch mal an die frische Luft!", "Why don't you get some fresh air!", "doch + mal = a friendly push"],
+          "erk|neutral": ["Bleiben Sie im Bett und trinken Sie Tee.", "Stay in bed and drink tea."], "erk|doch": ["Nehmen Sie doch Tee mit Honig!", "Why don't you have tea with honey!"],
+          "ruecken|neutral": ["Machen Sie jede Stunde eine Pause.", "Take a break every hour."], "ruecken|doch": ["Machen Sie doch Yoga!", "Why don't you do yoga!"],
+          "stress|neutral": ["Schlafen Sie mehr.", "Sleep more."], "stress|doch": ["Machen Sie doch mal Urlaub!", "Why don't you take a holiday!"]
+        }
+      }
+    },
+    {
+      id: "g-sollen",
+      title: "[[sollen]]: reporting advice · [[Der Arzt sagt, ich soll viel trinken.]]",
+      body: [
+        "[[sollen]] = should / be supposed to. It reports what <b>another person</b> says you must do: Doctor: [[Trinken Sie viel!]] → [[Ich soll viel trinken.]]",
+        "Forms like other modal verbs: [[ich soll]], [[du sollst]], [[er soll]] (no ending), [[wir sollen]], [[ihr sollt]], [[sie sollen]]. Infinitive at the end: [[Du sollst im Bett bleiben.]]",
+        "Questions with [[Soll ich …?]] offer help or ask for instructions: [[Soll ich dir etwas bringen?]] (Shall I bring you something?) · [[Wann soll ich die Tabletten nehmen?]]"
+      ],
+      info: [
+        { type: "conj", title: "☝️ sollen · tap a form · quiz me", verbs: [{ inf: "sollen", en: "should, be supposed to", forms: ["ich |soll", "du |sollst", "er |soll", "wir |sollen", "ihr |sollt", "sie |sollen"] }] },
+        { type: "compare", title: "🔁 From the doctor's imperative to sollen", cols: [
+          { head: "Dr. Klein says:", color: "#0f7b6c", pic: "🩺", lines: [["Bleiben Sie im Bett!", "Stay in bed!"], ["Trinken Sie viel Tee!", "Drink a lot of tea!"], ["Rauchen Sie nicht!", "Don't smoke!"]] },
+          { head: "Tomás tells Malte:", color: "#7b4fb5", pic: "📞", lines: [["Ich soll im Bett bleiben.", "I'm supposed to stay in bed."], ["Ich soll viel Tee trinken.", "I'm supposed to drink a lot of tea."], ["Ich soll nicht rauchen.", "I mustn't smoke."]] }
+        ] }
+      ],
+      widget: {
+        type: "combo", label: "What should they do? · pick a person and some advice",
+        rows: [{ k: "ich", label: "ich" }, { k: "du", label: "du" }, { k: "tomas", label: "Tomás" }, { k: "frage", label: "Soll ich …?" }],
+        cols: [{ k: "bett", label: "🛏️ im Bett bleiben" }, { k: "tee", label: "🍵 viel Tee trinken" }, { k: "arzt", label: "🩺 zum Arzt gehen" }],
+        out: {
+          "ich|bett": ["Ich soll im Bett bleiben.", "I'm supposed to stay in bed.", "ich <b>soll</b> (no ending)"], "ich|tee": ["Ich soll viel Tee trinken.", "I'm supposed to drink lots of tea."], "ich|arzt": ["Ich soll zum Arzt gehen.", "I'm supposed to see a doctor."],
+          "du|bett": ["Du sollst im Bett bleiben!", "You're supposed to stay in bed!"], "du|tee": ["Du sollst viel Tee trinken.", "You should drink lots of tea."], "du|arzt": ["Du sollst zum Arzt gehen!", "You should go to the doctor!"],
+          "tomas|bett": ["Tomás soll drei Tage im Bett bleiben.", "Tomás is supposed to stay in bed for three days."], "tomas|tee": ["Tomás soll viel Tee trinken.", "Tomás should drink lots of tea."], "tomas|arzt": ["Tomás soll morgen zum Arzt gehen.", "Tomás is to go to the doctor tomorrow."],
+          "frage|bett": ["Soll ich im Bett bleiben?", "Should I stay in bed?"], "frage|tee": ["Soll ich dir einen Tee machen?", "Shall I make you a tea?", "offering help"], "frage|arzt": ["Soll ich einen Arzt rufen?", "Shall I call a doctor?"]
+        }
+      }
+    }
+  ],
+
+  expressions: [
+    { fn: "Nach dem Befinden fragen", fnEn: "asking how someone is", icon: "🤒", items: [
+      ["Was fehlt dir / Ihnen?", "What's the matter (with you)?", "std", true],
+      ["Was hast du denn?", "What's wrong?", "du"],
+      ["Du siehst nicht gut aus.", "You don't look well.", "du"],
+      ["Seit wann haben Sie die Schmerzen?", "How long have you had the pain?", "sie"]
+    ] },
+    { fn: "Schmerzen beschreiben", fnEn: "describing pain", icon: "😣", items: [
+      ["Mein Kopf / Mein Bauch tut weh.", "My head / stomach hurts.", "std", true],
+      ["Meine Füße tun weh.", "My feet hurt.", "std", true],
+      ["Ich habe Fieber / Husten / Schnupfen.", "I have a temperature / a cough / a cold.", "std", true],
+      ["Mir geht es nicht gut. / Mir ist schlecht.", "I don't feel well. / I feel sick.", "std", true]
+    ] },
+    { fn: "Ratschläge geben", fnEn: "giving advice", icon: "💡", items: [
+      ["Bleiben Sie im Bett! / Trinken Sie viel!", "Stay in bed! / Drink a lot!", "sie", true],
+      ["Nehmen Sie doch einen Tee mit Honig!", "Why don't you have tea with honey!", "sie"],
+      ["Geh doch zum Arzt!", "Why don't you go to the doctor!", "du"],
+      ["Der Arzt sagt, ich soll …", "The doctor says I should …", "std", true]
+    ] },
+    { fn: "Wünschen", fnEn: "wishing", icon: "💐", items: [
+      ["Gute Besserung!", "Get well soon!", "std", true],
+      ["Werd schnell wieder gesund!", "Get well quickly!", "du"]
+    ] }
+  ],
+
+  sounds: {
+    intro: "<b>ch</b> has two sounds: after <b>a, o, u, au</b> it's rough, from the back of the throat ([[der Bauch]], [[auch]], [[noch]]); after other letters it's soft ([[ich]], [[nicht]], [[möchte]]). And long vs short vowels: [[der Fuß]] (long u) vs [[der Fluss]] (short u).",
+    letters: [
+      { l: "ach-Laut", name: "[x] · Bauch", tip: "Rough, like Scottish ‘loch’, after a / o / u / au: [[der Bauch]], [[auch]], [[das Buch]], [[noch]].", ex: ["der Bauch", "auch", "noch", "das Buch"] },
+      { l: "ich-Laut", name: "[ç] · ich", tip: "Soft hiss after e / i / ä / ö / ü / eu and consonants: [[ich]], [[nicht]], [[schlecht]], [[die Bäuche]]: plural changes the sound!", ex: ["ich", "schlecht", "nicht", "die Bäuche"] },
+      { l: "ß · ss", name: "long / short", tip: "After a long vowel ß, after a short one ss: [[der Fuß]] (long) · [[der Fluss]] (short) · [[die Füße]].", ex: ["der Fuß", "die Füße", "der Fluss", "Grüße"] }
+    ],
+    pairs: [
+      { a: ["der Bauch", "the belly"], b: ["die Bäuche", "the bellies"], note: "ach / ich" },
+      { a: ["Mein Kopf tut weh.", "My head hurts."], b: ["Meine Füße tun weh.", "My feet hurt."], note: "tut / tun" },
+      { a: ["der Fuß", "the foot"], b: ["der Fluss", "the river"], note: "long / short" },
+      { a: ["Trinken Sie Tee?", "Do you drink tea?"], b: ["Trinken Sie Tee!", "Drink tea!"], note: "question / imperative" },
+      { a: ["ich soll", "I should"], b: ["ich will", "I want"], note: "" }
+    ]
+  },
+  classify: {
+    label: "👂 Frage oder Ratschlag?", q: "Listen to the intonation: is it a question ↗ or an instruction ↘?",
+    options: ["❓ Frage", "❗ Imperativ"],
+    items: [{ say: "Trinken Sie viel Wasser?", a: 0 }, { say: "Trinken Sie viel Wasser!", a: 1 }, { say: "Bleiben Sie zu Hause!", a: 1 }, { say: "Bleiben Sie zu Hause?", a: 0 }, { say: "Nehmen Sie die Tabletten!", a: 1 }, { say: "Rauchen Sie?", a: 0 }, { say: "Gehen Sie doch spazieren!", a: 1 }, { say: "Schlafen Sie gut?", a: 0 }]
+  },
+
+  practice: [
+    { type: "tf", tag: "Dialog 1", s: "Tomás hat Kopfschmerzen und Halsschmerzen.", ok: true },
+    { type: "mcq", tag: "Dialog 1", q: "Was soll Tomás machen?", options: ["nach Hause gehen und ins Bett", "Sport machen", "Hausaufgaben machen"], answer: 0 },
+    { type: "tf", tag: "Dialog 2", s: "Tomás war schon oft in der Praxis.", ok: false, explain: "« Das ist das erste Mal. »" },
+    { type: "mcq", tag: "Dialog 2", q: "Was soll Tomás mitbringen?", options: ["die Versichertenkarte", "den Pass", "die Tabletten"], answer: 0 },
+    { type: "mcq", tag: "Dialog 3", q: "Was hat Tomás?", options: ["eine Grippe", "Zahnschmerzen", "Rückenschmerzen"], answer: 0 },
+    { type: "tf", tag: "Dialog 4", s: "Tomás raucht viel.", ok: false, explain: "« Ich rauche aber gar nicht! »" },
+    { type: "mcq", tag: "Dialog 5", q: "Was empfiehlt Lisa?", options: ["Yoga und Pausen", "Tabletten", "mehr Arbeit"], answer: 0 },
+    { type: "fill", tag: "weh tun", sentence: "Mein Rücken ___ weh.", options: ["tut", "tun", "tust"], answer: 0 },
+    { type: "fill", tag: "weh tun", sentence: "Meine Augen ___ weh.", options: ["tun", "tut", "tue"], answer: 0 },
+    { type: "fill", tag: "Symptome", sentence: "Ich habe ___ Fieber.", options: ["–", "ein", "einen"], answer: 0, explain: "Ich habe Fieber (no article)." },
+    { type: "fill", tag: "Imperativ", sentence: "___ Sie viel Tee!", options: ["Trinken", "Trinkt", "Trink"], answer: 0 },
+    { type: "fill", tag: "Imperativ", sentence: "Machen Sie bitte den Mund ___!", options: ["auf", "an", "ab"], answer: 0 },
+    { type: "fill", tag: "Imperativ", sentence: "___ Sie vorsichtig!", options: ["Seien", "Sind", "Sein"], answer: 0 },
+    { type: "fill", tag: "sollen", sentence: "Der Arzt sagt, ich ___ im Bett bleiben.", options: ["soll", "sollt", "solle"], answer: 0 },
+    { type: "fill", tag: "sollen", sentence: "___ ich dir eine Suppe kochen?", options: ["Soll", "Sollst", "Sollen"], answer: 0 },
+    { type: "fill", tag: "sollen", sentence: "Ihr ___ nicht so viel am Computer sitzen.", options: ["sollt", "sollen", "soll"], answer: 0 },
+    { type: "type", tag: "Imperativ", q: "Make it an instruction: Sie / zum Arzt gehen", answers: ["Gehen Sie zum Arzt!", "Gehen Sie zum Arzt."] },
+    { type: "type", tag: "sollen", q: "Report: Doctor: « Schlafen Sie viel! » → Ich ___", answers: ["Ich soll viel schlafen.", "soll viel schlafen"] },
+    { type: "type", tag: "Körper", q: "Plural: der Fuß → die …", answers: ["Füße", "die Füße"] },
+    { type: "reply", tag: "Wünschen", prompt: "Ich habe eine Grippe.", options: ["Oh, gute Besserung!", "Guten Appetit!", "Herzlichen Glückwunsch!"], answer: 0 },
+    { type: "reply", tag: "Arzt", prompt: "Was fehlt Ihnen?", options: ["Mein Bauch tut weh.", "Mir fehlt mein Bauch.", "Ich habe einen Arzt."], answer: 0 },
+    { type: "order", tag: "Bilden Sie den Satz", en: "Take the tablets three times a day.", words: ["Nehmen", "Sie", "die", "Tabletten", "dreimal", "am", "Tag."] },
+    { type: "order", tag: "Bilden Sie den Satz", en: "The doctor says I should drink a lot.", words: ["Der", "Arzt", "sagt,", "ich", "soll", "viel", "trinken."] },
+    { type: "mcq", tag: "Wortschatz", q: "Was passt nicht?", options: ["die Tablette", "der Kopf", "der Bauch", "der Rücken"], answer: 0 },
+    { type: "mcq", tag: "Wortschatz", q: "Plural: der Zahn → die …", options: ["Zähne", "Zahne", "Zähnen"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "What hurts?", say: "Ich war gestern zwei Stunden joggen. Heute tun meine Beine und meine Füße weh.", options: ["legs and feet", "head and back", "arms and hands"], answer: 0 },
+    { type: "listen", tag: "Hören", q: "How often should he take the tablets?", say: "Nehmen Sie die Tabletten zweimal am Tag, morgens und abends, vor dem Essen.", options: ["twice a day, before meals", "three times a day, after meals", "once a day"], answer: 0 }
+  ],
+
+  roleplays: [
+    { title: "🩺 Beim Arzt", brief: "You go to the doctor with a cold and a cough. Answer the doctor's questions.", memo: ["Ich habe …", "… tut weh.", "seit …", "Wie oft soll ich …?"], partner: "m6", you: "f4",
+      turns: [
+        { them: "Guten Tag! Was fehlt Ihnen?", themEn: "Hello! What's the matter?", hint: "You have a cough and a headache.", you: "Guten Tag! Ich habe Husten und Kopfschmerzen.", youEn: "Hello! I have a cough and a headache." },
+        { them: "Seit wann?", themEn: "Since when?", hint: "Since Monday.", you: "Seit Montag.", youEn: "Since Monday." },
+        { them: "Haben Sie auch Fieber?", themEn: "Do you have a temperature too?", hint: "No, but your throat hurts.", you: "Nein, aber mein Hals tut weh.", youEn: "No, but my throat hurts." },
+        { them: "Sie haben eine Erkältung. Nehmen Sie diese Tabletten.", themEn: "You have a cold. Take these tablets.", hint: "Ask how often you should take them.", you: "Wie oft soll ich die Tabletten nehmen?", youEn: "How often should I take the tablets?" }
+      ] },
+    { title: "📞 Ein kranker Freund", brief: "A friend is ill. Phone them, give advice and offer help.", memo: ["Was hast du?", "Geh doch …!", "Soll ich …?", "Gute Besserung!"], partner: "m1", you: "m2",
+      turns: [
+        { them: "Hallo … mir geht's gar nicht gut.", themEn: "Hello … I'm not feeling well at all.", hint: "Ask what's wrong.", you: "Oh nein! Was hast du denn?", youEn: "Oh no! What's wrong?" },
+        { them: "Ich habe Fieber und Bauchschmerzen.", themEn: "I have a temperature and stomach ache.", hint: "Tell him to go to the doctor.", you: "Geh doch zum Arzt!", youEn: "Why don't you go to the doctor!" },
+        { them: "Ja, morgen. Heute bleibe ich im Bett.", themEn: "Yes, tomorrow. Today I'm staying in bed.", hint: "Offer to bring him tea.", you: "Soll ich dir Tee bringen?", youEn: "Shall I bring you tea?" },
+        { them: "Oh ja, das ist lieb!", themEn: "Oh yes, that's sweet!", hint: "Wish him well.", you: "Gern! Gute Besserung!", youEn: "Sure! Get well soon!" }
+      ] }
+  ],
+
+  projekte: [
+    { title: "Projekt · Unser Gesundheits-Ratgeber", intro: "Make a small class health guide: tips for common problems, written as a poster.",
+      steps: [["Vorbereitung", ["Choose 4 problems: Erkältung, Kopfschmerzen, Rückenschmerzen, Stress, schlechter Schlaf…", "Collect home remedies from your countries."]], ["Durchführung", ["For each problem, write 3 tips in the Sie-imperative: [[Trinken Sie …!]] · [[Gehen Sie …!]]", "Add a ‘Hausmittel aus …’ box: [[In Nigeria trinkt man …]]"]], ["Präsentation", ["Present your tips. The class says which ones they will try.", "Report with sollen: [[Amaka sagt, wir sollen Ingwertee trinken.]]"]]],
+      phrases: ["Bei Kopfschmerzen …", "Trinken / Nehmen / Machen Sie …!", "In … trinkt man …", "… sagt, wir sollen …"],
+      model: { type: "card", style: "label", caption: "📋 A page from the class health guide · tap a line", title: "TIPPS BEI ERKÄLTUNG", sub: "Unser Gesundheits-Ratgeber", rows: [["🍵", "Trinken Sie viel heißen Tee!", "Trinken Sie viel heißen Tee!"], ["🛏️", "Schlafen Sie viel und bleiben Sie zu Hause.", "Schlafen Sie viel und bleiben Sie zu Hause."], ["🍲", "Essen Sie eine Hühnersuppe.", "Essen Sie eine Hühnersuppe."], ["🧣", "Ziehen Sie einen Schal an.", "Ziehen Sie einen Schal an."], ["🫚", "Hausmittel aus Nigeria: Ingwertee mit Honig", "Ein Hausmittel aus Nigeria: Ingwertee mit Honig."]], foot: "Bei hohem Fieber: Gehen Sie zum Arzt! 🩺" } }
+  ],
+  pruefung: {
+    skill: "Lesen, Teil 3", title: "Goethe A1 reading part 3: notices at the doctor's",
+    about: "Notices at a doctor's practice or pharmacy are typical in <b>Lesen Teil 3</b>: opening hours, holidays (<b>Urlaub</b>), stand-in doctors (<b>Vertretung</b>), what to bring.",
+    tips: ["[[Sprechstunden]] = consultation hours, often different in the morning and afternoon.", "[[Vertretung]] = another doctor covers during the holiday.", "[[nur nach Vereinbarung]] = only with an appointment."],
+    docs: [{ type: "card", style: "board", caption: "🩺 A sign on the practice door", title: "PRAXIS DR. MED. KLEIN", sub: "Allgemeinmedizin", rows: [["Mo, Di, Do", "8–12 und 15–18 Uhr"], ["Mi, Fr", "8–12 Uhr"], ["Offene Sprechstunde", "täglich 11–12 Uhr (ohne Termin)"], ["Urlaub", "22.7.–9.8. · Vertretung: Dr. Sommer, Lindenstr. 3"], ["Bitte mitbringen", "Versichertenkarte"]] }],
+    items: [
+      { type: "tf", s: "Am Mittwochnachmittag ist die Praxis geöffnet.", ok: false, explain: "Mi: nur 8–12 Uhr" },
+      { type: "tf", s: "Von 11 bis 12 Uhr kann man ohne Termin kommen.", ok: true },
+      { type: "tf", s: "Im August ist Dr. Klein die ganze Zeit im Urlaub.", ok: false, explain: "Urlaub bis 9.8." },
+      { type: "tf", s: "Während des Urlaubs geht man zu Dr. Sommer.", ok: true },
+      { type: "tf", s: "Man soll die Versichertenkarte mitbringen.", ok: true }
+    ]
+  },
+  spiel: {
+    title: "Körper-Quiz · which body part?",
+    intro: "Read the clue: which body part is it?",
+    items: [
+      { type: "mcq", q: "Damit hört man.", options: ["die Ohren", "die Augen", "die Hände"], answer: 0 },
+      { type: "mcq", q: "Damit sieht man.", options: ["die Augen", "die Füße", "die Ohren"], answer: 0 },
+      { type: "mcq", q: "Davon hat man zehn an den Händen.", options: ["die Finger", "die Zähne", "die Beine"], answer: 0 },
+      { type: "mcq", q: "Damit isst man und spricht man.", options: ["der Mund", "die Nase", "der Hals"], answer: 0 },
+      { type: "mcq", q: "Da ist das Essen nach dem Essen.", options: ["im Bauch", "im Kopf", "im Rücken"], answer: 0 },
+      { type: "mcq", q: "Damit läuft man.", options: ["die Beine", "die Arme", "die Schultern"], answer: 0 }
+    ]
+  },
+
+  cultureInfo: [
+    { type: "agenda", title: "🗓️ Being ill at work in Germany · step by step", items: [
+      { h: 7, m: 30, fr: "Morgens: Rufen Sie Ihren Chef an.", en: "In the morning: call your boss.", pic: "📞" },
+      { h: 9, m: 0, fr: "Gehen Sie zum Arzt. Er schreibt Sie krank.", en: "Go to the doctor. He signs you off sick.", pic: "🩺" },
+      { h: 11, m: 0, fr: "Die Krankmeldung geht meistens digital an die Firma.", en: "The sick note mostly goes digitally to the company.", pic: "💻" },
+      { h: 11, m: 30, fr: "Holen Sie die Medikamente in der Apotheke.", en: "Get the medicine at the pharmacy.", pic: "💊" },
+      { h: 12, m: 0, fr: "Bleiben Sie zu Hause und werden Sie gesund!", en: "Stay at home and get well!", pic: "🛏️" }
+    ], note: "Rules can change: check with your employer what they need from you." }
+  ],
+  culture: [
+    { icon: "💳", kind: "Landeskunde", t: "Die Krankenversicherung", d: "Health insurance is compulsory in Germany, Austria and Switzerland. In Germany most people are in a public scheme (<b>gesetzliche Krankenversicherung</b>) and show their <b>Versichertenkarte</b> at the practice. Your first stop is usually your <b>Hausarzt</b> (GP)." },
+    { icon: "💊", kind: "Landeskunde", t: "Die Apotheke", d: "Many medicines, even simple ones, are sold only in a pharmacy (<b>Apotheke</b>, with a red A sign), not in supermarkets. At night and on Sundays there's always one <b>Notdienst-Apotheke</b> open nearby." },
+    { icon: "🍵", kind: "Übrigens", t: "Hausmittel", d: "Germans love home remedies: herbal tea (camomile, peppermint, sage), <b>Hühnersuppe</b>, warm socks, a walk in the fresh air (<b>an die frische Luft gehen</b>). And when windows are closed all day in winter, they open them wide for a few minutes: <b>Stoßlüften</b>!" },
+    { icon: "🚑", kind: "D-A-CH", t: "Notruf 112", d: "In an emergency, call <b>112</b> (ambulance and fire, everywhere in the EU and Switzerland). For non-urgent care outside surgery hours in Germany, call <b>116 117</b>. Austria's ambulance is <b>144</b>, Switzerland's too." },
+    { icon: "🙃", kind: "Klischee?", t: "« Draughts make you ill! »", d: "Many Germans are convinced that a draught (<b>Durchzug</b>) gives you a cold or a stiff neck. Scientists disagree, but you'll still hear: [[Mach das Fenster zu, es zieht!]]" }
+  ],
+  tips: [
+    { icon: "🧍", t: "tut / tun weh", d: "One body part → [[tut weh]]; several → [[tun weh]]: [[Meine Füße tun weh.]]" },
+    { icon: "🩺", t: "Sie-Imperativ", d: "Verb first, then Sie, prefix at the end: [[Machen Sie den Mund auf!]]" },
+    { icon: "☝️", t: "sollen = someone else's advice", d: "[[Der Arzt sagt, ich soll …]]: the idea comes from another person." }
+  ],
+  mistakes: [
+    ["Meine Füße tut weh.", "Meine Füße tun weh.", "plural → tun"],
+    ["Ich habe Kopfschmerz.", "Ich habe Kopfschmerzen.", "always plural"],
+    ["Ich bin Fieber.", "Ich habe Fieber.", "haben + Fieber"],
+    ["Ich bin kalt. (= I feel cold)", "Mir ist kalt.", "Dativ: mir ist …"],
+    ["Sie trinken viel Tee! (advice)", "Trinken Sie viel Tee!", "imperative: verb first"],
+    ["Machen Sie auf den Mund!", "Machen Sie den Mund auf!", "prefix at the end"],
+    ["Ich solle im Bett bleiben.", "Ich soll im Bett bleiben.", "ich soll (no ending)"],
+    ["Gute Besserung! — Danke, gleichfalls!", "Danke!", "only say gleichfalls if they're ill too"]
+  ]
+});
 </script><script>// Wiederholung: one page to search and revise the whole course (vocabulary, grammar, expressions, common mistakes).
 // Reads window.LESSONS (all Lektionen) and the learner's saved word boxes from localStorage. Printable; vocabulary exports to CSV (Anki-friendly).
 (function () {
