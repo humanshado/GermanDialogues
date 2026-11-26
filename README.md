@@ -53,7 +53,7 @@ Workflow: `node tools/check.js` → `python3 build.py`.
 - [x] Modul 1 · Erste Kontakte: Lektion 1 *Hallo! Wie geht's?*, Lektion 2 *Was sind Sie von Beruf?*, Lektion 3 *Meine Familie* + Modultest
 - [x] Modul 2 · Dinge und Preise: Lektion 4 *Was kostet der Stuhl?*, Lektion 5 *Wie heißt das auf Deutsch?*, Lektion 6 *Der Drucker funktioniert nicht!* + Modultest
 - [x] Modul 3 · Freizeit und Essen: Lektion 7 *Was kannst du gut?*, Lektion 8 *Hast du am Samstag Zeit?*, Lektion 9 *Guten Appetit!* + Modultest
-- [ ] Modul 4 · Unterwegs und Erlebnisse: Lektionen 10–12
+- [x] Modul 4 · Unterwegs und Erlebnisse: Lektion 10 *Der Zug fährt gleich ab!*, Lektion 11 *Wie war dein Tag?*, Lektion 12 *Wir sind nach Wien gefahren!* + Modultest
 - [ ] Modul 5 · Stadt und Wohnen: Lektionen 13–15
 - [ ] Modul 6 · Termine, Pläne, Gesundheit: Lektionen 16–18
 - [ ] Modul 7 · Menschen und Regeln: Lektionen 19–21

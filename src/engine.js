@@ -570,7 +570,7 @@
       if (x && x.dataset.x === "reset") { Object.keys(placed).forEach(k => delete placed[k]); sel = null; draw(); $(".sfb", el).textContent = "Tap a word, then tap its column."; }
       if (x && x.dataset.x === "check") {
         let ok = 0; el.querySelectorAll("[data-back]").forEach(b => { const i = +b.dataset.back, good = placed[i] === w.items[i].k; b.classList.add(good ? "ok" : "no"); if (good) ok++; });
-        $(".sfb", el).innerHTML = `<b>${ok} / ${w.items.length}</b> correct${ok === w.items.length ? " · Parfait ! 🎉" : " · red ones are in the wrong column (tap to take them back)"}`;
+        $(".sfb", el).innerHTML = `<b>${ok} / ${w.items.length}</b> correct${ok === w.items.length ? " · Perfekt! 🎉" : " · red ones are in the wrong column (tap to take them back)"}`;
       }
     };
     draw(); return el;
