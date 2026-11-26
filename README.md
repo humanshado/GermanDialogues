@@ -41,6 +41,7 @@ src/style.css          shared styles
 src/revision.js        the Wiederholung page (search, print, CSV export)
 src/lessons/l01.js     Lektion content (one file per Lektion)
 src/tests/m1-test.js   Modultests (m1 = Lektionen 1–3, m2 = 4–6…)
+src/tests/goethe-a1-modell.js  Goethe-Zertifikat A1 mock exam (4 papers)
 tools/check.js         content checker (answer indexes, missing fields, article/gender mismatches…)
 build.py               builds docs/ (site + course home) or dist/ (--standalone pages)
 docs/                  built site served by GitHub Pages
@@ -57,5 +58,7 @@ Workflow: `node tools/check.js` → `python3 build.py`.
 - [x] Modul 5 · Stadt und Wohnen: Lektion 13 *Wie komme ich zum Bahnhof?*, Lektion 14 *Wie findest du die Wohnung?*, Lektion 15 *Mein Viertel gefällt mir!* + Modultest
 - [x] Modul 6 · Termine, Pläne, Gesundheit: Lektion 16 *Ich brauche einen Termin.*, Lektion 17 *Was willst du werden?*, Lektion 18 *Gute Besserung!* + Modultest
 - [x] Modul 7 · Menschen und Regeln: Lektion 19 *Früher hatte er lange Haare!*, Lektion 20 *Räum bitte dein Zimmer auf!*, Lektion 21 *Hier darf man nicht parken!* + Modultest
-- [ ] Modul 8 · Kleidung, Wetter, Feste: Lektionen 22–24
-- [ ] Goethe-Zertifikat A1 · Modellprüfung
+- [x] Modul 8 · Kleidung, Wetter, Feste: Lektion 22 *Die Jacke ist schöner!*, Lektion 23 *So ein Wetter!*, Lektion 24 *Alles Gute!* + Modultest
+- [x] Goethe-Zertifikat A1 · Modellprüfung: an original mock exam in the Start Deutsch 1 format (Hören, Lesen, Schreiben, Sprechen, scaled to /100, pass at 60), with timers, self-marked writing and speaking with model answers, and a pass/fail report
+
+All 24 Lektionen are done: 120 dialogues, 946 words, 657 activities, 8 Modultests and the mock exam.

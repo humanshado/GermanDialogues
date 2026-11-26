@@ -1000,7 +1000,7 @@
     };
     const markTiles = (el, i, a, p) => el.querySelectorAll(`[data-i="${i}"]`).forEach((x, j) => { if (j === a) x.classList.add("ok"); else if (j === p) x.classList.add("no"); });
 
-    const mixSec = (sec) => Object.assign({}, sec, { items: sec.items.map(it => { const idx = shuffle(it.o.map((_, j) => j)); return Object.assign({}, it, { o: idx.map(j => it.o[j]), a: idx.indexOf(it.a) }); }) });
+    const mixSec = (sec) => Object.assign({}, sec, { items: sec.items.map(it => { if (it.keepOrder) return it; const idx = shuffle(it.o.map((_, j) => j)); return Object.assign({}, it, { o: idx.map(j => it.o[j]), a: idx.indexOf(it.a) }); }) });
     const W = {};
     W.match = (sec) => {
       const bs = shuffle(sec.items.map(x => x.b));
